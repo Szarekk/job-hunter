@@ -159,17 +159,33 @@ async def evaluate_single_offer(
                 error=detail_res.error,
             )
 
-        page_text, att_links = extract_detail_text_and_attachments(
-            detail_res.text, detail_res.final_url or stub.link
+        ct_lower = (detail_res.content_type or "").lower()
+        is_direct_doc = (
+            "application/pdf" in ct_lower
+            or "wordprocessingml" in ct_lower
+            or detail_res.text.lstrip().startswith("%PDF")
         )
-        attachments = await fetch_attachments(http, att_links, max_files=2)
-        pdf_urls = [u for u, _ in att_links[:5]]
-        content = OfferContent(
-            stub=stub,
-            page_text=page_text,
-            attachments=attachments,
-            pdf_urls=pdf_urls,
-        )
+        if is_direct_doc:
+            doc_url = detail_res.final_url or stub.link
+            attachments = await fetch_attachments(http, [(doc_url, stub.title)], max_files=1)
+            content = OfferContent(
+                stub=stub,
+                page_text="",
+                attachments=attachments,
+                pdf_urls=[doc_url],
+            )
+        else:
+            page_text, att_links = extract_detail_text_and_attachments(
+                detail_res.text, detail_res.final_url or stub.link
+            )
+            attachments = await fetch_attachments(http, att_links, max_files=2)
+            pdf_urls = [u for u, _ in att_links[:5]]
+            content = OfferContent(
+                stub=stub,
+                page_text=page_text,
+                attachments=attachments,
+                pdf_urls=pdf_urls,
+            )
 
     try:
         decision = await ai.evaluate_decision(content)
