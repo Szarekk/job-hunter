@@ -80,3 +80,41 @@ def test_extract_detail_prioritizes_ogloszenie_and_skips_rodo_forms():
     assert len(urls) == 2
     assert urls[0].endswith("ogloszenie_nabor_2026.pdf")
     assert urls[1].endswith("zalacznik_opis.docx")
+
+
+def test_govpl_parses_arimr_and_kowr():
+    html = """
+    <html><body>
+      <div class="art-prev">
+        <ul>
+          <li><a href="/web/arimr/arimr-or10-12-26">ARiMR/OR10/12/26 — Specjalista</a></li>
+        </ul>
+      </div>
+    </body></html>
+    """
+    src = SourceConfig(
+        name="ARiMR Podlaski",
+        url="https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski",
+        system="govpl",
+    )
+    items = parse_list_page(html, src, src.url)
+    assert len(items) == 1
+    assert items[0].link == "https://www.gov.pl/web/arimr/arimr-or10-12-26"
+
+
+def test_zus_parses_offers_and_skips_pagination():
+    html = """
+    <html><body>
+      <a href="/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace/-/erecruiter-job-offers/1/stanowisko-ds-nieruchomosci">Stanowisko ds. zarządzania nieruchomościami</a>
+      <a href="/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace/-/erecruiter-job-offers/1?_erecruiter_cur=2">&gt;&gt;</a>
+    </body></html>
+    """
+    src = SourceConfig(
+        name="ZUS Oddział w Białymstoku",
+        url="https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace",
+        system="zus",
+        filter_value="ZUS Oddział w Białymstoku",
+    )
+    items = parse_list_page(html, src, src.url)
+    assert len(items) == 1
+    assert "nieruchomościami" in items[0].title

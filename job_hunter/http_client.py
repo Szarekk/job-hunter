@@ -49,6 +49,43 @@ class HttpClient:
     async def fetch_text(self, url: str, timeout: Optional[int] = None) -> FetchResult:
         return await self._fetch(url, binary=False, timeout=timeout or self.timeout_seconds)
 
+    async def post_form(
+        self,
+        url: str,
+        data: dict[str, str],
+        timeout: Optional[int] = None,
+    ) -> FetchResult:
+        try:
+            async with self._sem:
+                async with self.session.post(
+                    url,
+                    data=data,
+                    headers=DEFAULT_HEADERS,
+                    timeout=aiohttp.ClientTimeout(total=timeout or self.timeout_seconds),
+                    allow_redirects=True,
+                ) as resp:
+                    if resp.status >= 400:
+                        return FetchResult(
+                            ok=False,
+                            url=url,
+                            final_url=str(resp.url),
+                            status=resp.status,
+                            error=f"HTTP {resp.status}",
+                        )
+                    raw = await resp.read()
+                    encoding = resp.charset or "utf-8"
+                    text = raw.decode(encoding, errors="replace")
+                    return FetchResult(
+                        ok=True,
+                        url=url,
+                        final_url=str(resp.url),
+                        status=resp.status,
+                        text=text,
+                        content_type=resp.headers.get("Content-Type", ""),
+                    )
+        except Exception as exc:
+            return FetchResult(ok=False, url=url, error=f"{type(exc).__name__}: {exc}")
+
     async def fetch_bytes(
         self,
         url: str,

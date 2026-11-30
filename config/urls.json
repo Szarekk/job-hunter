@@ -45,6 +45,22 @@
         "system": "ebip"
     },
     {
+        "name": "ZUS Oddział w Białymstoku",
+        "url": "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace",
+        "system": "zus",
+        "filter_value": "ZUS Oddział w Białymstoku"
+    },
+    {
+        "name": "ARiMR — Podlaski Oddział Regionalny (OR10)",
+        "url": "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski",
+        "system": "govpl"
+    },
+    {
+        "name": "KOWR — Oddział Terenowy w Białymstoku",
+        "url": "https://www.gov.pl/web/kowr/oferty-pracy2",
+        "system": "govpl"
+    },
+    {
         "name": "Urząd Miejski w Supraślu (urząd)",
         "url": "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/",
         "system": "wrota"

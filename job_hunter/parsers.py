@@ -131,6 +131,10 @@ def parse_list_page(html: str, source: SourceConfig, base_url: str) -> list[Offe
         items = _parse_umb(soup, source, base_url)
     elif system == "naszabiblioteka":
         items = _parse_naszabiblioteka(soup, source, base_url)
+    elif system == "govpl":
+        items = _parse_govpl(soup, source, base_url)
+    elif system == "zus":
+        items = _parse_zus(soup, source, base_url)
     else:
         items = []
 
@@ -410,6 +414,53 @@ def _parse_naszabiblioteka(soup: BeautifulSoup, source: SourceConfig, base_url: 
     return items
 
 
+def _parse_govpl(soup: BeautifulSoup, source: SourceConfig, base_url: str) -> list[OfferStub]:
+    items: list[OfferStub] = []
+    links = soup.select(".art-prev li a[href]") or soup.select("a.file-download[href]")
+    for a in links:
+        href = a.get("href", "").strip()
+        if not href:
+            continue
+        title = normalize_whitespace(a.get_text(" ", strip=True))
+        link = urljoin(base_url, href)
+        if _is_nav_garbage(title, link):
+            continue
+        items.append(
+            OfferStub(
+                id=link,
+                title=title,
+                link=link,
+                place=source.name,
+                system="gov.pl",
+                source_name=source.name,
+            )
+        )
+    return items
+
+
+def _parse_zus(soup: BeautifulSoup, source: SourceConfig, base_url: str) -> list[OfferStub]:
+    items: list[OfferStub] = []
+    for a in soup.select("a[href*='erecruiter-job-offers']"):
+        href = a.get("href", "").strip()
+        if not href or "?" in href:
+            continue
+        title = normalize_whitespace(a.get_text(" ", strip=True))
+        if not title or len(title) < 4 or title in (">>", "<<", "| →", "← |"):
+            continue
+        link = urljoin(base_url, href)
+        items.append(
+            OfferStub(
+                id=link,
+                title=title,
+                link=link,
+                place=source.name,
+                system="ZUS eRecruiter",
+                source_name=source.name,
+            )
+        )
+    return items
+
+
 def extract_detail_text_and_attachments(html: str, page_url: str, max_text_chars: int = 9000) -> tuple[str, list[tuple[str, str]]]:
     """
     Returns (cleaned_page_text, list of (attachment_url, label)) from an offer detail page.
@@ -440,18 +491,27 @@ def extract_detail_text_and_attachments(html: str, page_url: str, max_text_chars
         label = normalize_whitespace(a.get_text(" ", strip=True))
         combined = f"{full_url} {label}".lower()
 
+        classes = a.get("class") or []
         is_doc_link = (
             full_url.lower().endswith((".pdf", ".docx"))
             or ".pdf?" in full_url.lower()
             or ".docx?" in full_url.lower()
-            or "piwik_download" in (a.get("class") or [])
-            or "matomo_download" in (a.get("class") or [])
+            or "/attachment/" in full_url.lower()
+            or "file-download" in classes
+            or "piwik_download" in classes
+            or "matomo_download" in classes
         )
         if not is_doc_link:
             continue
-        # Only PDF and DOCX are supported cleanly (skip .doc / .odt / .zip / .xls)
+        # Only PDF and DOCX are supported cleanly (gov.pl /attachment/ URLs have MIME checked on download)
         lower_path = urlparse(full_url).path.lower()
-        if not (lower_path.endswith(".pdf") or lower_path.endswith(".docx") or "pdf" in combined):
+        if not (
+            lower_path.endswith(".pdf")
+            or lower_path.endswith(".docx")
+            or "pdf" in combined
+            or "docx" in combined
+            or "/attachment/" in lower_path
+        ):
             continue
         # Skip blank candidate forms & GDPR notices
         if any(bad in combined for bad in BOILERPLATE_ATTACHMENT_KEYWORDS):

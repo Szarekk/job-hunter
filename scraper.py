@@ -44,6 +44,7 @@ def load_sources(path: str) -> list[SourceConfig]:
             system=entry["system"],
             optional=bool(entry.get("optional", False)),
             max_items=int(entry.get("max_items", 25)),
+            filter_value=entry.get("filter_value"),
         )
         for entry in raw
     ]
@@ -65,7 +66,32 @@ async def fetch_source_offers(
             [],
         )
 
-    stubs = parse_list_page(res.text, source, res.final_url or source.url)
+    html_to_parse = res.text
+    final_url = res.final_url or source.url
+
+    # ZUS requires submitting the branch filter form to list only the Białystok branch
+    if source.system == "zus" and source.filter_value:
+        from bs4 import BeautifulSoup as _BS
+
+        soup = _BS(res.text, "lxml")
+        form = soup.select_one("form[action*='erecruiter']")
+        if form and form.get("action"):
+            form_data = {
+                inp["name"]: inp.get("value", "")
+                for inp in form.select("input[name]")
+                if inp.get("type") in ("hidden", "text")
+            }
+            form_data["organizationUnitId"] = source.filter_value
+            post_res = await http.post_form(form["action"], form_data)
+            if not post_res.ok:
+                return (
+                    SourceRunResult(source=source, status="error", error=post_res.error),
+                    [],
+                )
+            html_to_parse = post_res.text
+            final_url = post_res.final_url or final_url
+
+    stubs = parse_list_page(html_to_parse, source, final_url)
 
     # Auto-descend into current-year subpages on Wrota BIPs (e.g. "Nabory w 2026 roku")
     # In January also include previous year so late-December postings are not missed.

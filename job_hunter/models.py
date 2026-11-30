@@ -11,6 +11,7 @@ class SourceConfig:
     system: str
     optional: bool = False
     max_items: int = 25
+    filter_value: Optional[str] = None
 
 
 @dataclass

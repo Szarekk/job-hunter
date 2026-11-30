@@ -9,7 +9,7 @@
     "https://bipmopr.um.bialystok.pl/naborpracownikow/": 0,
     "https://bip-wup.podlaskie.eu/praca_wup/": 0,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/": 0,
-    "https://bip.wfosigw.bialystok.pl/wfb/praca": 0,
+    "https://bip.wfosigw.bialystok.pl/wfb/praca": 1,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": 0,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": 0,
     "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": 0,
@@ -38,10 +38,13 @@
     "https://bip-zswczb-stbialystok.podlaskie.eu/nabory-na-stanowiska-urzednicze/": 0,
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
-    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 1,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 3,
-    "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 4,
+    "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
+    "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
+    "https://www.gov.pl/web/kowr/oferty-pracy2": 0
   },
   "source_empty_streaks": {
     "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze": 0,
@@ -79,7 +82,9 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0
   },
   "source_seen_items": {
     "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze": true,
@@ -117,7 +122,9 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": true,
     "https://pb.edu.pl/pracownicy/aktualnosci/": true,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": true,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": true
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": true,
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": true,
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": true
   },
   "offers": {
     "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-gospodarki-komunalnej-i-ochrony-srodowiska-3.html": {
@@ -3901,13 +3908,13 @@
     },
     "https://bipmopr.um.bialystok.pl/naborpracownikow/bottom-content": {
       "first_seen": 1796044138,
-      "updated_at": 1796046129,
+      "updated_at": 1796047702,
       "status": "error",
       "title": "Przejdź do stopki (dane kontaktowe)",
       "source": "MOPR Białystok",
       "reject_reason": "fetch_error",
       "scores": {},
-      "error_count": 1
+      "error_count": 2
     },
     "https://bipmopr.um.bialystok.pl/naborpracownikow/kierownik-zespolu-ds-pieczy-zastepczej.html": {
       "first_seen": 1796044138,
@@ -8723,6 +8730,146 @@
         "is_expired": 0.0707,
         "is_salary_too_low": 0.357,
         "is_management_role": 0.01
+      }
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-inspektorinspektorka-w-departament-infrastruktury-i-transportu-z-dnia-2026-11-30.html": {
+      "first_seen": 1796047702,
+      "updated_at": 1796047702,
+      "status": "seeded",
+      "title": "inspektor/inspektorka",
+      "source": "Urząd Marszałkowski Województwa Podlaskiego",
+      "reject_reason": null,
+      "scores": {
+        "is_low_tier_without_salary": 0.0351,
+        "is_accounting_role": 0.0221,
+        "is_expired": 0.0364,
+        "disqualified_education_or_certs": 0.0521,
+        "is_salary_too_low": 0.4431,
+        "not_fulltime_permanent_uop": 0.0281,
+        "disqualified_public_sector_exp": 0.0111,
+        "is_physical_or_academic_role": 0.0132,
+        "is_management_role": 0.0226,
+        "is_job_posting": 0.99
+      }
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-inspektorinspektorka-w-biuro-edukacji-z-dnia-2026-11-30.html": {
+      "first_seen": 1796047702,
+      "updated_at": 1796047702,
+      "status": "seeded",
+      "title": "inspektor/inspektorka",
+      "source": "Urząd Marszałkowski Województwa Podlaskiego",
+      "reject_reason": null,
+      "scores": {
+        "is_low_tier_without_salary": 0.0329,
+        "disqualified_education_or_certs": 0.0842,
+        "is_management_role": 0.0239,
+        "is_salary_too_low": 0.4221,
+        "not_fulltime_permanent_uop": 0.04,
+        "is_accounting_role": 0.0343,
+        "disqualified_public_sector_exp": 0.0358,
+        "is_expired": 0.0195,
+        "is_job_posting": 0.99,
+        "is_physical_or_academic_role": 0.0387
+      }
+    },
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace/-/erecruiter-job-offers/1/stanowisko-ds_-zarzadzania-nieruchomosciami/21478": {
+      "first_seen": 1796047702,
+      "updated_at": 1796047702,
+      "status": "rejected",
+      "title": "Stanowisko ds. zarządzania nieruchomościami",
+      "source": "ZUS Oddział w Białymstoku",
+      "reject_reason": "not_a_job_offer",
+      "scores": {
+        "is_expired": 0.7175,
+        "not_fulltime_permanent_uop": 0.2799,
+        "is_physical_or_academic_role": 0.1877,
+        "is_low_tier_without_salary": 0.2241,
+        "disqualified_public_sector_exp": 0.2249,
+        "is_management_role": 0.0576,
+        "is_salary_too_low": 0.159,
+        "disqualified_education_or_certs": 0.3802,
+        "is_job_posting": 0.2742,
+        "is_accounting_role": 0.0258
+      }
+    },
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace/-/erecruiter-job-offers/1/stanowisko-ds_-orzecznictwa/21433": {
+      "first_seen": 1796047702,
+      "updated_at": 1796047702,
+      "status": "seeded",
+      "title": "Stanowisko ds. orzecznictwa",
+      "source": "ZUS Oddział w Białymstoku",
+      "reject_reason": null,
+      "scores": {
+        "disqualified_public_sector_exp": 0.1739,
+        "is_physical_or_academic_role": 0.1804,
+        "is_job_posting": 0.525,
+        "is_expired": 0.5727,
+        "is_management_role": 0.0363,
+        "not_fulltime_permanent_uop": 0.2739,
+        "is_accounting_role": 0.01,
+        "is_low_tier_without_salary": 0.2778,
+        "is_salary_too_low": 0.163,
+        "disqualified_education_or_certs": 0.4762
+      }
+    },
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace/-/erecruiter-job-offers/1/stanowisko-ds_-osob-migrujacych/21288": {
+      "first_seen": 1796047702,
+      "updated_at": 1796047702,
+      "status": "rejected",
+      "title": "Stanowisko ds. osób migrujących",
+      "source": "ZUS Oddział w Białymstoku",
+      "reject_reason": "not_a_job_offer",
+      "scores": {
+        "is_salary_too_low": 0.2045,
+        "is_expired": 0.6294,
+        "disqualified_education_or_certs": 0.2807,
+        "not_fulltime_permanent_uop": 0.2776,
+        "disqualified_public_sector_exp": 0.2204,
+        "is_physical_or_academic_role": 0.0125,
+        "is_job_posting": 0.1191,
+        "is_low_tier_without_salary": 0.285,
+        "is_management_role": 0.0138,
+        "is_accounting_role": 0.01
+      }
+    },
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace/-/erecruiter-job-offers/1/stanowisko-ds_-procesow-wyplat-i-budowy-oprogramowania-oraz-analiz-i-planowania/21157": {
+      "first_seen": 1796047702,
+      "updated_at": 1796047702,
+      "status": "rejected",
+      "title": "Stanowisko ds. procesów, wypłat i budowy oprogramowania oraz analiz i planowania",
+      "source": "ZUS Oddział w Białymstoku",
+      "reject_reason": "not_a_job_offer",
+      "scores": {
+        "is_salary_too_low": 0.1986,
+        "is_physical_or_academic_role": 0.0631,
+        "is_job_posting": 0.252,
+        "disqualified_public_sector_exp": 0.1851,
+        "not_fulltime_permanent_uop": 0.2504,
+        "disqualified_education_or_certs": 0.3797,
+        "is_low_tier_without_salary": 0.1917,
+        "is_management_role": 0.0121,
+        "is_accounting_role": 0.0206,
+        "is_expired": 0.6538
+      }
+    },
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace/-/erecruiter-job-offers/1/stanowisko-ds_-odwolan-nadzoru-i-obslugi-klientow-bialystok/21155": {
+      "first_seen": 1796047702,
+      "updated_at": 1796047702,
+      "status": "rejected",
+      "title": "Stanowisko ds. odwołań, nadzoru i obsługi klientów, Białystok",
+      "source": "ZUS Oddział w Białymstoku",
+      "reject_reason": "not_a_job_offer",
+      "scores": {
+        "is_physical_or_academic_role": 0.0426,
+        "is_low_tier_without_salary": 0.2649,
+        "is_management_role": 0.0432,
+        "is_job_posting": 0.2111,
+        "is_accounting_role": 0.0232,
+        "disqualified_education_or_certs": 0.2539,
+        "disqualified_public_sector_exp": 0.2096,
+        "not_fulltime_permanent_uop": 0.2191,
+        "is_salary_too_low": 0.1562,
+        "is_expired": 0.7
       }
     }
   }
