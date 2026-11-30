@@ -90,10 +90,16 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
             "type": "noul",
             "instructions": (
                 f"{edu_ctx} "
-                "Czy oferta w WYMAGANIACH NIEZBĘDNYCH (koniecznych) wyraźnie wymaga wykształcenia, stopnia lub uprawnień, "
-                "których kandydat jednoznacznie NIE posiada? "
-                "UWAGA: sama 'znajomość ustaw/przepisów' (którą można opanować przed rozmową) NIE jest dyskwalifikacją (odpowiedz NIE). "
-                "Wymagania 'dodatkowe/mile widziane' również NIE są dyskwalifikacją."
+                "Odpowiedz TAK, jeśli spełniony jest KTÓRYKOLWIEK z poniższych warunków: "
+                "(1) W WYMAGANIACH NIEZBĘDNYCH (koniecznych) wyraźnie wymagane są wykształcenie, tytuł magistra (II stopnia) "
+                "lub uprawnienia, których kandydat jednoznacznie NIE posiada; LUB "
+                "(2) W WYMAGANIACH DODATKOWYCH / PREFEROWANYCH wskazano konkretne preferowane kierunki studiów "
+                "(np. 'preferowane budownictwo', 'preferowane kierunki techniczne/drogowe/inżynieria środowiska/geodezja/informatyka/prawo/pedagogika/finanse'), "
+                "a na tej liście NIE ma administracji (ani szerszej dziedziny obejmującej administrację, jak nauki społeczne, ani logistyki). "
+                "WYJĄTKI (odpowiedz NIE): "
+                "- jeśli w wymaganiach dodatkowych/preferowanych jest samo 'wykształcenie wyższe magisterskie' (bez wykluczania administracji), NIE dyskwalifikuj; "
+                "- jeśli nie podano konkretnych preferowanych kierunków studiów albo administracja/nauki społeczne jest na liście, NIE dyskwalifikuj; "
+                "- sama 'znajomość ustaw/przepisów' (którą można opanować przed rozmową) NIE jest dyskwalifikacją."
             ),
         },
         "disqualified_public_sector_exp": {
