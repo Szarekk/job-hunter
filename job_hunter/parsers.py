@@ -468,9 +468,14 @@ def extract_detail_text_and_attachments(html: str, page_url: str, max_text_chars
     """
     soup = BeautifulSoup(html, "lxml")
 
-    # Select main content area when available to avoid menu/sidebar noise
+    # Select main content area when available to avoid mega-menu/sidebar noise
     main_area = (
-        soup.select_one(".component-page")
+        soup.select_one(".erecruiter-job-offers-portlet")
+        or soup.select_one(".zus-job-offers")
+        or soup.select_one(".main-column")
+        or soup.select_one(".main-col")
+        or soup.select_one(".component-main-content")
+        or soup.select_one(".component-page")
         or soup.select_one(".tresc_podstrony")
         or soup.select_one("main")
         or soup.select_one("#main")
@@ -535,7 +540,7 @@ def extract_detail_text_and_attachments(html: str, page_url: str, max_text_chars
     # Clean text extraction
     for tag in main_area.select("script, style, noscript, iframe, svg"):
         tag.decompose()
-    for tag in main_area.select("nav, .breadcrumb, .breadcrumbs, .pagination"):
+    for tag in main_area.select("nav, header, footer, aside, [role='navigation'], .breadcrumb, .breadcrumbs, .pagination"):
         tag.decompose()
 
     text = main_area.get_text(separator="\n", strip=True)
