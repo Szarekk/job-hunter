@@ -1,6 +1,5 @@
-aiohttp
-beautifulsoup4
-lxml
-requests
-ollamafreeapi
-pypdf
+aiohttp>=3.11,<4
+beautifulsoup4>=4.12,<5
+lxml>=5.3,<6
+pypdf>=5.0,<6
+python-docx>=1.1,<2

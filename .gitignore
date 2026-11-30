@@ -1,9 +1,12 @@
 env/
+.venv/
 __pycache__/
+.pytest_cache/
 samples/
 fetch_samples.py
 test_local.py
 raw_samples/
 *.html
 *.pyc
+*.log
 .DS_Store

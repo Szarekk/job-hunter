@@ -1,0 +1,23 @@
+{
+    "candidate_summary": "Mężczyzna z wykształceniem wyższym I stopnia (licencjat: administracja, specjalizacja administracja celna). Ponad 20 lat stażu pracy wyłącznie w sektorze prywatnym (0 lat w administracji publicznej/samorządowej; przysługuje mu maksymalny 20% dodatek stażowy). Doświadczenie: specjalista ds. logistyki (zamówienia, faktury, przelewy), przygotowywanie ofert w przetargach publicznych (systemy audiowizualne dla sektora publicznego), obsługa komputera i Excela, sprzedaż, fotografia. Prawo jazdy kat. B. Gotowy szybko nauczyć się dowolnych ustaw. Szuka wyłącznie pełnego etatu na umowę o pracę (bez umów na zastępstwo). Nie szuka stanowisk kierowniczych ani księgowych.",
+    "min_base_salary_pln": 6000,
+    "min_total_monthly_gross_pln": 7200,
+    "seniority_bonus_percent": 20,
+    "models": {
+        "decision_model": "gemini-decision-1",
+        "summary_model": "gemini-3.5-flash-lite",
+        "summary_fallback_model": "gemini-3.1-flash-lite"
+    },
+    "thresholds": {
+        "min_is_job_posting": 0.35,
+        "max_is_expired": 0.80,
+        "max_not_fulltime_permanent_uop": 0.78,
+        "max_disqualified_education_or_certs": 0.78,
+        "max_disqualified_public_sector_exp": 0.78,
+        "max_is_management_role": 0.78,
+        "max_is_accounting_role": 0.78,
+        "max_is_salary_too_low": 0.80,
+        "max_is_low_tier_without_salary": 0.80,
+        "borderline_warning_threshold": 0.45
+    }
+}

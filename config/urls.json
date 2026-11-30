@@ -1,0 +1,204 @@
+[
+    {
+        "name": "Urząd Miejski w Białymstoku (stanowiska urzędnicze)",
+        "url": "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze",
+        "system": "bialystok"
+    },
+    {
+        "name": "Urząd Miejski w Białymstoku (jednostki organizacyjne)",
+        "url": "https://www.bip.bialystok.pl/postepowania/nabor_do_jednostek_organizacyjny",
+        "system": "bialystok"
+    },
+    {
+        "name": "Starostwo Powiatowe w Białymstoku (urząd)",
+        "url": "https://bip-stbialystok.podlaskie.eu/nabornawolnestanowiskowstarostwiepowiatowymwbialymstokuok/",
+        "system": "wrota"
+    },
+    {
+        "name": "Starostwo Powiatowe w Białymstoku (jednostki powiatowe)",
+        "url": "https://bip-stbialystok.podlaskie.eu/nabory_na_wolne_stanowiska_urzdnicze_w_kach/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Marszałkowski Województwa Podlaskiego",
+        "url": "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/",
+        "system": "podlaskie"
+    },
+    {
+        "name": "MOPR Białystok",
+        "url": "https://bipmopr.um.bialystok.pl/naborpracownikow/",
+        "system": "wrota"
+    },
+    {
+        "name": "Wojewódzki Urząd Pracy w Białymstoku (WUP)",
+        "url": "https://bip-wup.podlaskie.eu/praca_wup/",
+        "system": "wrota"
+    },
+    {
+        "name": "Podlaski Zarząd Dróg Wojewódzkich (PZDW)",
+        "url": "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/",
+        "system": "wrota"
+    },
+    {
+        "name": "WFOŚiGW w Białymstoku",
+        "url": "https://bip.wfosigw.bialystok.pl/wfb/praca",
+        "system": "ebip"
+    },
+    {
+        "name": "Urząd Miejski w Supraślu (urząd)",
+        "url": "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Miejski w Supraślu (jednostki organizacyjne)",
+        "url": "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Miejski w Wasilkowie",
+        "url": "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Gminy Grabówka (urząd)",
+        "url": "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Gminy Grabówka (jednostki organizacyjne)",
+        "url": "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/jednostki-organizacyjne/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Miejski w Czarnej Białostockiej (urząd)",
+        "url": "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/ogloszenia-dotyczace-naboru/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Miejski w Czarnej Białostockiej (jednostki organizacyjne)",
+        "url": "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Gminy Dobrzyniewo Duże",
+        "url": "https://bip-ugdobrzyniewoduze.podlaskie.eu/Nab_kan/nab_kan.html",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Gminy Gródek (urząd)",
+        "url": "https://bip-uggrodek.podlaskie.eu/nabor-na-wolne-stanowiska-pracy/ogloszenie-naboru-na-wolne-stanowiska-w-urzedzie-gminy-grodek/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Gminy Gródek (jednostki organizacyjne)",
+        "url": "https://bip-uggrodek.podlaskie.eu/nabor-na-wolne-stanowiska-pracy/ogloszenie-naboru-na-wolne-stanowiska-w-jednostkach-organizacyjnych/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Miejski w Sokółce",
+        "url": "https://bip-umsokolka.podlaskie.eu/1d4c263c6346879/",
+        "system": "wrota"
+    },
+    {
+        "name": "Starostwo Powiatowe w Sokółce",
+        "url": "https://bip-stsokolka.podlaskie.eu/postpowania/nabornawolnestanowiska/",
+        "system": "wrota"
+    },
+    {
+        "name": "Urząd Miejski w Krynkach",
+        "url": "https://bip-umkrynki.podlaskie.eu/system-zatrudniania-pracownikow/nabor-na-wolne-stanowiska--pracy/",
+        "system": "wrota"
+    },
+    {
+        "name": "Powiatowy Zarząd Dróg w Białymstoku (PZD)",
+        "url": "https://bip-pzdb-stbialystok.podlaskie.eu/ofertapracy/",
+        "system": "wrota"
+    },
+    {
+        "name": "Teatr Wierszalin w Supraślu",
+        "url": "https://bip-tw.podlaskie.eu/ofertapracy/",
+        "system": "wrota"
+    },
+    {
+        "name": "Opera i Filharmonia Podlaska",
+        "url": "https://bip-fb.podlaskie.eu/Praca/",
+        "system": "wrota"
+    },
+    {
+        "name": "Podlaski Instytut Kultury (PIK)",
+        "url": "https://bip-pik.podlaskie.eu/ofertapracy/",
+        "system": "wrota"
+    },
+    {
+        "name": "Muzeum Podlaskie w Białymstoku",
+        "url": "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/",
+        "system": "wrota"
+    },
+    {
+        "name": "Książnica Podlaska",
+        "url": "https://bip-kp.podlaskie.eu/praca/",
+        "system": "wrota"
+    },
+    {
+        "name": "Podlaskie Muzeum Kultury Ludowej",
+        "url": "https://bip-pmkl.podlaskie.eu/praca-1.html",
+        "system": "wrota"
+    },
+    {
+        "name": "Xylopolis Centrum Sztuki i Nauki o Drewnie",
+        "url": "https://bip-xylopolis.podlaskie.eu/ofertapracy/oferty-pracy.html",
+        "system": "wrota"
+    },
+    {
+        "name": "Centrum Edukacji Nauczycieli w Białymstoku",
+        "url": "https://bip-cenb.podlaskie.eu/ofertapracy/",
+        "system": "wrota"
+    },
+    {
+        "name": "Białostocki Teatr Lalek (BTL)",
+        "url": "https://btl.nowybip.pl/ogloszenia",
+        "system": "lavina"
+    },
+    {
+        "name": "Rodzinny Dom Dziecka (Powiat Białostocki)",
+        "url": "https://bip-rdd-stbialystok.podlaskie.eu/nabory-na-wolne-stanowiska/",
+        "system": "wrota"
+    },
+    {
+        "name": "Dom Dziecka w Krasnem / Supraślu (Powiat Białostocki)",
+        "url": "https://bip-dds-stbialystok.podlaskie.eu/nabory_na_wolne_stanowiska_urzdnicze/",
+        "system": "wrota"
+    },
+    {
+        "name": "Zespół Szkół w Czarnej Białostockiej",
+        "url": "https://bip-zswczb-stbialystok.podlaskie.eu/nabory-na-stanowiska-urzednicze/",
+        "system": "wrota"
+    },
+    {
+        "name": "Biblioteka Publiczna w Sokółce",
+        "url": "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja",
+        "system": "naszabiblioteka"
+    },
+    {
+        "name": "Politechnika Białostocka",
+        "url": "https://pb.edu.pl/pracownicy/aktualnosci/",
+        "system": "pb"
+    },
+    {
+        "name": "Uniwersytet w Białymstoku (UwB)",
+        "url": "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis",
+        "system": "ebip"
+    },
+    {
+        "name": "Uniwersytet Medyczny w Białymstoku (UMB)",
+        "url": "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy",
+        "system": "umb",
+        "optional": true
+    },
+    {
+        "name": "OPS w Sokółce",
+        "url": "https://bip-ops-sokolka.bip.gov.pl/joboffers/index",
+        "system": "joboffers",
+        "optional": true
+    }
+]
