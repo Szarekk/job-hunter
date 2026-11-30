@@ -168,6 +168,13 @@ async def evaluate_single_offer(
         if is_direct_doc:
             doc_url = detail_res.final_url or stub.link
             attachments = await fetch_attachments(http, [(doc_url, stub.title)], max_files=1)
+            if not attachments:
+                return ProcessedOffer(
+                    content=OfferContent(stub=stub, page_text=""),
+                    decision=DecisionResult(passed=False, reject_reason="fetch_error"),
+                    status="error",
+                    error="Failed to download direct document offer",
+                )
             content = OfferContent(
                 stub=stub,
                 page_text="",
