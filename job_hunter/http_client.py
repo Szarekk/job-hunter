@@ -131,7 +131,14 @@ class HttpClient:
                             )
 
                         raw = await resp.read()
-                        encoding = resp.charset or "utf-8"
+                        encoding = resp.charset
+                        if not encoding:
+                            # Detect <meta charset=...> / Content-Type meta for legacy ISO-8859-2 / Windows-1250 BIPs
+                            head_ascii = raw[:4096].decode("ascii", errors="ignore")
+                            m = None
+                            import re as _re
+                            m = _re.search(r'charset=["\']?([a-zA-Z0-9_-]+)', head_ascii, _re.I)
+                            encoding = m.group(1) if m else "utf-8"
                         try:
                             text = raw.decode(encoding, errors="replace")
                         except LookupError:

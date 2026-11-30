@@ -43,6 +43,8 @@
     "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 2,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0
   },
+  "source_empty_streaks": {},
+  "source_seen_items": {},
   "offers": {
     "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-gospodarki-komunalnej-i-ochrony-srodowiska-3.html": {
       "first_seen": 1796042746,
@@ -5042,6 +5044,3270 @@
         "is_low_tier_without_salary": 0.9808,
         "is_management_role": 0.01
       }
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/dwa-stanowiska-podinspektora-w-departamencie-edukacji-5.html": {
+      "first_seen": 1775571548,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/dwa-stanowiska-referenta-w-departamencie-obslugi-mieszkancow-2.html": {
+      "first_seen": 1775571549,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-edukacji-28.html": {
+      "first_seen": 1775571551,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-komunikacji-spolecznej-14.html": {
+      "first_seen": 1775571552,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-zarzadzie-bialostockiej-komunikacji-miejskiej-11.html": {
+      "first_seen": 1775571554,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/inspektor-w-departamencie-geodezji-11.html": {
+      "first_seen": 1775571555,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/dwa-stanowiska-podinspektora-w-departamencie-gospodarki-komunalnej-i-ochrony-srodowiska.html": {
+      "first_seen": 1775571557,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/glowny-specjalista-do-spraw-nadzoru-inwestorskiego-w-branzy-sanitarnej-w-departamencie-inwestycji.html": {
+      "first_seen": 1775571558,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/glowny-specjalista-do-spraw-nadzoru-inwestorskiego-w-branzy-budowlanej-w-departamencie-inwestycji-6.html": {
+      "first_seen": 1775571559,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/inspektor-w-zarzadzie-drog-miejskich-17.html": {
+      "first_seen": 1775571561,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/ogloszenie-o-naborze---podinspektor-ds-inwestycji.html": {
+      "first_seen": 1775571566,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/pelnomocnik-do-spraw-informacji-niejawnych.html": {
+      "first_seen": 1775571568,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/zastepca-skarbnika-gminy.html": {
+      "first_seen": 1775571571,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/podinspektor-ds-inwestycji.html": {
+      "first_seen": 1775571573,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/inspektor-ds-ksiegowosci-budzetowej.html": {
+      "first_seen": 1775571575,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/glowny-specjalista-ds-ksiegowosci-budzetowej.html": {
+      "first_seen": 1775571577,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/nabor-na-stanowisko--zastepca-kierownika-referatu-organizacyjnego---05-etatu-inspektor-ds-szlaku-bioroznorodnosci---05-etatu.html": {
+      "first_seen": 1775571579,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/nabor-na-stanowisko-podinspektor-ds-wymiaru-i-podatkow-w-referacie-finansowo-budzetowym.html": {
+      "first_seen": 1775571581,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/nabor-na-stanowisko-podinspektor-w-referacie-gospodarki-odpadami-1.html": {
+      "first_seen": 1775571583,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/ogloszenie-o-naborze--inspektor-ds-zarzadzania-kryzysowego-ochrony-ppoz-i-ochrony-informacji-niejawnych.html": {
+      "first_seen": 1775571585,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/nabor-na-na-stanowisko-pracownik-gospodarczy-kierowca-kat-b.html": {
+      "first_seen": 1775571589,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/nabor-na-stanowisko-kierownika-mops-w-supraslu.html": {
+      "first_seen": 1775571591,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/dyrektor-przedszkola-samorzadowego-w-grabowce-oglasza-nabor-na-wolne-stanowisko-urzednicze-glownego-ksiegowego.html": {
+      "first_seen": 1775571593,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/dyrektora-zlobka-w-supraslu.html": {
+      "first_seen": 1775571596,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/dyrektor-sportowej-szkoly-podstawowej-im-ferdynanda-mareckiego-w-supraslu-ul-pilsudskiego-1-oglasza-nabor-na-wolne-stanowisko-sprzataczka.html": {
+      "first_seen": 1775571597,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/nabor-na-glownego-ksiegowego-zlobek-w-supraslu.html": {
+      "first_seen": 1775571599,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/konkurs-na-kandydata-na-stanowisko-dyrektora-przedszkola-samorzadowego-w-grabowce.html": {
+      "first_seen": 1775571601,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/miejski-osrodek-pomocy-spolecznej-mops-referent-2020-02-11-2020-02-25-otwarty.html": {
+      "first_seen": 1775571603,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/dyrektor-sportowej-szkoly-podstawowej-im-ferdynanda-mareckiego-w-supraslu-ul-pilsudskiego-1-oglasza-nabor-na-wolne-stanowisko-wozny.html": {
+      "first_seen": 1775571607,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/miejski-osrodek-pomocy-spolecznej-mops-referent-2020-02-11-2020-02-25-otwarty-1.html": {
+      "first_seen": 1775571609,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/ogloszenie-o-naborze-na-wolne-stanowisko-pracy-wozny-pelen-etat-w-sportowej-szkole-podstawowej-w-supraslu.html": {
+      "first_seen": 1775571611,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/konkurs-na-kandydata-na-stanowisko-dyrektora-sportowej-szkoly-podstawowej-w-supraslu.html": {
+      "first_seen": 1775571613,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/ponowne-ogloszenie-o-naborze-na-wolne-stanowisko-pracy-wozny-pelen-etat-w-sportowej-szkole-podstawowej-w-supraslu-1.html": {
+      "first_seen": 1775571615,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/zespol-szkolno-przedszkolny-w-ogrodniczkach-dyrektor-2019-03-27-2019-04-18-otwarty.html": {
+      "first_seen": 1775571617,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/nabor-na-stanowisko-referent-w-mops-w-supraslu.html": {
+      "first_seen": 1775571619,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/konkurs-na-kandydata-na-stanowisko-dyrektora-przedszkola-samorzadowego-w-sobolewie.html": {
+      "first_seen": 1775571621,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/konkurs-na-stanowisko-dyrektora-szkoly-podstawowej-w-sobolewie.html": {
+      "first_seen": 1775571623,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/konkurs-na-stanowisko-kierownika-miejskiego-osrodka-pomocy-spolecznej-w-supraslu.html": {
+      "first_seen": 1775571625,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/dyrektor-przedszkola-samorzadowego-w-sobolewie-oglasza-nabor-na-wolne-stanowisko-urzednicze-glownego-ksiegowego.html": {
+      "first_seen": 1775571627,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/zespol-szkol-sportowych-w-supraslu-inne-2019-07-03-2019-07-10-otwarty.html": {
+      "first_seen": 1775571629,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/informacja-o-wynikach-naboru.html": {
+      "first_seen": 1775571631,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/ogloszenie-o-naborze---kierownik-mops-w-supraslu.html": {
+      "first_seen": 1775571633,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/nabor-na-stanowisko-inspektora-w-miejskim-osrodku-pomocy-spolecznej-w-supraslu.html": {
+      "first_seen": 1775571635,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/mops-inspektor-04-02-2025.html": {
+      "first_seen": 1775571637,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/nabor-na-inspektora-w-miejskim-osrodku-pomocy-spolecznej-w-supraslu.html": {
+      "first_seen": 1775571639,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/nabor-na-stanowisko-glownego-ksiegowego-w-miejskim-osrodku-pomocy-spolecznej-w-supraslu.html": {
+      "first_seen": 1775571641,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/dyrektor-sportowej-szkoly-podstawowej-im-ferdynanda-mareckiego-w-supraslu-oglasza-nabor-na-wolne-stanowisko-urzednicze-glownego-ksiegowego-w-wymiarze-1-etatu-w-sportowej-szkole-podstawowej-im-ferdynanda-mareckiego-w-supraslu-ul-j-pilsudskie.html": {
+      "first_seen": 1775571642,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/dyrektor-przedszkola-samorzadowego-w-sobolewie-oglasza-nabor-na-wolne-stanowisko-urzednicze-glownego-ksiegowego-1.html": {
+      "first_seen": 1775571644,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/ogloszenie-konkursowe-na-kandydata-na-stanowisko-dyrektora-sportowej-szkoly-podstawowej-im-ferdynanda-mareckiego-w-supraslu.html": {
+      "first_seen": 1775571646,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/konkurs-na-kandydata-na-stanowisko-dyrektora-szkoly-podstawowej-im-elizy-orzeszkowej-w-sobolewie-1.html": {
+      "first_seen": 1775571648,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umsuprasl.wrotapodlasia.pl/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/konkurs-na-kandydata-na-stanowisko-dyrektora-szkoly-podstawowej-im-elizy-orzeszkowej-w-sobolewie.html": {
+      "first_seen": 1775571650,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "mailto:lukasz.jezior.kzb@suprasl.pl": {
+      "first_seen": 1775571650,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/2026-rok/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-podinspektor-w-referacie-infrastruktury-1.html": {
+      "first_seen": 1775571653,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/2026-rok/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-inspektor-w-referacie-infrastruktury.html": {
+      "first_seen": 1775571654,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/2026-rok/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-podinspektor-w-referacie-planowania-i-zagospodarowania.html": {
+      "first_seen": 1775571655,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/konkurs-na-kandydata-kandydatke-na-stanowisko-dyrektora-szkoly-podstawowej-w-czarnej-wsi-koscielnej.html": {
+      "first_seen": 1775571666,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-stanowisko-ds-mienia-komunalnego.html": {
+      "first_seen": 1775571668,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-stanowisko-ds-budzetowych---kasjer.html": {
+      "first_seen": 1775571670,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-stanowisko-ds-ewidencji-i-windykacji-naleznosci-podatkowych.html": {
+      "first_seen": 1775571672,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-wolne-stanowisko---kierowca-w-tym-kierowca-autobusu-szkolnego-w-wymiarze-11-etatu-2.html": {
+      "first_seen": 1775571674,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/konkurs-na-kandydata-na-stanowisko-dyrektora-szkoly-podstawowej-w-czarnej-wsi-koscielnej-1.html": {
+      "first_seen": 1775571676,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/konkurs-na-kandydata-na-stanowisko-dyrektora-szkoly-podstawowej-w-czarnej-wsi-koscielnej.html": {
+      "first_seen": 1775571678,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-wolne-stanowisko---kierowca-w-tym-kierowca-autobusu-szkolnego-w-wymiarze-11-etatu-1.html": {
+      "first_seen": 1775571680,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-o-naborze-kandydatow-na-stanowisko-ds-zagospodarowania-przestrzennego-umowa-o-prace-na-czas-zastepstwa-1.html": {
+      "first_seen": 1775571682,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-o-naborze-na-stanowisko-dspromocji-i-wspolpracy-z-organizacjami-pozarzadowymi.html": {
+      "first_seen": 1775571684,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/ogloszenie-o-naborze-na-stanowisko-samorzadowe--sekretarz-szkoly-w-szkole-podstawowej-nr-2-im-r-traugutta-w-czarnej-bialostockiej.html": {
+      "first_seen": 1775571688,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/dyrektor-zlobka-samorzadowego-w-czarnej-bialostockiej-oglasza-nabor-na-wolne-stanowisko-opiekuna-1.html": {
+      "first_seen": 1775571690,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/informacja-o-wynikach-naboru-na-stanowisko-pracy-glownej-ksiegowej-w-zlobku-samorzadowym-w-czarnej-bialostockiej.html": {
+      "first_seen": 1775571692,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/lista-kandydatow-spelniajacych-wymagania-formalne-na-wolne-stanowisko-glowna-ksiegowa-zlobka-samorzadowego-w-czarnej-bialostockiej.html": {
+      "first_seen": 1775571694,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/dyrektor-szkoly-podstawowej-nr-1-im-jana-pawla-ii-w-czarnej-bialostockiej-oglasza-nabor-na-stanowisko-intendenta.html": {
+      "first_seen": 1775571696,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/dyrektor-zlobka-samorzadowego-w-czarnej-bialostockiej-oglasza-nabor-na-stanowisko-sprzataczki.html": {
+      "first_seen": 1775571698,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/dyrektor-zlobka-samorzadowego-w-czarnej-bialostockiej-oglasza-nabor-na-wolne-stanowisko-opiekuna.html": {
+      "first_seen": 1775571700,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/nabor-na-stanowisko-pomoc-nauczyciela-w-szkole-podstawowej-nr-1-im-jana-pawla-ii-w-czarnej-bialostockiej-1.html": {
+      "first_seen": 1775571701,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/nabor-na-stanowisko-glownej-ksiegowej-w-zlobku-samorzadowym.html": {
+      "first_seen": 1775571703,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/nabor-na-stanowisko-pomoc-nauczyciela-w-szkole-podstawowej-nr-1-im-jana-pawla-ii-w-czarnej-bialostockiej.html": {
+      "first_seen": 1775571705,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bipsokolka.pl/burmistrz-sokolki/zarzadzenia-burmistrza-sokolki/2026/1834/": {
+      "first_seen": 1775571707,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-kierownicze-stanowisko-urzednicze-dyrektora-wydzialu-wydzialu-geodezji-katastru-i-nieruchomosci-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-22-grudnia-2025-r-o-godz-900-1.html": {
+      "first_seen": 1775571722,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze.html": {
+      "first_seen": 1775571728,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze-na-wolne-stanowisko-pomocnicze---kancelisty-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-1.html": {
+      "first_seen": 1775571739,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze-na-wolne-stanowisko-pomocnicze---kancelisty-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-6-lutego-2026-r-o-godz-1200.html": {
+      "first_seen": 1775571742,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze-na-wolne-stanowisko-kancelisty-w-starostwie-powiatowym-w-sokolce.html": {
+      "first_seen": 1775571752,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-audytora-wewnetrznego-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-9-stycznia-2026-r-o-godz-900.html": {
+      "first_seen": 1775571755,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-kierownicze-stanowisko-urzednicze-dyrektora-wydzialu-wydzialu-geodezji-katastru-i-nieruchomosci-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-22-grudnia-2025-r-o-godz-900.html": {
+      "first_seen": 1775571758,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-kierownicze-stanowisko-urzednicze-dyrektora-wydzialu-inwestycji-i-zamowien-publicznych-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-22-grudnia-2025-r-o-godz-900-901.html": {
+      "first_seen": 1775571762,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-kierownicze-stanowisko-urzednicze-dyrektora-wydzialu-inwestycji-i-zamowien-publicznych-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-22-grudnia-2025-r-o-godz-900.html": {
+      "first_seen": 1775571768,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-kierownicze-stanowisko-urzednicze-dyrektora-wydzialu-inwestycji-i-zamowien-publicznych-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-22-grudnia-2025-r-o-godz-900-1.html": {
+      "first_seen": 1775571771,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-kierownicze-stanowisko-urzednicze-dyrektora-wydzialu-oswiaty-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-22-grudnia-2025-r-o-godz-900.html": {
+      "first_seen": 1775571775,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-audytora-wewnetrznego-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-8-grudnia-2025-r-o-godz-900.html": {
+      "first_seen": 1775571784,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/starostwopowiatowe/udostepnianieinformacjipublicznej_1/wniosek-o-udostepnienie-informacji-publicznej.html": {
+      "first_seen": 1775571788,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.gov.pl/": {
+      "first_seen": 1775571788,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "http://sokolka-powiat.pl/": {
+      "first_seen": 1775571789,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/ochrona_danych_osobowych/": {
+      "first_seen": 1775571793,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-uggrodek.wrotapodlasia.pl/nabor-na-wolne-stanowiska-pracy/ogoszenie_naboru_na_wolne_stanowisko_kierownicze/": {
+      "first_seen": 1775571806,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-uggrodek.wrotapodlasia.pl/nabor-na-wolne-stanowiska-pracy/ogloszenie-naboru-na-wolne-stanowiska-w-jednostkach-organizacyjnych/": {
+      "first_seen": 1775571808,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-uggrodek.wrotapodlasia.pl/nabor-na-wolne-stanowiska-pracy/ogloszenie-naboru-na-wolne-stanowiska-w-urzedzie-gminy-grodek/": {
+      "first_seen": 1775571810,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-uggrodek.wrotapodlasia.pl/nabor-na-wolne-stanowiska-pracy/archiwum/": {
+      "first_seen": 1775571811,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-glowny-specjalista-w-departamencie-cyfryzacji-z-dnia-2026-04-02.html": {
+      "first_seen": 1775571813,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-informatyk-2-etaty-w-departamencie-cyfryzacji-z-dnia-2026-04-02.html": {
+      "first_seen": 1775571814,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-glowny-specjalista-w-departamencie-infrastruktury-i-transportu-z-dnia-2026-03-26.html": {
+      "first_seen": 1775571814,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-fb.podlaskie.eu/Praca/muzyk-orkiestry-skrzypaczkaskrzypek.html": {
+      "first_seen": 1775571821,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-fb.podlaskie.eu/Praca/muzyk-i-glos-waltornistkawaltornista.html": {
+      "first_seen": 1775571822,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-fb.podlaskie.eu/Praca/osoba-do-wykonywania-czynnosci-krawieckich.html": {
+      "first_seen": 1775571823,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-fb.podlaskie.eu/cms/page/link/11": {
+      "first_seen": 1775571825,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-fb.podlaskie.eu/cms/page/link/255": {
+      "first_seen": 1775571826,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-specjalista-ds-realizacji-imprez-w-dziale-spodki.html": {
+      "first_seen": 1775571851,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-dwa-stanowiska-specjalista-oraz-mlodszy-specjalista-ds-projektow-w-dziale-edukacji-i-projektow.html": {
+      "first_seen": 1775571852,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-pracownik-sekretariatu.html": {
+      "first_seen": 1775571854,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-glowny-ksiegowy.html": {
+      "first_seen": 1775571855,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-specjalista-ds-projektow-graficznych.html": {
+      "first_seen": 1775571857,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-mlodszy-specjalista-ds-edukacji.html": {
+      "first_seen": 1775571858,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-glowny-specjalista-ds-projektow.html": {
+      "first_seen": 1775571859,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko--pracownik-gospodarczy.html": {
+      "first_seen": 1775571860,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-mlodszy-specjalista-ds-kultury-ludowej.html": {
+      "first_seen": 1775571862,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/cms/page/link/3": {
+      "first_seen": 1775571863,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pik.podlaskie.eu/cms/page/link/23": {
+      "first_seen": 1775571865,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/specjalistaspecjalistka-informatyk-km-1.html": {
+      "first_seen": 1775571868,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/mlodszy-dokumentalista-mlodsza-dokumentalistka.html": {
+      "first_seen": 1775571869,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/dane-podstawowe.html": {
+      "first_seen": 1775571875,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/status-prawny.html": {
+      "first_seen": 1775571876,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/struktura_1/": {
+      "first_seen": 1775571878,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/rada-muzeum-1.html": {
+      "first_seen": 1775571879,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/przedmiot-dzialalnosci-i-kompetencje.html": {
+      "first_seen": 1775571880,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/zasady_funkcjonowania/": {
+      "first_seen": 1775571881,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/zamowienia-publiczne-1.html": {
+      "first_seen": 1775571882,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/dokumentacja-kontroli-w-instytucji.html": {
+      "first_seen": 1775571884,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/dostepnosc.html": {
+      "first_seen": 1775571885,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/wniosek-o-udostepnienie-informacji-publicznej.html": {
+      "first_seen": 1775571887,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/ochrona-danych-osobowych-1.html": {
+      "first_seen": 1775571888,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/elektroniczna-skrzynka-podawcza.html": {
+      "first_seen": 1775571889,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-xylopolis.podlaskie.eu/ofertapracy/nabor-na-glownego-specjaliste-w-dziale-wystaw.html": {
+      "first_seen": 1775571892,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-rdd-stbialystok.wrotapodlasia.pl/nabory-na-wolne-stanowiska/17022022-r-glowny-ksiegowy-14-etatu.html": {
+      "first_seen": 1775571911,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-rdd-stbialystok.wrotapodlasia.pl/nabory-na-wolne-stanowiska/26102021-r---glowny-ksiegowy-14-etatu.html": {
+      "first_seen": 1775571913,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-dds-stbialystok.wrotapodlasia.pl/nabory_na_wolne_stanowiska_urzdnicze/17022022-r-glowny-ksiegowy-34-etatu.html": {
+      "first_seen": 1775571917,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-dds-stbialystok.wrotapodlasia.pl/nabory_na_wolne_stanowiska_urzdnicze/26102021-r--26102021-r---glowny-ksiegowy-34-etatu.html": {
+      "first_seen": 1775571919,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-dds-stbialystok.wrotapodlasia.pl/nabory_na_wolne_stanowiska_urzdnicze/nabory_w_roku_2018/": {
+      "first_seen": 1775571921,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-zswczb-stbialystok.wrotapodlasia.pl/nabory-na-stanowiska-urzednicze/16052025-r---nabor-na-stanowisko-glownego-ksiegowego--34-etatu.html": {
+      "first_seen": 1775571925,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-zswczb-stbialystok.wrotapodlasia.pl/nabory-na-stanowiska-urzednicze/nabor-na-wolne.html": {
+      "first_seen": 1775571927,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-zswczb-stbialystok.wrotapodlasia.pl/nabory-na-stanowiska-urzednicze/nabor-na-stanowisko-glowny-ksiegowy-ksiegowy.html": {
+      "first_seen": 1775571929,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab_kan.html": {
+      "first_seen": 1775571935,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/gminny-osrodek-pomocy-spolecznej-oglasza-nabor-na-stanowisko---pracownik-socjalny-2-etety.html": {
+      "first_seen": 1775571937,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/wyniki_naboru_na_stanowisko_pracownika_socjalnego/": {
+      "first_seen": 1775571939,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab_pod_ds_planowania_przestrzennego/": {
+      "first_seen": 1775571941,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab_inspektor_ds_zam_publicznych/": {
+      "first_seen": 1775571945,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor_kandydatow_na_stanowisko__glowny_ksiegowy/": {
+      "first_seen": 1775571947,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/pon_nabor_kand_na_stan__inspektor_ds_zam_publ/": {
+      "first_seen": 1775571949,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabr_kand_stan_pod_dsois/": {
+      "first_seen": 1775571952,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab_kand_na_st_ds_obs_inf/": {
+      "first_seen": 1775571954,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab_kand_na_stan_peln_ds_oswiaty/": {
+      "first_seen": 1775571956,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab_kand_podins_ds_ks_budz_i_vat/": {
+      "first_seen": 1775571958,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab_kand_na_stan__podinsp_ds_utrz_drog/": {
+      "first_seen": 1775571960,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor_na_opiekuna_klubu_malucha/": {
+      "first_seen": 1775571962,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/po_kierownika_klubu_malucha_kolejny_nabor_opiekun/": {
+      "first_seen": 1775571964,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/na_na_stan_podinsp_ds_zam_publ/": {
+      "first_seen": 1775571966,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/pon_nab_na_st_podinsp_ds_zam_publ/": {
+      "first_seen": 1775571968,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/pon_nab_na_st_pdzpipsz/": {
+      "first_seen": 1775571970,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-stan-pins-ds-wod-kan-rgk/": {
+      "first_seen": 1775571972,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-stan-podisnp-ds-ksieg-budz-vat-w-referacie-finansowym/": {
+      "first_seen": 1775571974,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-referenta-ds-obywa-stan-ds-pozamilit-ogniw-obr/": {
+      "first_seen": 1775571976,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektora-ds-wodnokanalizacyjnych/": {
+      "first_seen": 1775571978,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-stan-podins-ds-org-kadr-2022/": {
+      "first_seen": 1775571980,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-stan-pdos-2022/": {
+      "first_seen": 1775571981,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-ml-refer-ds-ochr-ppoz-i-osp/": {
+      "first_seen": 1775571983,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-poin-2023/": {
+      "first_seen": 1775571985,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-na-stan-podinspektor-ds-inwestycji-i-pozyskiwania-srodkow/": {
+      "first_seen": 1775571987,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-wolne-stanowisko-kierownika-klubu-senior-wymiar-czasu-pracy/": {
+      "first_seen": 1775571989,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-wolne-stanowisko-inspektora-ds-wodno-kanalizacyjnych/": {
+      "first_seen": 1775571991,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-kierownika-klubu-senior/": {
+      "first_seen": 1775571993,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-audytora-wewnetrznego-w-urzedzie-gminy-dobrzyniewo-duze/": {
+      "first_seen": 1775571994,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-poidnspektora-ds-utrzymania-drog/": {
+      "first_seen": 1775571996,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-audytora-wewnetrznego-w-ugdd-1-5-241029/": {
+      "first_seen": 1775571998,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektora-ds-zamowien-publicznych-i-pozyskiwania-srodkow-zewnetrznych/": {
+      "first_seen": 1775572000,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-referenta-ds-obywatelskich-05-etatu-i-samodzielne-stanowisko-ds-poo-oraz-zk-05-etatu/": {
+      "first_seen": 1775572002,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-podinspektora-ds-ksiegowosci/": {
+      "first_seen": 1775572004,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-audytora-wewnetrznego-w-urzedzie-gminy-dobrzyniewo-duze-15-etatu/": {
+      "first_seen": 1775572006,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektor-ds-ksiegowosci-budzetowej-i-roliczen-vat-2025/": {
+      "first_seen": 1775572008,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-urzednicze-podinspektor-ds-podatkow-i-oplat-lokalnych-2025/": {
+      "first_seen": 1775572010,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektora-ds-obywatelskich-05-etatu-w-referacie-spraw-obywatelskich-i-inspektora-ds-usc-05/": {
+      "first_seen": 1775572012,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektora-ds-promocji-gminy-w-referacie-organizacyjnym/": {
+      "first_seen": 1775572014,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektora-ds-usc/": {
+      "first_seen": 1775572016,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-podinspektora-ds-obywatelskich-w-referacie-spraw-obywatelskich-0925/": {
+      "first_seen": 1775572018,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-kandydatow-na-stanowisko-podinspektor-ds-oswiaty/": {
+      "first_seen": 1775572019,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/link/3": {
+      "first_seen": 1775572021,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.podlaskie.eu/Nab_kan/nab-na-stan-podinspektor-ds-inwestycji-i-pozyskiwania-srodkow/nabor-na-stanowisko-podinspektor-ds-inwestycji-i-pozyskiwania-srodkow-zewnetrznych.html": {
+      "first_seen": 1775572046,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-poin-2023/nabor-na-stanowisko-pelnomocnika-ds-ochrony-informacji-niejawnych.html": {
+      "first_seen": 1775572048,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nab-ml-refer-ds-ochr-ppoz-i-osp/nabor-na-stanowisko-mlodszego-referenta-ds-ochrony-ppoz-i-osp.html": {
+      "first_seen": 1775572050,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nab-stan-pdos-2022-p.1149512.html": {
+      "first_seen": 1775572052,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nab-stan-podins-ds-org-kadr-2022-p.1149506.html": {
+      "first_seen": 1775572054,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nab-insp-ds-wod-kan-p.1149502.html": {
+      "first_seen": 1775572056,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-ref-ds-ob-stan-ds-pozamilit-ogniw-obr-zarz-kryz-p.1149497.html": {
+      "first_seen": 1775572058,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-na-stanowisko-podisnpektor-ds-ksiegowosci-budzetowej-i-rozliczen-vat-w-referacie-finansowym-p.1149476.html": {
+      "first_seen": 1775572060,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-na-stanowisko-podinspektor-ds-wodno-kanalizacyjnych-w-referacie-gospodarki-komunalnej-p.1149469.html": {
+      "first_seen": 1775572062,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-kandydatow-na-stanowisko---podisnpektor-ds-ksiegowosci-budzetowej-p.1149460.html": {
+      "first_seen": 1775572064,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/ponowny-nabor-na-stanowisko-podinspektora-ds-zamowien-publicznych-i-pozyskiwania-srodkow-zewnetrznych-p.1149422.html": {
+      "first_seen": 1775572067,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/ponowny-nabor-na-stanowisko-podinspektora-ds-zamowien-publicznych-i-pozyskiwania-srodkow-zewnetrznych-p.1149418.html": {
+      "first_seen": 1775572069,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-na-stanowisko-podinspektora-ds-zamowien-publicznych-i-pozyskiwania-srodkow-zewnetrznych-p.1149408.html": {
+      "first_seen": 1775572071,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/po-kierownika-klubu-malucha-oglasza-kolejny-nabor-na-stanowisko-opiekunaopiekunki-dzieciecegodzieciecej-zatrudnionegoej-do-opieki-nad-dziecmi-w-ramach-projektu-pod-malinowa-chmurka---utworzenie-miejsca-opieki-nad-dzieckiem-do-lat-3-w-dobrzy-p.1149329.html": {
+      "first_seen": 1775572073,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/po-kierownika-klubu-malucha-oglasza-nabor-na-opiekunaopiekunki-dzieciecegodzieciecej-zatrudnionegoej-do-opieki-nad-dziecmi-w-ramach-projektu-pod-malinowa-chmurka---utworzenie-miejsca-opieki-nad-dzieckiem-do-lat-3-w-dobrzyniewie-duzym-nr-pro-p.1149327.html": {
+      "first_seen": 1775572075,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-kandydatow-na-stanowisko---podinspektor-ds-utrzymania-drog-p.1149284.html": {
+      "first_seen": 1775572076,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-kandydatow-na-stanowisko---podinspektor-ds-ksiegowosci-budzetowej-i-rozliczen-vat-p.1149249.html": {
+      "first_seen": 1775572079,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-kandydatow-na-stanowisko---pelnomocnik-ds-obslugi-informatycznej-p.1149242.html": {
+      "first_seen": 1775572081,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nab_kand_na_st_ds_obs_inf-s.115758.html": {
+      "first_seen": 1775572083,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-kandydatow-na-stanowisko---podinspektor-ds-organizacyjnych-i-spolecznych-p.1149236.html": {
+      "first_seen": 1775572085,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/pon-nabor-kandydatow-na-stanowisko---inspektor-ds-zamowien-publicznych-p.1149220.html": {
+      "first_seen": 1775572087,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nabor-kandydatow-na-stanowisko-glowny-ksiegowy-p.1149218.html": {
+      "first_seen": 1775572090,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nab-inspektor-ds-zamowien-publicznych-p.1149213.html": {
+      "first_seen": 1775572092,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/nab-podinspektor-ds-planowania-przestrzennego-p.1149212.html": {
+      "first_seen": 1775572094,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/gminny-osrodek-pomocy-spolecznej-oglasza-nabor-na-stanowisko---pracownik-socjalny-2-etety-p.1149163.html": {
+      "first_seen": 1775572096,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/cms/page/wyniki-naboru-na-stanowisko-pracownika-socjalnego-w-gminnym-osrodku-pomocy-spolecznej-w-dobrzyniewie-duzym-p.1149171.html": {
+      "first_seen": 1775572098,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-pmkl.podlaskie.eu/praca-1.html": {
+      "first_seen": 1775581066,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-ochrony-ludnosci-1.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-ochrony-ludnosci.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-planowania-przestrzennego.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-oplaty-za-gospodarowanie-odpadami-1.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-pozyskiwania-funduszy.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-nadzoru-wlascicielskiego-1.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-wymiaru-podatkow-i-oplat.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-na-wolne-stanowisko-urzed-ds-kancelaryjnych-i-obslugi-mieszkancow.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/oglasza-nabor-kandydatow-na-wolne-stanowisko-urzednicze-ds-audytu-wewnetrznego.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-jednostka-biuro-ds-rozwoju-i-programow-miedzynarodowych/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/spektakl-komediowy-genialny-pomysl/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-specjalista-ds-nauki/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/sprawozdanie-rektor-politechniki-bialostockiej-z-dzialalnosci-uczelni-za-rok-akademicki-2024-2025/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-miejscu-pracy-mozliwosci-awansu-na-stanowisko-p-o-kanclerza-politechniki-bialostockiej/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-miejscu-pracy-mozliwosci-awansu-sekretariat-wydzialu-elektrycznego-oferta-wylacznie-dla-pracownikow-uczelni/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/zasady-podwyzek-wynagrodzen-w-politechnice-bialostockiej-w-2026-roku/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-miejscu-pracy-mozliwosci-awansu-sekcja-swiadczen-dla-studentow/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-miejscu-pracy-mozliwosci-awansu-instytut-inzynierii-srodowiska-i-energetyki-oferta-skierowana-wylacznie-do-pracownikow-uczelni/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-miejscu-pracy-mozliwosci-awansu-centrum-transferu-technologii-pb/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/spektakl-komediowy-genialny-pomysl-dofinansowanie-z-zfss/": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/26610,Wydzial-Historii-Uniwersytetu-w-Bialymstoku-poszukuje-pracownika-do-sekretariatu.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/26499,Uniwersytet-w-Bialymstoku-poszukuje-pracownika-do-Dzialu-Wspolpracy-Miedzynarodo.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/26460,Uniwersytet-w-Bialymstoku-poszukuje-pracownika-do-Dzialu-Wspolpracy-Miedzynarodo.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/26204,Uniwersytet-w-Bialymstoku-poszukuje-osoby-do-pracy-w-Dziale-Ewidencji-Inwentaryz.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/26151,Uniwersytet-w-Bialymstoku-poszukuje-pracownika-do-Dzialu-Projektow.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/25428,Oferta-pracy-na-stanowisku-specjalisty-ds-transferu-technologii-na-Uniwersytecie.html": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial-organizacji-i-kontroli/ogloszenia_o_prace/zgoda_przyszle_rekrutacje.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial-organizacji-i-kontroli/strona_oferty_pracy/eng_zgoda_przyszle_rekrutacje.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial-organizacji-i-kontroli/ogloszenia_o_prace/klauzula_ubiegajacy_sie_o_zatrudnienie.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial-organizacji-i-kontroli/strona_oferty_pracy/eng_klauzula_ubiegajacy_sie_o_zatrudnienie_eng_%281%29.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/cbk_30.04.2026.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/2026/ogloszenie_pacjent_symulowany.zip": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/samodzielny_referent_ds._projektow_01.2026.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_nr_4_o_konkursie_na_stanowisko_post-doc_2024_sonata_19_eng-2.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/starszy_technik_ogloszenie10.2025.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/csm_ogloszenie.zip": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_konkurs_iii_student_doktorant_stypendysta_sonata_19_eng.doc": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/2025/ogloszenie_praca_chemia_lekowdocx.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/s_ogloszenie_o_konkursie_ii_na_stanowisko_stypendysta-student_opus_28_na_str._int..docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/s_ogloszenie_o_konkursie_na_stanowisko_stypendysta-student_opus_28_na_str._int..docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/d_ogloszenie_o_konkursie_na_stanowisko_stypendysta-doktorant_opus_28_na_str._int..docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_nr_3_o_konkursie_na_stanowisko_post-doc_2024_sonata_19_eng.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/human_pluripotent_stem_cell_scientists_.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/2025_03_04_ii_konkurs_na_stanowisko_student-stypendysta_opus_19.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/ogloszenie_bioinformatyk.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/2_ogloszenie_nr_2_o_konkursie_na_stanowisko_post-doc_2024_sonata_19_eng.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_o_konkursie_na_stanowisko_post-doc_2024_sonata_19_-_eng%281%29.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_studenta-doktorant-stypendysty_1_sonata_19_-_eng.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_studenta-doktorant-stypendysty_2_sonata_19_-_eng.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/aktualnosci/2023/oferta_pracy_cbk.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/skmbt_c364e23031311390.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_rozstrzygnietym_konkursie.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_wyborze_na_stanowisko_starszego_technika_-_projekt_vamp.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_starszego_technika_1_etat.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/starszy_technik_z_umiejetnosciami.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/starszy_technik.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_starszego_technika_do_analizy_materialu_2_etaty.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_starszego_technika_3_etaty.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_konkursie_postdoc.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/sc284e21042913300.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/oferta_pracy_na_www.zip": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_konkursie_student_stypendysta.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_it_data_analyst_joinus4health_23.03.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_scientist_2_joinus4health.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_scientist_1_joinus4health.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_it_data_analyst_joinus4health_21.03.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_it_data_analyst_joinus4health_15.03.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/konkurs_na_stanowisko_it_joinus4health.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/skm_224e21020311570.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/1.rekrutacja_separation_techniques_-_1_18.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/1.rekrutacja_separation_techniques_-_2_18.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rekrutacja_proteomic_specjalist_16-18_miesiecy.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rekrutacja_proteomic_specjalist_20_miesiecy.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_rozstrzygnieciu_konkursu%281%29.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie.zip": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/2kl.chorob_pluc.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rozstrzygniecie_konkursu_z_dn._9.07.2020.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rozstrzygniecie_konkursu_z_dnia_22_czerwca_2020_r..pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rozstrzygniecie_konkursu_z_dnia_29.05.2020_na_stanoiwsko_post-doc.jpg": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rozstrzygniecie_konkursu_z_dnia_13.05.2020_na_stanoiwsko_post-doc.jpg": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rozstrzygniecie_konkursu_z_dnia_16.04.2020_na_stanoiwsko_post-doc.jpg": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_rozstrzygnieciu_ofert.jpg": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_wyborze_studenci_stypendysci_nanokompozyty.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomonienie.zip": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/doc02165420191015104216.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/wynik--konkursukp.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rekrutacja_technik_laboratoryjny_w_2019.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/wynik_rozmowy_kwalifikacyjnej_na_stanowisko_starszy_technik.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/oferta_pracy_vamp-6_na_stanowisko_technika_1_etat_pl-3.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/wynik_rozmowy_kwalifikacyjnej_na_stanowisko_post-doc.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rekrutacja_medical_doktor.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rekrutacja_molecular_analyst.pdf": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/rekrutacja_dodatkowa.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_o_naborze_do_pracy_w_zakresie_biobankowania_tkanek.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/oferta_pracy_na_stanowisko_technika_metabolomika.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/oferta_pracy_na_stanowisko_technika_proteomika.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/oferta_pracy_na_stanowisko_technika_transkryptomiki.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/konkurs_student_1.doc": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/rekrutacja2.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/rekrutacja1.docx": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/oferta_pracy_dla_laureatow_fnp.doc": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.umb.edu.pl/pl/zarzadzenie/4856/zarzadzenie-nr-175-2024": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "mailto:naruszenia@umb.edu.pl": {
+      "first_seen": 1775589044,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze-na-wolne-stanowisko-pomocnicze--pomoc-administracyjna-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-15-kwietnia-2026-r-o-godz-1200.html": {
+      "first_seen": 1775665141,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-miejsce-pracy-dzial-kontroli-wewnetrznej/": {
+      "first_seen": 1775665141,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bipkrynki.wrotapodlasia.pl/system-zatrudniania-pracownikow/nabor-na-wolne-stanowiska--pracy/zarzadzenie-kierownika.html": {
+      "first_seen": 1775751687,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/urzad-gminy-dobrzyniewo-duze-oglasza-nabor-na-stanowisko-kierownik-klubu-senior-12-etatu/": {
+      "first_seen": 1775751687,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-stanowisko-ds-mienia-komunalnego-1.html": {
+      "first_seen": 1776097133,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-inwestycji-liniowych.html": {
+      "first_seen": 1776269395,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bipsokolka.pl/burmistrz-sokolki/zarzadzenia-burmistrza-sokolki/2026/2013/": {
+      "first_seen": 1776441911,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bipsokolka.pl/burmistrz-sokolki/zarzadzenia-burmistrza-sokolki/2026/2010/": {
+      "first_seen": 1776441911,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bipsokolka.pl/burmistrz-sokolki/zarzadzenia-burmistrza-sokolki/2026/2007/": {
+      "first_seen": 1776441911,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/ogloszenie-o-naborze-na-wolne-stanowisko-urzednicze-ds-obslugi-rady-miejskiej.html": {
+      "first_seen": 1776441911,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bipkrynki.wrotapodlasia.pl/system-zatrudniania-pracownikow/nabor-na-wolne-stanowiska--pracy/zarzadzenie-kierownika-miejsko-gminnego-osrodka-1.html": {
+      "first_seen": 1776874370,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/skladanie-wnioskow-o-doplate-do-ulgowych-uslug-i-swiadczen-socjalnych/": {
+      "first_seen": 1776962804,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-stanowisko-ds-mienia-komunalnego-2.html": {
+      "first_seen": 1777046888,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-stanowisko-dziennikarza-w-radio-akadera/": {
+      "first_seen": 1777308355,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/202604oordynator-koordynatorka_badan_klinicznych.docx": {
+      "first_seen": 1777395440,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-starszy-inspektor-w-departamencie-promocji-gospodarczej-i-programow-interreg-w-departament-promocji-gospodarczej-i-programow-interreg-z-dnia-2026-04-29.html": {
+      "first_seen": 1777481182,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-glowny-specjalista-w-departamencie-inwestycji-w-departament-inwestycji-z-dnia-2026-04-28.html": {
+      "first_seen": 1777481182,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/dlaczego-w-politechnice-bialostockiej-coraz-czesciej-uzywamy-slowa-zajecia/": {
+      "first_seen": 1777481182,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-biurze-zarzadzania-efektywnoscia-energetyczna-1.html": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-biurze-bezpieczenstwa-informacji-3.html": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-inwestycji-3.html": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-organizacyjnym-i-nadzoru-9.html": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-strategii-i-rozwoju-7.html": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-w-sprawie-ogloszenia-naboru-na-wolne-stanowisko-urzednicze-podinspektora-w-referacie-wspolnej-obslugi-kadrowej-jednostek-organizacyjnych-powiatu-sokolskiego-w-wydziale-finansowym-w-starostwie-powiatowym-w-sokolce.html": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-inspektor-w-biurze-podlaskiego-centrum-produktu-lokalnego-w-biuro-podlaskiego-centrum-produktu-lokalnego-z-dnia-2026-04-29.html": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-podinspektorapodinspektorki-ds-ochrony-srodowiska/": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-podinspektorapodinspektorki-ds-obywatelskich/": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-stanowisko-referenta-lub-specjalisty-w-sekretariacie-wydzialu-inzynierii-zarzadzania/": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-na-stanowisko-referent-ds-marketingu/": {
+      "first_seen": 1777555514,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-zastepca-dyrektora-w-departamencie-kultury-i-dziedzictwa-narodowego-w-departament-kultury-i-dziedzictwa-narodowego-z-dnia-2026-05-05.html": {
+      "first_seen": 1777999527,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektorainspektorki-ds-usc/": {
+      "first_seen": 1777999527,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/rekrutacja_cdd-_informatyk.docx": {
+      "first_seen": 1777999527,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/rekrutacja_cdd_22.05.2026_-technik.docx": {
+      "first_seen": 1777999527,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-podinspektor-w-departament-zarzadzania-funduszami-i-programami-z-dnia-2026-05-06.html": {
+      "first_seen": 1778086009,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-inspektor-w-departament-spraw-personalnych-z-dnia-2026-05-06.html": {
+      "first_seen": 1778086009,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/oferta_pracy_pracownik_gospodarczy_zaklad_anatomii_05.2026.doc": {
+      "first_seen": 1778086009,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-inspektor-w-departamencie-europejskiego-funduszu-spolecznego-w-umwp-w-bialymstoku-w-departament-europejskiego-funduszu-spolecznego-z-dnia-2026-05-06.html": {
+      "first_seen": 1778172995,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-zswczb-stbialystok.wrotapodlasia.pl/nabory-na-stanowiska-urzednicze/nabor-kandydatakandydatki-na-stanowisko-sekretarza-szkoly-od-01072026r-na-zastepstwo.html": {
+      "first_seen": 1778172995,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-podinspektorapodinspektorki-ds-ochrony-srodowiska_1/": {
+      "first_seen": 1778520457,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.podlaskie.eu/Nab_kan/nabor-na-stanowisko-podinspektorapodinspektorki-ds-ochrony-srodowiska_1/nabor-na-stanowisko-podinspektorapodinspektorki-ds-ochrony-srodowiska-260511.html": {
+      "first_seen": 1778520457,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-referent-specjalista-dziekanat-wi/": {
+      "first_seen": 1778520457,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-referent-specjalista-sekretariat-we/": {
+      "first_seen": 1778520457,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-stanowisko-ds-kadr-i-dzialalnosci-gospodarczej.html": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-kierownika-dzialu-nauki-w-pionie-prorektora-ds-nauki-pb/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-lub-kandydatki-na-stanowisko-nauczyciela-w-alo-pb-pedagog/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-lub-kandydatki-na-stanowisko-nauczyciela-w-alo-pb-matematyka/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-lub-kandydatki-na-stanowisko-nauczyciela-w-alo-pb-j-polski/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-lub-kandydatki-na-stanowisko-nauczyciela-w-alo-pb-j-angielski/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-lub-kandydatki-na-stanowisko-nauczyciela-w-alo-pb-informatyka/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-lub-kandydatki-na-stanowisko-nauczyciela-w-alo-pb-historia-i-edukacja-obywatelska/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-nauczyciel-nauczycielka-biologii/": {
+      "first_seen": 1778778283,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-ugdobrzyniewoduze.wrotapodlasia.pl/Nab_kan/nabor-na-stanowisko-inspektorainspektorki-ds-ochrony-srodowiska/": {
+      "first_seen": 1778864053,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-stanowisko-referenta-lub-specjalisty-w-sekretariacie-wydzialu-inzynierii-zarzadzania-2/": {
+      "first_seen": 1778864053,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-edukacji-29.html": {
+      "first_seen": 1779125539,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-do-pracy-na-samodzielnym-stanowisku-ds-uslug-komercyjnych/": {
+      "first_seen": 1779125539,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-kierownika-sekcji-telewizji-akademickiej-platon-tv/": {
+      "first_seen": 1779125539,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-kierownika-dzialu-infrastruktury-i-bezpieczenstwa-informacji/": {
+      "first_seen": 1779125539,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydatki-kandydata-na-stanowisko-kierownika-dzialu-systemow-i-uslug-cyfrowych/": {
+      "first_seen": 1779125539,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-dyrektora-centrum-uslug-informatycznych/": {
+      "first_seen": 1779125539,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-umczarnabialostocka.wrotapodlasia.pl/nabor-pracownikow/ogloszenia-dotyczace-naboru/ogloszenie-dotyczace-naboru-na-stanowisko-ds-kancelaryjnych-sportu-i-profilaktyki-zdrowotnej.html": {
+      "first_seen": 1779212428,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-glowny-specjalista-w-departamencie-inwestycji-w-departament-inwestycji-z-dnia-2026-05-21.html": {
+      "first_seen": 1779469921,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-prezydenta-miasta-7.html": {
+      "first_seen": 1779818232,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-zarzadzie-bialostockiej-komunikacji-miejskiej-12.html": {
+      "first_seen": 1779904925,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-do-obslugi-swiadczen-dla-studentow/": {
+      "first_seen": 1779904925,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/2026-rok/podinspektor-1.html": {
+      "first_seen": 1780343803,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/2026-rok/podinspektor.html": {
+      "first_seen": 1780343803,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-inspektor-w-departamencie-infrastruktury-i-transportu-w-departament-infrastruktury-i-transportu-z-dnia-2026-05-29.html": {
+      "first_seen": 1780343803,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/2026-rok/nabor-na-stanowisko-urzednicze-inspektor-infrastruktury.html": {
+      "first_seen": 1780425900,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-specjalisty-w-biurze-ds-rozwoju-i-programow-miedzynarodowych/": {
+      "first_seen": 1780425900,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-kierownika-dzialu-mobilnosci-i-obslugi-umow-miedzynarodowych/": {
+      "first_seen": 1780425900,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-kierownika-dzialu-projektow-miedzynarodowych-erasmus-i-nawa/": {
+      "first_seen": 1780425900,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/politechnika-bialostocka-poszukuje-kandydata-kandydatki-na-stanowisko-referenta-lub-specjalisty-w-dziekanacie-wydzialu-informatyki/": {
+      "first_seen": 1780512626,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenia-naboru.html": {
+      "first_seen": 1780680126,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/dwa-stanowiska-referenta-w-urzedzie-stanu-cywilnego.html": {
+      "first_seen": 1781285982,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-w-sprawie-naboru-na-wolne-stanowisko-urzednicze-glownego-specjalisty-w-referacie-do-spraw-odnawialnych-zrodel-energii-i-zarzadzania-energia-w-wydziale-do-spraw-odnawialnych-zrodel-energii-i-zarzadzania-energia-w-starostwie-powiat.html": {
+      "first_seen": 1781550370,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-na-stanowisku-kierownika-dzialu-dzial-projektow-miedzynarodowych-erasmus-i-nawa-dpm/": {
+      "first_seen": 1781550370,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta-pracy-na-stanowisko-specjalistaspecjalistka-dsadministracyjno-finansowychkm-z-dnia-2026-06-10.html": {
+      "first_seen": 1781636172,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta-pracy-na-stanowisko-obsluga-zwiedzajacych-w-ratuszu-km-z-dnia-2026-06-09.html": {
+      "first_seen": 1781636172,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta-pracy-na-stanowisko-specjalistaspecjalistka-dsobronnych-kryzysowych-i-ochrony-zbiorow-na-wypadek-szczegolnych-zagrozen-km-z-dnia-2026-04-10.html": {
+      "first_seen": 1781636172,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/specjalista--czlonek-podzespolu-ds-budowy-w-projekcie-budowa-muzeum-blogoslawionego-ksiedza-jerzego-popieluszki.html": {
+      "first_seen": 1781636172,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/specjalista-ds-utrzymania-bazy-technicznej.html": {
+      "first_seen": 1781636172,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta-pracy-na-stanowisko-przewodnik-muzealny.html": {
+      "first_seen": 1781636172,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta-pracy-na-stanowisko-dyrektor-z-dnia-2019-12-30.html": {
+      "first_seen": 1781636172,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-stanowisku-pracy-mozliwosci-awansu-sekcja-ds-ryzyka-2/": {
+      "first_seen": 1781718637,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/ogloszenie_praca_zaklad_chemii_nieorganicznej_i_analitycznej__.docx": {
+      "first_seen": 1781718637,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-finansow-miasta-16.html": {
+      "first_seen": 1781889693,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/informacja-o-wolnym-miejscu-pracy-mozliwosci-awansu-na-stanowisku-referenta-w-dziale-mobilnosci-i-obslugi-umow-miedzynarodowych/": {
+      "first_seen": 1781889693,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze-na-wolne-stanowisko-pomocnicze--kancelista-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-25-czerwca-2026-r-o-godz-1200.html": {
+      "first_seen": 1782154242,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-stsokolka.wrotapodlasia.pl/postpowania/nabornawolnestanowiska/ogloszenie-o-konkursie-na-kandydata-na-stanowisko-kierownika-powiatowego-zakladu-aktywnosci-zawodowej-w-sokolce.html": {
+      "first_seen": 1782407767,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta-pracy-na-stanowisko-obsluga-zwiedzajacych-w-muzeum-podlaskim-w-bialymstoku-w-oddziale-muzeum-ikon-w-supraslu-z-dnia-2026-06-25.html": {
+      "first_seen": 1782407767,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta-pracy-na-stanowisko-obsluga-zwiedzajacych-w-muzeum-podlaskim-w-bialymstoku-w-oddziale-muzeum-wnetrz-palacowych-w-choroszczy-z-dnia-2026-06-25.html": {
+      "first_seen": 1782407767,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/specjalista-do-spraw-bezpieczenstwa-i-higieny-pracy-w-biurze-zarzadzania-kadrami.html": {
+      "first_seen": 1782754977,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-inspektorinspektorka-w-departamencie-infrastruktury-i-transportu-w-departament-infrastruktury-i-transportu-z-dnia-2026-07-03.html": {
+      "first_seen": 1783360042,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/oferta-pracy-na-stanowisko-glowny-specjalistaglowna-specjalistka-w-departament-finansow-z-dnia-2026-07-06.html": {
+      "first_seen": 1783444920,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-organizacyjnym-i-nadzoru-10.html": {
+      "first_seen": 1783617828,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/dwa-stanowiska-podinspektora-w-departamencie-edukacji-6.html": {
+      "first_seen": 1783963050,
+      "status": "legacy",
+      "title": "",
+      "source": "",
+      "reject_reason": null,
+      "scores": {}
     }
   }
 }

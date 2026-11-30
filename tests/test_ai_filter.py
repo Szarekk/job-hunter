@@ -1,4 +1,5 @@
 import json
+import pytest
 from job_hunter.ai_filter import apply_decision_rules, build_decision_questions
 
 
@@ -76,6 +77,22 @@ def test_rejects_non_job_posting():
     res = apply_decision_rules(scores, _default_thresholds())
     assert res.passed is False
     assert res.reject_reason == "not_a_job_offer"
+
+
+def test_empty_scores_raises_error():
+    with pytest.raises(ValueError):
+        apply_decision_rules({}, _default_thresholds())
+
+
+def test_missing_score_adds_warning():
+    scores = {
+        "is_job_posting": 0.96,
+        "is_expired": 0.05,
+        # intentionally omit other keys
+    }
+    res = apply_decision_rules(scores, _default_thresholds())
+    assert res.passed is True
+    assert any("Brak oceny AI" in w for w in res.warnings)
 
 
 def test_build_questions_contains_all_9_keys():

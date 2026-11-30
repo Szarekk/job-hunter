@@ -1,7 +1,7 @@
 from __future__ import annotations
 
+from datetime import date
 import re
-from typing import Iterable
 from urllib.parse import urljoin, urlparse
 
 from bs4 import BeautifulSoup, Tag
@@ -65,8 +65,15 @@ BOILERPLATE_ATTACHMENT_KEYWORDS = (
     "zarzadzenie_w_sprawie_regulaminu",
 )
 
-# Year-archive folder patterns like /2024-rok/ or /2023/
-OLD_YEAR_PATTERN = re.compile(r"\b(201\d|202[0-4])\b")
+YEAR_TOKEN_PATTERN = re.compile(r"\b(20\d{2})\b")
+
+
+def _is_old_year_folder(title: str, today: date | None = None) -> bool:
+    if len(title) >= 35:
+        return False
+    cutoff = (today or date.today()).year - 1
+    years = [int(y) for y in YEAR_TOKEN_PATTERN.findall(title)]
+    return bool(years) and max(years) < cutoff
 
 
 def normalize_whitespace(text: str) -> str:
@@ -197,8 +204,8 @@ def _parse_wrota(soup: BeautifulSoup, source: SourceConfig, base_url: str) -> li
             continue
         if "/cms/page/link/" in link.lower() or "pagination" in link.lower() or "page=" in link.lower():
             continue
-        # Skip obvious old year folders (e.g. "Nabory w 2023 roku", "2022 rok")
-        if OLD_YEAR_PATTERN.search(title) and len(title) < 35:
+        # Skip obvious old year folders (older than previous year, e.g. "Nabory w 2023 roku")
+        if _is_old_year_folder(title):
             continue
         items.append(
             OfferStub(

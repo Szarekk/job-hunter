@@ -25,7 +25,7 @@ REASON_LABELS = {
     "public_sector_exp": "Wymagany staż pracy w administracji publicznej / samorządowej",
     "management_role": "Stanowisko kierownicze",
     "accounting_role": "Stanowisko księgowe / rachunkowe",
-    "salary_too_low": "Wynagrodzenie poniżej wymaganego progu (6000 zł zasadnicze / 7200 zł brutto z dodatkami)",
+    "salary_too_low": "Wynagrodzenie poniżej wymaganego progu z profilu kandydata",
     "low_tier_without_salary": "Najniższe stanowisko (referent / podinspektor / pomocnicze) bez podanych wysokich widełek",
 }
 
@@ -45,6 +45,14 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
     min_base = int(profile.get("min_base_salary_pln", 6000))
     min_total = int(profile.get("min_total_monthly_gross_pln", 7200))
     bonus_pct = int(profile.get("seniority_bonus_percent", 20))
+    edu_ctx = profile.get(
+        "education_and_certs_context",
+        profile.get("candidate_summary", ""),
+    )
+    pub_exp_ctx = profile.get(
+        "public_sector_exp_context",
+        profile.get("candidate_summary", ""),
+    )
 
     return {
         "is_job_posting": {
@@ -79,13 +87,7 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
         "disqualified_education_or_certs": {
             "type": "noul",
             "instructions": (
-                "Kandydat ma WYKSZTAŁCENIE WYŻSZE I STOPNIA (licencjat z administracji, specjalizacja administracja celna), "
-                "prawo jazdy kat. B, obsługuje komputer i Excel, ma doświadczenie w logistyce, zamówieniach, przetargach i fakturach. "
-                "NIE ma tytułu magistra (II stopnia), NIE ma wykształcenia ani uprawnień medycznych/pielęgniarskich, "
-                "budowlanych/architektonicznych/inżynierskich/geodezyjnych, prawniczych (mgr prawa / aplikacja), "
-                "pedagogicznych/nauczycielskich/psychologicznych/pracy socjalnej/opiekuna w żłobku, informatycznych (dyplom IT), "
-                "artystycznych/muzycznych/baletowych/aktorskich, "
-                "uprawnień SEP/elektrycznych/BHP, prawa jazdy kat. C/D/E ani stopnia naukowego (dr/hab.). "
+                f"{edu_ctx} "
                 "Czy oferta w WYMAGANIACH NIEZBĘDNYCH (koniecznych) wyraźnie wymaga wykształcenia, stopnia lub uprawnień, "
                 "których kandydat jednoznacznie NIE posiada? "
                 "UWAGA: sama 'znajomość ustaw/przepisów' (którą można opanować przed rozmową) NIE jest dyskwalifikacją (odpowiedz NIE). "
@@ -95,8 +97,7 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
         "disqualified_public_sector_exp": {
             "type": "noul",
             "instructions": (
-                "Kandydat ma ponad 20 lat ogólnego stażu pracy, ale WYŁĄCZNIE w sektorze prywatnym "
-                "(0 lat stażu w administracji publicznej, samorządowej ani jednostkach sektora finansów publicznych). "
+                f"{pub_exp_ctx} "
                 "Czy oferta w WYMAGANIACH NIEZBĘDNYCH (koniecznych) wyraźnie wymaga stażu pracy lub doświadczenia "
                 "konkretnie w administracji publicznej, samorządowej, urzędach lub jednostkach sektora finansów publicznych? "
                 "Jeśli wymagany jest wyłącznie ogólny staż pracy (np. 'minimum 3 lata stażu pracy' bez wymogu budżetówki) "
@@ -152,8 +153,14 @@ def apply_decision_rules(
     thresholds: dict[str, float],
 ) -> DecisionResult:
     """Apply high-recall rejection rules and borderline warning flags to Decision API scores."""
+    if not scores:
+        raise ValueError("Empty decision scores — cannot safely evaluate offer")
+
+    warnings: list[str] = []
     min_job = thresholds.get("min_is_job_posting", 0.35)
-    if scores.get("is_job_posting", 1.0) < min_job:
+    if "is_job_posting" not in scores:
+        warnings.append("Brak oceny AI dla kryterium is_job_posting — zweryfikuj ręcznie")
+    elif scores["is_job_posting"] < min_job:
         return DecisionResult(passed=False, reject_reason="not_a_job_offer", scores=scores)
 
     checks = [
@@ -168,21 +175,25 @@ def apply_decision_rules(
     ]
 
     for score_key, thresh_key, default_thresh, reason in checks:
+        if score_key not in scores:
+            continue
         limit = thresholds.get(thresh_key, default_thresh)
-        if scores.get(score_key, 0.0) >= limit:
+        if scores[score_key] >= limit:
             return DecisionResult(passed=False, reject_reason=reason, scores=scores)
 
-    # Passed! Collect borderline warnings for human review
+    # Passed! Collect borderline warnings & missing-score warnings for human review
     warn_floor = thresholds.get("borderline_warning_threshold", 0.45)
-    warnings: list[str] = []
     for score_key, _, _, _ in checks:
-        val = scores.get(score_key, 0.0)
+        if score_key not in scores:
+            warnings.append(f"Brak oceny AI dla kryterium {score_key} — zweryfikuj ręcznie")
+            continue
+        val = scores[score_key]
         if val >= warn_floor:
             label = WARNING_LABELS.get(score_key, score_key)
             warnings.append(f"{label} (p={val:.2f})")
 
-    if scores.get("is_job_posting", 1.0) < 0.65:
-        warnings.append(f"Niska pewność, że to aktywny nabór (p={scores.get('is_job_posting', 0.0):.2f})")
+    if "is_job_posting" in scores and scores["is_job_posting"] < 0.65:
+        warnings.append(f"Niska pewność, że to aktywny nabór (p={scores['is_job_posting']:.2f})")
 
     return DecisionResult(passed=True, warnings=warnings, scores=scores)
 
@@ -317,6 +328,9 @@ class GeminiFilter:
                 if val is not None:
                     scores[q_id] = float(val)
 
+        if not scores:
+            raise RuntimeError("Gemini Decisions API zwróciło pustą mapę odpowiedzi 'answers'")
+
         result = apply_decision_rules(scores, self.profile.get("thresholds", {}))
         result.usage = data.get("usage", {})
         return result
@@ -420,7 +434,8 @@ class GeminiFilter:
                         else parsed.get("pewnosc_dopasowania", "wysoka")
                     ),
                 )
-            except Exception:
+            except Exception as exc:
+                print(f"[AI Summary] Model {model_name} nie zadziałał: {exc}", flush=True)
                 continue
 
         # Deterministic fallback so a valid passing offer is never lost

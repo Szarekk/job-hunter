@@ -66,9 +66,14 @@ async def fetch_source_offers(
     stubs = parse_list_page(res.text, source, res.final_url or source.url)
 
     # Auto-descend into current-year subpages on Wrota BIPs (e.g. "Nabory w 2026 roku")
+    # In January also include previous year so late-December postings are not missed.
     if source.system == "wrota" and stubs:
-        curr_year = str(date.today().year)
-        year_folder_pat = re.compile(rf"^(nabory\s+w\s+|rok\s+)?{curr_year}(\s+r\.?|\s+roku?)?$", re.I)
+        today = date.today()
+        target_years = {str(today.year)}
+        if today.month == 1:
+            target_years.add(str(today.year - 1))
+        years_alt = "|".join(sorted(target_years))
+        year_folder_pat = re.compile(rf"^(nabory\s+w\s+|rok\s+)?({years_alt})(\s+r\.?|\s+roku?)?$", re.I)
         expanded: list[OfferStub] = []
         seen: set[str] = set()
         for stub in stubs:
@@ -93,12 +98,10 @@ async def fetch_source_offers(
     )
 
 
-async def process_single_offer(
+async def evaluate_single_offer(
     http: HttpClient,
     ai: GeminiFilter,
-    notifier: DiscordNotifier,
     stub: OfferStub,
-    send_discord: bool,
     seed_mode: bool,
 ) -> ProcessedOffer:
     detail_res = await http.fetch_text(stub.link)
@@ -140,20 +143,12 @@ async def process_single_offer(
         )
 
     summary = await ai.summarize_offer(content, decision)
-    processed = ProcessedOffer(
+    return ProcessedOffer(
         content=content,
         decision=decision,
         summary=summary,
         status="seeded" if seed_mode else "notified",
     )
-
-    if send_discord:
-        sent = await notifier.send_offer(processed)
-        if not sent and notifier.webhook_url:
-            processed.status = "error"
-            processed.error = "Discord webhook delivery failed"
-
-    return processed
 
 
 async def run_pipeline(args: argparse.Namespace) -> int:
@@ -166,6 +161,12 @@ async def run_pipeline(args: argparse.Namespace) -> int:
     send_discord = not (args.dry_run or args.seed)
     save_history = not args.dry_run
     webhook_url = os.getenv("DISCORD_WEBHOOK") if send_discord else None
+
+    if send_discord and not webhook_url:
+        raise RuntimeError(
+            "Brak zmiennej środowiskowej DISCORD_WEBHOOK! "
+            "Ustaw sekret DISCORD_WEBHOOK albo uruchom z flagą --dry-run lub --seed."
+        )
 
     connector = aiohttp.TCPConnector(limit=20)
     async with aiohttp.ClientSession(connector=connector) as session:
@@ -229,23 +230,36 @@ async def run_pipeline(args: argparse.Namespace) -> int:
                 async with offer_sem:
                     try:
                         res = await asyncio.wait_for(
-                            process_single_offer(
+                            evaluate_single_offer(
                                 http=http,
                                 ai=ai,
-                                notifier=notifier,
                                 stub=stub,
-                                send_discord=send_discord,
                                 seed_mode=args.seed,
                             ),
-                            timeout=240,
+                            timeout=360,
                         )
                     except asyncio.TimeoutError:
                         res = ProcessedOffer(
                             content=OfferContent(stub=stub, page_text=""),
                             decision=DecisionResult(passed=False, reject_reason="timeout"),
                             status="error",
-                            error="Offer processing timed out (>240s)",
+                            error="Offer evaluation timed out (>360s)",
                         )
+                    except Exception as exc:
+                        res = ProcessedOffer(
+                            content=OfferContent(stub=stub, page_text=""),
+                            decision=DecisionResult(passed=False, reject_reason="unexpected_error"),
+                            status="error",
+                            error=f"{type(exc).__name__}: {exc}",
+                        )
+
+                # Send Discord notification outside wait_for so a timeout never causes duplicates
+                if send_discord and res.status == "notified":
+                    sent = await notifier.send_offer(res)
+                    if not sent:
+                        res.status = "error"
+                        res.error = "Discord webhook delivery failed"
+
                 completed += 1
                 if completed % 10 == 0 or completed == total_to_check:
                     print(
@@ -286,11 +300,22 @@ async def run_pipeline(args: argparse.Namespace) -> int:
             failed_required_now = [r for r in required_sources if r.status == "error"]
 
             for sr in source_results:
-                streak = history.record_source_outcome(sr.source.url, ok=(sr.status != "error"))
-                if not sr.source.optional and sr.status == "error":
-                    if streak >= 2 or len(failed_required_now) > max(1, int(0.25 * len(required_sources))):
+                err_streak, empty_streak = history.record_source_outcome(
+                    sr.source.url,
+                    ok=(sr.status != "error"),
+                    item_count=sr.total_found,
+                )
+                if not sr.source.optional:
+                    if sr.status == "error" and (
+                        err_streak >= 2
+                        or len(failed_required_now) > max(1, int(0.25 * len(required_sources)))
+                    ):
                         broken_alert_lines.append(
-                            f"{sr.source.name} ({sr.source.url}) — {sr.error} [awarii z rzędu: {streak}]"
+                            f"{sr.source.name} ({sr.source.url}) — {sr.error} [awarii z rzędu: {err_streak}]"
+                        )
+                    elif empty_streak >= 14:
+                        broken_alert_lines.append(
+                            f"{sr.source.name} ({sr.source.url}) — 0 wyników od {empty_streak} dni z rzędu (możliwa zmiana HTML)"
                         )
 
             if save_history:

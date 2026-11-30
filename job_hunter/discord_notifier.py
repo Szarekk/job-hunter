@@ -154,7 +154,7 @@ class DiscordNotifier:
         )
 
         embed = {
-            "title": "✅ Cotygodniowy raport Job Hunter AI",
+            "title": "✅ Niedzielny raport Job Hunter AI (ostatni przebieg)",
             "color": COLOR_BLUE if ok_required == total_required else COLOR_AMBER,
             "fields": [
                 {"name": "Źródła sprawne", "value": f"{ok_required}/{total_required}", "inline": True},
