@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import base64
 import io
+from typing import Optional
 from urllib.parse import urlparse
 
 from docx import Document
@@ -45,6 +46,87 @@ def extract_text_from_docx_bytes(data: bytes) -> str:
         return ""
 
 
+def is_binary_document(data: bytes, url: str, content_type: str = "") -> bool:
+    path_lower = urlparse(url).path.lower()
+    ct_lower = (content_type or "").lower()
+    if (
+        path_lower.endswith(".pdf")
+        or "application/pdf" in ct_lower
+        or data[:4] == b"%PDF"
+    ):
+        return True
+    if (
+        path_lower.endswith(".docx")
+        or "wordprocessingml" in ct_lower
+        or (data[:4] == b"PK\x03\x04" and ("docx" in path_lower or "octet-stream" in ct_lower))
+    ):
+        return True
+    return False
+
+
+def parse_document_bytes(
+    data: bytes,
+    url: str,
+    label: str = "",
+    content_type: str = "",
+) -> Optional[AttachmentData]:
+    """Parse raw PDF or DOCX bytes into AttachmentData without any extra network calls."""
+    if not data:
+        return None
+
+    path_lower = urlparse(url).path.lower()
+    ct_lower = (content_type or "").lower()
+    filename = label or path_lower.rsplit("/", 1)[-1] or "attachment"
+
+    is_pdf = (
+        path_lower.endswith(".pdf")
+        or "application/pdf" in ct_lower
+        or data[:4] == b"%PDF"
+    )
+    is_docx = (
+        path_lower.endswith(".docx")
+        or "wordprocessingml" in ct_lower
+        or (data[:4] == b"PK\x03\x04" and not is_pdf)
+    )
+
+    if is_pdf:
+        text = extract_text_from_pdf_bytes(data)
+        non_ws_len = len("".join(text.split()))
+        if non_ws_len < SCANNED_PDF_MIN_CHARS:
+            if len(data) <= MAX_PDF_INLINE_BYTES:
+                return AttachmentData(
+                    url=url,
+                    filename=filename,
+                    mime_type="application/pdf",
+                    extracted_text=text[:MAX_EXTRACTED_CHARS],
+                    raw_pdf_base64=base64.b64encode(data).decode("ascii"),
+                    is_scanned=True,
+                )
+            # Scanned PDF too large to inline and no extractable text
+            return None
+        return AttachmentData(
+            url=url,
+            filename=filename,
+            mime_type="application/pdf",
+            extracted_text=text[:MAX_EXTRACTED_CHARS],
+            is_scanned=False,
+        )
+
+    if is_docx:
+        text = extract_text_from_docx_bytes(data)
+        if not text.strip():
+            return None
+        return AttachmentData(
+            url=url,
+            filename=filename,
+            mime_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+            extracted_text=text[:MAX_EXTRACTED_CHARS],
+            is_scanned=False,
+        )
+
+    return None
+
+
 async def fetch_attachments(
     http: HttpClient,
     attachment_links: list[tuple[str, str]],
@@ -55,55 +137,12 @@ async def fetch_attachments(
         res = await http.fetch_bytes(url, max_bytes=6 * 1024 * 1024)
         if not res.ok or not res.content:
             continue
-
-        path_lower = urlparse(res.final_url or url).path.lower()
-        ct_lower = (res.content_type or "").lower()
-        filename = label or path_lower.rsplit("/", 1)[-1] or "attachment"
-
-        is_pdf = (
-            path_lower.endswith(".pdf")
-            or "application/pdf" in ct_lower
-            or res.content[:4] == b"%PDF"
+        parsed = parse_document_bytes(
+            res.content,
+            res.final_url or url,
+            label=label,
+            content_type=res.content_type,
         )
-        is_docx = (
-            path_lower.endswith(".docx")
-            or "wordprocessingml" in ct_lower
-        )
-
-        if is_pdf:
-            text = extract_text_from_pdf_bytes(res.content)
-            non_ws_len = len("".join(text.split()))
-            if non_ws_len < SCANNED_PDF_MIN_CHARS and len(res.content) <= MAX_PDF_INLINE_BYTES:
-                results.append(
-                    AttachmentData(
-                        url=url,
-                        filename=filename,
-                        mime_type="application/pdf",
-                        extracted_text=text[:MAX_EXTRACTED_CHARS],
-                        raw_pdf_base64=base64.b64encode(res.content).decode("ascii"),
-                        is_scanned=True,
-                    )
-                )
-            else:
-                results.append(
-                    AttachmentData(
-                        url=url,
-                        filename=filename,
-                        mime_type="application/pdf",
-                        extracted_text=text[:MAX_EXTRACTED_CHARS],
-                        is_scanned=False,
-                    )
-                )
-        elif is_docx:
-            text = extract_text_from_docx_bytes(res.content)
-            results.append(
-                AttachmentData(
-                    url=url,
-                    filename=filename,
-                    mime_type="application/vnd.openxmlformats-officedocument.wordprocessingml.document",
-                    extracted_text=text[:MAX_EXTRACTED_CHARS],
-                    is_scanned=False,
-                )
-            )
-
+        if parsed is not None:
+            results.append(parsed)
     return results

@@ -55,36 +55,51 @@ class HttpClient:
         data: dict[str, str],
         timeout: Optional[int] = None,
     ) -> FetchResult:
-        try:
-            async with self._sem:
-                async with self.session.post(
-                    url,
-                    data=data,
-                    headers=DEFAULT_HEADERS,
-                    timeout=aiohttp.ClientTimeout(total=timeout or self.timeout_seconds),
-                    allow_redirects=True,
-                ) as resp:
-                    if resp.status >= 400:
+        last_error: Optional[str] = None
+        last_status: Optional[int] = None
+        for attempt in range(self.max_retries + 1):
+            try:
+                async with self._sem:
+                    async with self.session.post(
+                        url,
+                        data=data,
+                        headers=DEFAULT_HEADERS,
+                        timeout=aiohttp.ClientTimeout(total=timeout or self.timeout_seconds),
+                        allow_redirects=True,
+                    ) as resp:
+                        last_status = resp.status
+                        if resp.status in RETRYABLE_STATUSES and attempt < self.max_retries:
+                            await asyncio.sleep(1.5 * (attempt + 1))
+                            continue
+                        if resp.status >= 400:
+                            return FetchResult(
+                                ok=False,
+                                url=url,
+                                final_url=str(resp.url),
+                                status=resp.status,
+                                error=f"HTTP {resp.status}",
+                            )
+                        raw = await resp.read()
+                        encoding = resp.charset or "utf-8"
+                        text = raw.decode(encoding, errors="replace")
                         return FetchResult(
-                            ok=False,
+                            ok=True,
                             url=url,
                             final_url=str(resp.url),
                             status=resp.status,
-                            error=f"HTTP {resp.status}",
+                            text=text,
+                            content=raw,
+                            content_type=resp.headers.get("Content-Type", ""),
                         )
-                    raw = await resp.read()
-                    encoding = resp.charset or "utf-8"
-                    text = raw.decode(encoding, errors="replace")
-                    return FetchResult(
-                        ok=True,
-                        url=url,
-                        final_url=str(resp.url),
-                        status=resp.status,
-                        text=text,
-                        content_type=resp.headers.get("Content-Type", ""),
-                    )
-        except Exception as exc:
-            return FetchResult(ok=False, url=url, error=f"{type(exc).__name__}: {exc}")
+            except (aiohttp.ClientError, asyncio.TimeoutError) as exc:
+                last_error = f"{type(exc).__name__}: {exc}"
+                if attempt < self.max_retries:
+                    await asyncio.sleep(1.5 * (attempt + 1))
+                    continue
+            except Exception as exc:
+                last_error = f"{type(exc).__name__}: {exc}"
+                break
+        return FetchResult(ok=False, url=url, status=last_status, error=last_error or "Unknown POST error")
 
     async def fetch_bytes(
         self,
@@ -186,6 +201,7 @@ class HttpClient:
                             final_url=final_url,
                             status=resp.status,
                             text=text,
+                            content=raw,
                             content_type=content_type,
                         )
             except (aiohttp.ClientError, asyncio.TimeoutError) as exc:

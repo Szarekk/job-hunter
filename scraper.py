@@ -15,7 +15,7 @@ from urllib.parse import urlparse
 import aiohttp
 
 from job_hunter.ai_filter import GeminiFilter, REASON_LABELS
-from job_hunter.attachments import fetch_attachments
+from job_hunter.attachments import fetch_attachments, is_binary_document, parse_document_bytes
 from job_hunter.discord_notifier import DiscordNotifier
 from job_hunter.history import HistoryStore
 from job_hunter.http_client import HttpClient
@@ -27,7 +27,11 @@ from job_hunter.models import (
     SourceConfig,
     SourceRunResult,
 )
-from job_hunter.parsers import extract_detail_text_and_attachments, parse_list_page
+from job_hunter.parsers import (
+    extract_detail_text_and_attachments,
+    extract_zus_filter_form,
+    parse_list_page,
+)
 
 URLS_CONFIG_PATH = "config/urls.json"
 PROFILE_CONFIG_PATH = "config/candidate_profile.json"
@@ -71,25 +75,25 @@ async def fetch_source_offers(
 
     # ZUS requires submitting the branch filter form to list only the Białystok branch
     if source.system == "zus" and source.filter_value:
-        from bs4 import BeautifulSoup as _BS
-
-        soup = _BS(res.text, "lxml")
-        form = soup.select_one("form[action*='erecruiter']")
-        if form and form.get("action"):
-            form_data = {
-                inp["name"]: inp.get("value", "")
-                for inp in form.select("input[name]")
-                if inp.get("type") in ("hidden", "text")
-            }
-            form_data["organizationUnitId"] = source.filter_value
-            post_res = await http.post_form(form["action"], form_data)
-            if not post_res.ok:
-                return (
-                    SourceRunResult(source=source, status="error", error=post_res.error),
-                    [],
-                )
-            html_to_parse = post_res.text
-            final_url = post_res.final_url or final_url
+        form_info = extract_zus_filter_form(res.text, final_url, source.filter_value)
+        if not form_info:
+            return (
+                SourceRunResult(
+                    source=source,
+                    status="error",
+                    error="ZUS branch filter form not found (refusing to scrape nationwide list)",
+                ),
+                [],
+            )
+        action_url, form_data = form_info
+        post_res = await http.post_form(action_url, form_data)
+        if not post_res.ok:
+            return (
+                SourceRunResult(source=source, status="error", error=post_res.error),
+                [],
+            )
+        html_to_parse = post_res.text
+        final_url = post_res.final_url or final_url
 
     stubs = parse_list_page(html_to_parse, source, final_url)
 
@@ -126,73 +130,52 @@ async def fetch_source_offers(
     )
 
 
+async def build_offer_content(http: HttpClient, stub: OfferStub) -> tuple[Optional[OfferContent], Optional[str]]:
+    """Fetch offer page or direct PDF/DOCX document once and extract text + attachments."""
+    link_path = urlparse(stub.link).path.lower()
+    if link_path.endswith((".pdf", ".docx")):
+        doc_res = await http.fetch_bytes(stub.link, max_bytes=6 * 1024 * 1024)
+        if not doc_res.ok or not doc_res.content:
+            return None, doc_res.error or "Failed to download direct document"
+        doc_url = doc_res.final_url or stub.link
+        att = parse_document_bytes(doc_res.content, doc_url, label=stub.title, content_type=doc_res.content_type)
+        if not att:
+            return None, "Direct document had no readable text (or scanned PDF >4 MB)"
+        return OfferContent(stub=stub, page_text="", attachments=[att], pdf_urls=[doc_url]), None
+
+    detail_res = await http.fetch_text(stub.link)
+    if not detail_res.ok:
+        return None, detail_res.error
+
+    final_url = detail_res.final_url or stub.link
+    if is_binary_document(detail_res.content, final_url, detail_res.content_type):
+        att = parse_document_bytes(
+            detail_res.content, final_url, label=stub.title, content_type=detail_res.content_type
+        )
+        if not att:
+            return None, "Direct binary document had no readable text (or scanned PDF >4 MB)"
+        return OfferContent(stub=stub, page_text="", attachments=[att], pdf_urls=[final_url]), None
+
+    page_text, att_links = extract_detail_text_and_attachments(detail_res.text, final_url)
+    attachments = await fetch_attachments(http, att_links, max_files=2)
+    pdf_urls = [u for u, _ in att_links[:5]]
+    return OfferContent(stub=stub, page_text=page_text, attachments=attachments, pdf_urls=pdf_urls), None
+
+
 async def evaluate_single_offer(
     http: HttpClient,
     ai: GeminiFilter,
     stub: OfferStub,
     seed_mode: bool,
 ) -> ProcessedOffer:
-    link_path = urlparse(stub.link).path.lower()
-    if link_path.endswith((".pdf", ".docx")):
-        # Direct document link (e.g. UMB links directly to .docx/.pdf files)
-        attachments = await fetch_attachments(http, [(stub.link, stub.title)], max_files=1)
-        if not attachments:
-            return ProcessedOffer(
-                content=OfferContent(stub=stub, page_text=""),
-                decision=DecisionResult(passed=False, reject_reason="fetch_error"),
-                status="error",
-                error="Failed to download direct document offer",
-            )
-        content = OfferContent(
-            stub=stub,
-            page_text="",
-            attachments=attachments,
-            pdf_urls=[stub.link],
+    content, err = await build_offer_content(http, stub)
+    if err or content is None:
+        return ProcessedOffer(
+            content=OfferContent(stub=stub, page_text=""),
+            decision=DecisionResult(passed=False, reject_reason="fetch_error"),
+            status="error",
+            error=err or "Failed to load offer content",
         )
-    else:
-        detail_res = await http.fetch_text(stub.link)
-        if not detail_res.ok:
-            return ProcessedOffer(
-                content=OfferContent(stub=stub, page_text=""),
-                decision=DecisionResult(passed=False, reject_reason="fetch_error"),
-                status="error",
-                error=detail_res.error,
-            )
-
-        ct_lower = (detail_res.content_type or "").lower()
-        is_direct_doc = (
-            "application/pdf" in ct_lower
-            or "wordprocessingml" in ct_lower
-            or detail_res.text.lstrip().startswith("%PDF")
-        )
-        if is_direct_doc:
-            doc_url = detail_res.final_url or stub.link
-            attachments = await fetch_attachments(http, [(doc_url, stub.title)], max_files=1)
-            if not attachments:
-                return ProcessedOffer(
-                    content=OfferContent(stub=stub, page_text=""),
-                    decision=DecisionResult(passed=False, reject_reason="fetch_error"),
-                    status="error",
-                    error="Failed to download direct document offer",
-                )
-            content = OfferContent(
-                stub=stub,
-                page_text="",
-                attachments=attachments,
-                pdf_urls=[doc_url],
-            )
-        else:
-            page_text, att_links = extract_detail_text_and_attachments(
-                detail_res.text, detail_res.final_url or stub.link
-            )
-            attachments = await fetch_attachments(http, att_links, max_files=2)
-            pdf_urls = [u for u, _ in att_links[:5]]
-            content = OfferContent(
-                stub=stub,
-                page_text=page_text,
-                attachments=attachments,
-                pdf_urls=pdf_urls,
-            )
 
     try:
         decision = await ai.evaluate_decision(content)
@@ -226,6 +209,13 @@ async def run_pipeline(args: argparse.Namespace) -> int:
 
     history = HistoryStore(args.history)
     history.load(reset=args.reset_history)
+
+    if args.recheck_source:
+        needle = args.recheck_source.lower()
+        to_remove = [k for k in history.offers if needle in k.lower()]
+        for k in to_remove:
+            del history.offers[k]
+        print(f"Usunięto {len(to_remove)} wpisów z historii dla '--recheck-source {args.recheck_source}'.", flush=True)
 
     send_discord = not (args.dry_run or args.seed)
     save_history = not args.dry_run
@@ -500,6 +490,7 @@ def parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
     parser.add_argument("--dry-run", action="store_true", help="Bez wysyłki na Discorda i bez zapisu history.json")
     parser.add_argument("--seed", action="store_true", help="Zapisz aktualne oferty do history.json bez wysyłki na Discorda")
     parser.add_argument("--reset-history", action="store_true", help="Zignoruj stare wpisy z history.json i zacznij od zera")
+    parser.add_argument("--recheck-source", default="", help="Usuń z history.json wpisy zawierające ten fragment URL i oceń je ponownie")
     parser.add_argument("--limit", type=int, default=0, help="Maksymalna liczba nowych ofert do przeanalizowania (0 = bez limitu)")
     parser.add_argument("--report-json", default="", help="Opcjonalna ścieżka zapisu szczegółowego raportu JSON")
     return parser.parse_args(argv)

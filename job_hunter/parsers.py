@@ -438,6 +438,29 @@ def _parse_govpl(soup: BeautifulSoup, source: SourceConfig, base_url: str) -> li
     return items
 
 
+def extract_zus_filter_form(
+    html: str,
+    base_url: str,
+    branch_name: str,
+) -> tuple[str, dict[str, str]] | None:
+    """Locate the ZUS eRecruiter branch filter form and return (action_url, form_data)."""
+    soup = BeautifulSoup(html, "lxml")
+    form = soup.select_one("form[action*='erecruiter']")
+    if not form or not form.get("action"):
+        return None
+    action_url = urljoin(base_url, form["action"])
+    form_data: dict[str, str] = {}
+    for inp in form.select("input[name]"):
+        if inp.get("type", "text").lower() in ("hidden", "text"):
+            form_data[inp["name"]] = inp.get("value", "")
+    for sel in form.select("select[name]"):
+        selected = sel.select_one("option[selected]") or sel.select_one("option")
+        if selected:
+            form_data[sel["name"]] = selected.get("value", "")
+    form_data["organizationUnitId"] = branch_name
+    return action_url, form_data
+
+
 def _parse_zus(soup: BeautifulSoup, source: SourceConfig, base_url: str) -> list[OfferStub]:
     items: list[OfferStub] = []
     for a in soup.select("a[href*='erecruiter-job-offers']"):
