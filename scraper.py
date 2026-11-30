@@ -10,6 +10,8 @@ import os
 import re
 from typing import Any, Optional
 
+from urllib.parse import urlparse
+
 import aiohttp
 
 from job_hunter.ai_filter import GeminiFilter, REASON_LABELS
@@ -104,26 +106,44 @@ async def evaluate_single_offer(
     stub: OfferStub,
     seed_mode: bool,
 ) -> ProcessedOffer:
-    detail_res = await http.fetch_text(stub.link)
-    if not detail_res.ok:
-        return ProcessedOffer(
-            content=OfferContent(stub=stub, page_text=""),
-            decision=DecisionResult(passed=False, reject_reason="fetch_error"),
-            status="error",
-            error=detail_res.error,
+    link_path = urlparse(stub.link).path.lower()
+    if link_path.endswith((".pdf", ".docx")):
+        # Direct document link (e.g. UMB links directly to .docx/.pdf files)
+        attachments = await fetch_attachments(http, [(stub.link, stub.title)], max_files=1)
+        if not attachments:
+            return ProcessedOffer(
+                content=OfferContent(stub=stub, page_text=""),
+                decision=DecisionResult(passed=False, reject_reason="fetch_error"),
+                status="error",
+                error="Failed to download direct document offer",
+            )
+        content = OfferContent(
+            stub=stub,
+            page_text="",
+            attachments=attachments,
+            pdf_urls=[stub.link],
         )
+    else:
+        detail_res = await http.fetch_text(stub.link)
+        if not detail_res.ok:
+            return ProcessedOffer(
+                content=OfferContent(stub=stub, page_text=""),
+                decision=DecisionResult(passed=False, reject_reason="fetch_error"),
+                status="error",
+                error=detail_res.error,
+            )
 
-    page_text, att_links = extract_detail_text_and_attachments(
-        detail_res.text, detail_res.final_url or stub.link
-    )
-    attachments = await fetch_attachments(http, att_links, max_files=2)
-    pdf_urls = [u for u, _ in att_links[:5]]
-    content = OfferContent(
-        stub=stub,
-        page_text=page_text,
-        attachments=attachments,
-        pdf_urls=pdf_urls,
-    )
+        page_text, att_links = extract_detail_text_and_attachments(
+            detail_res.text, detail_res.final_url or stub.link
+        )
+        attachments = await fetch_attachments(http, att_links, max_files=2)
+        pdf_urls = [u for u, _ in att_links[:5]]
+        content = OfferContent(
+            stub=stub,
+            page_text=page_text,
+            attachments=attachments,
+            pdf_urls=pdf_urls,
+        )
 
     try:
         decision = await ai.evaluate_decision(content)

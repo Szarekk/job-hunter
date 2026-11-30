@@ -1,6 +1,6 @@
 {
-    "candidate_summary": "Mężczyzna z wykształceniem wyższym I stopnia (licencjat: administracja, specjalizacja administracja celna). Ponad 20 lat stażu pracy wyłącznie w sektorze prywatnym (0 lat w administracji publicznej/samorządowej; przysługuje mu maksymalny 20% dodatek stażowy). Doświadczenie: specjalista ds. logistyki (zamówienia, faktury, przelewy), przygotowywanie ofert w przetargach publicznych (systemy audiowizualne dla sektora publicznego), obsługa komputera i Excela, sprzedaż, fotografia. Prawo jazdy kat. B. Gotowy szybko nauczyć się dowolnych ustaw. Szuka wyłącznie pełnego etatu na umowę o pracę (bez umów na zastępstwo). Nie szuka stanowisk kierowniczych ani księgowych.",
-    "education_and_certs_context": "Kandydat ma WYKSZTAŁCENIE WYŻSZE I STOPNIA (licencjat z administracji, specjalizacja administracja celna), prawo jazdy kat. B, obsługuje komputer i Excel, ma doświadczenie w logistyce, zamówieniach, przetargach i fakturach. NIE ma tytułu magistra (II stopnia), NIE ma wykształcenia ani uprawnień medycznych/pielęgniarskich, budowlanych/architektonicznych/inżynierskich/geodezyjnych, prawniczych (mgr prawa / aplikacja), pedagogicznych/nauczycielskich/psychologicznych/pracy socjalnej/opiekuna w żłobku, informatycznych (dyplom IT), artystycznych/muzycznych/baletowych/aktorskich, uprawnień SEP/elektrycznych/BHP, prawa jazdy kat. C/D/E ani stopnia naukowego (dr/hab.).",
+    "candidate_summary": "Mężczyzna z wykształceniem wyższym I stopnia (licencjat: administracja, specjalizacja administracja celna). Ponad 20 lat stażu pracy wyłącznie w sektorze prywatnym (0 lat w administracji publicznej/samorządowej; przysługuje mu maksymalny 20% dodatek stażowy). Doświadczenie: specjalista ds. logistyki (zamówienia, faktury, przelewy), przygotowywanie ofert w przetargach publicznych (systemy audiowizualne dla sektora publicznego), obsługa komputera i Excela, sprzedaż, fotografia. Prawo jazdy kat. B. Gotowy szybko nauczyć się dowolnych ustaw. Szuka WYŁĄCZNIE pracy biurowej lub mobilnej w samochodzie na pełny etat i umowę o pracę (bez umów na zastępstwo). Żadnej pracy fizycznej, gospodarczej, obsługowej, laboratoryjnej ani naukowej/stypendialnej. Nie szuka stanowisk kierowniczych ani księgowych.",
+    "education_and_certs_context": "Kandydat ma WYKSZTAŁCENIE WYŻSZE I STOPNIA (licencjat z administracji, specjalizacja administracja celna), prawo jazdy kat. B, obsługuje komputer i Excel, ma doświadczenie w logistyce, zamówieniach, przetargach i fakturach. NIE ma tytułu magistra (II stopnia), NIE ma wykształcenia ani uprawnień medycznych/pielęgniarskich/laboratoryjnych, budowlanych/architektonicznych/inżynierskich/geodezyjnych, prawniczych (mgr prawa / aplikacja), pedagogicznych/nauczycielskich/psychologicznych/pracy socjalnej/opiekuna w żłobku, informatycznych (dyplom IT), artystycznych/muzycznych/baletowych/aktorskich, uprawnień SEP/elektrycznych/BHP, prawa jazdy kat. C/D/E ani stopnia naukowego (dr/hab.) ani statusu doktoranta.",
     "public_sector_exp_context": "Kandydat ma ponad 20 lat ogólnego stażu pracy, ale WYŁĄCZNIE w sektorze prywatnym (0 lat stażu w administracji publicznej, samorządowej ani jednostkach sektora finansów publicznych).",
     "min_base_salary_pln": 6000,
     "min_total_monthly_gross_pln": 7200,
@@ -11,15 +11,16 @@
         "summary_fallback_model": "gemini-3.1-flash-lite"
     },
     "thresholds": {
-        "min_is_job_posting": 0.35,
-        "max_is_expired": 0.80,
-        "max_not_fulltime_permanent_uop": 0.78,
-        "max_disqualified_education_or_certs": 0.78,
-        "max_disqualified_public_sector_exp": 0.78,
-        "max_is_management_role": 0.78,
-        "max_is_accounting_role": 0.78,
-        "max_is_salary_too_low": 0.80,
-        "max_is_low_tier_without_salary": 0.80,
+        "min_is_job_posting": 0.40,
+        "max_is_expired": 0.75,
+        "max_not_fulltime_permanent_uop": 0.72,
+        "max_disqualified_education_or_certs": 0.70,
+        "max_disqualified_public_sector_exp": 0.72,
+        "max_is_management_role": 0.72,
+        "max_is_accounting_role": 0.72,
+        "max_is_physical_or_academic_role": 0.70,
+        "max_is_salary_too_low": 0.75,
+        "max_is_low_tier_without_salary": 0.70,
         "borderline_warning_threshold": 0.45
     }
 }

@@ -25,8 +25,9 @@ REASON_LABELS = {
     "public_sector_exp": "Wymagany staż pracy w administracji publicznej / samorządowej",
     "management_role": "Stanowisko kierownicze",
     "accounting_role": "Stanowisko księgowe / rachunkowe",
+    "physical_or_academic_role": "Praca fizyczna / obsługowa / laboratoryjna lub stanowisko naukowe / stypendialne",
     "salary_too_low": "Wynagrodzenie poniżej wymaganego progu z profilu kandydata",
-    "low_tier_without_salary": "Najniższe stanowisko (referent / podinspektor / pomocnicze) bez podanych wysokich widełek",
+    "low_tier_without_salary": "Stanowisko szeregowe za płacę minimalną / bez realnej szansy na wymagane wynagrodzenie",
 }
 
 WARNING_LABELS = {
@@ -36,6 +37,7 @@ WARNING_LABELS = {
     "disqualified_public_sector_exp": "Sprawdź, czy staż musi być w administracji publicznej",
     "is_management_role": "Sprawdź, czy rola nie jest kierownicza",
     "is_accounting_role": "Sprawdź, czy rola nie wymaga twardej księgowości",
+    "is_physical_or_academic_role": "Sprawdź, czy to faktycznie praca biurowa / samochodowa (a nie fizyczna lub naukowa)",
     "is_salary_too_low": "Sprawdź podane wynagrodzenie i dodatki",
     "is_low_tier_without_salary": "Stanowisko może mieć niskie widełki (brak podanej kwoty)",
 }
@@ -120,6 +122,19 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
                 "NIE czyni stanowiska księgowym (odpowiedz NIE)."
             ),
         },
+        "is_physical_or_academic_role": {
+            "type": "noul",
+            "instructions": (
+                "Kandydat szuka WYŁĄCZNIE pracy biurowej lub mobilnej/terenowej w samochodzie (kat. B). "
+                "Czy ta oferta dotyczy pracy fizycznej, gospodarczej, obsługowej lub laboratoryjnej "
+                "(np. sprzątaczka, woźny, portier, szatniarz, konserwator, robotnik gospodarczy, magazynier fizyczny, "
+                "pracownik pokoi gościnnych / domu studenta / stołówki / kuchni, opiekun w żłobku, technik laboratoryjny/medyczny, "
+                "pacjent symulowany, kierowca-dostawca ciężkiego sprzętu) "
+                "LUB stanowiska naukowego/akademickiego/stypendialnego/dydaktycznego "
+                "(doktorant, doktorant-stypendysta, stypendysta NCN/grantowy, post-doc, adiunkt, profesor, "
+                "asystent badawczy/dydaktyczny, wykładowca, lektor, nauczyciel)?"
+            ),
+        },
         "is_salary_too_low": {
             "type": "noul",
             "instructions": (
@@ -138,11 +153,14 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
             "instructions": (
                 f"Czy spełnione są JEDNOCZEŚNIE oba warunki: "
                 f"(1) w ogłoszeniu NIE podano wynagrodzenia (lub nie wynika z niego pensja >= {min_base} zł zasadniczego / >= {min_total} zł brutto z dodatkami) "
-                f"ORAZ (2) dotyczy ono jednego z najniższych stanowisk urzędniczych lub pomocniczych: "
-                f"młodszy referent, referent, starszy referent, podinspektor, pomoc administracyjna/biurowa, "
-                f"sprzątaczka, woźny, portier, pracownik gospodarczy, robotnik, młodszy bibliotekarz, młodszy dokumentalista, kierowca-konserwator? "
-                f"UWAGA: dla stanowisk takich jak inspektor, starszy inspektor, specjalista, starszy specjalista, główny specjalista "
-                f"odpowiedz NIE (chyba że jawnie opisano je jako podinspektor/referent)."
+                f"ORAZ (2) nazwa i charakter stanowiska wyraźnie wskazują, że w polskim sektorze publicznym/uczelniach jest to "
+                f"stanowisko szeregowe za płacę minimalną lub bliską minimalnej bez realnej szansy na >= {min_base} zł podstawy "
+                f"(np. młodszy referent, referent, starszy referent, podinspektor, pomoc administracyjna/biurowa, "
+                f"szeregowy pracownik administracyjny dziekanatu/sekretariatu/archiwum, intendent, pracownik domu studenta / pokoi gościnnych, "
+                f"sprzątaczka, woźny, portier, pracownik gospodarczy, szeregowy pracownik techniczny/obsługowy, młodszy bibliotekarz, młodszy dokumentalista)? "
+                f"UWAGA: dla samodzielnych stanowisk biurowych/specjalistycznych mających realną szansę na >= {min_base} zł "
+                f"(np. inspektor, starszy inspektor, specjalista, starszy specjalista, główny specjalista ds. zamówień publicznych, "
+                f"inwestycji, projektów, logistyki, administracji) odpowiedz NIE."
             ),
         },
     }
@@ -164,14 +182,15 @@ def apply_decision_rules(
         return DecisionResult(passed=False, reject_reason="not_a_job_offer", scores=scores)
 
     checks = [
-        ("is_expired", "max_is_expired", 0.80, "expired"),
-        ("not_fulltime_permanent_uop", "max_not_fulltime_permanent_uop", 0.78, "not_fulltime_permanent_uop"),
-        ("disqualified_education_or_certs", "max_disqualified_education_or_certs", 0.78, "education_or_certs"),
-        ("disqualified_public_sector_exp", "max_disqualified_public_sector_exp", 0.78, "public_sector_exp"),
-        ("is_management_role", "max_is_management_role", 0.78, "management_role"),
-        ("is_accounting_role", "max_is_accounting_role", 0.78, "accounting_role"),
-        ("is_salary_too_low", "max_is_salary_too_low", 0.80, "salary_too_low"),
-        ("is_low_tier_without_salary", "max_is_low_tier_without_salary", 0.80, "low_tier_without_salary"),
+        ("is_expired", "max_is_expired", 0.75, "expired"),
+        ("not_fulltime_permanent_uop", "max_not_fulltime_permanent_uop", 0.72, "not_fulltime_permanent_uop"),
+        ("disqualified_education_or_certs", "max_disqualified_education_or_certs", 0.70, "education_or_certs"),
+        ("disqualified_public_sector_exp", "max_disqualified_public_sector_exp", 0.72, "public_sector_exp"),
+        ("is_management_role", "max_is_management_role", 0.72, "management_role"),
+        ("is_accounting_role", "max_is_accounting_role", 0.72, "accounting_role"),
+        ("is_physical_or_academic_role", "max_is_physical_or_academic_role", 0.70, "physical_or_academic_role"),
+        ("is_salary_too_low", "max_is_salary_too_low", 0.75, "salary_too_low"),
+        ("is_low_tier_without_salary", "max_is_low_tier_without_salary", 0.70, "low_tier_without_salary"),
     ]
 
     for score_key, thresh_key, default_thresh, reason in checks:
