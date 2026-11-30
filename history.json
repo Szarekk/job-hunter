@@ -9,7 +9,7 @@
     "https://bipmopr.um.bialystok.pl/naborpracownikow/": 0,
     "https://bip-wup.podlaskie.eu/praca_wup/": 0,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/": 0,
-    "https://bip.wfosigw.bialystok.pl/wfb/praca": 1,
+    "https://bip.wfosigw.bialystok.pl/wfb/praca": 0,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": 0,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": 0,
     "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": 0,
@@ -38,13 +38,87 @@
     "https://bip-zswczb-stbialystok.podlaskie.eu/nabory-na-stanowiska-urzednicze/": 0,
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
-    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 1,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 2,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 2,
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 3,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0
   },
-  "source_empty_streaks": {},
-  "source_seen_items": {},
+  "source_empty_streaks": {
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze": 0,
+    "https://www.bip.bialystok.pl/postepowania/nabor_do_jednostek_organizacyjny": 0,
+    "https://bip-stbialystok.podlaskie.eu/nabornawolnestanowiskowstarostwiepowiatowymwbialymstokuok/": 0,
+    "https://bip-stbialystok.podlaskie.eu/nabory_na_wolne_stanowiska_urzdnicze_w_kach/": 0,
+    "https://bipmopr.um.bialystok.pl/naborpracownikow/": 0,
+    "https://bip-wup.podlaskie.eu/praca_wup/": 0,
+    "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
+    "https://bip.wfosigw.bialystok.pl/wfb/praca": 0,
+    "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": 0,
+    "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": 0,
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": 0,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 0,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/jednostki-organizacyjne/": 0,
+    "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/ogloszenia-dotyczace-naboru/": 0,
+    "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/": 0,
+    "https://bip-ugdobrzyniewoduze.podlaskie.eu/Nab_kan/nab_kan.html": 0,
+    "https://bip-uggrodek.podlaskie.eu/nabor-na-wolne-stanowiska-pracy/ogloszenie-naboru-na-wolne-stanowiska-w-jednostkach-organizacyjnych/": 0,
+    "https://bip-umsokolka.podlaskie.eu/1d4c263c6346879/": 0,
+    "https://bip-stsokolka.podlaskie.eu/postpowania/nabornawolnestanowiska/": 0,
+    "https://bip-umkrynki.podlaskie.eu/system-zatrudniania-pracownikow/nabor-na-wolne-stanowiska--pracy/": 0,
+    "https://bip-pzdb-stbialystok.podlaskie.eu/ofertapracy/": 0,
+    "https://bip-tw.podlaskie.eu/ofertapracy/": 0,
+    "https://bip-fb.podlaskie.eu/Praca/": 0,
+    "https://bip-pik.podlaskie.eu/ofertapracy/": 0,
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 0,
+    "https://bip-kp.podlaskie.eu/praca/": 0,
+    "https://bip-xylopolis.podlaskie.eu/ofertapracy/oferty-pracy.html": 0,
+    "https://bip-cenb.podlaskie.eu/ofertapracy/": 0,
+    "https://btl.nowybip.pl/ogloszenia": 0,
+    "https://bip-rdd-stbialystok.podlaskie.eu/nabory-na-wolne-stanowiska/": 0,
+    "https://bip-dds-stbialystok.podlaskie.eu/nabory_na_wolne_stanowiska_urzdnicze/": 0,
+    "https://bip-zswczb-stbialystok.podlaskie.eu/nabory-na-stanowiska-urzednicze/": 0,
+    "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
+    "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0
+  },
+  "source_seen_items": {
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze": true,
+    "https://www.bip.bialystok.pl/postepowania/nabor_do_jednostek_organizacyjny": true,
+    "https://bip-stbialystok.podlaskie.eu/nabornawolnestanowiskowstarostwiepowiatowymwbialymstokuok/": true,
+    "https://bip-stbialystok.podlaskie.eu/nabory_na_wolne_stanowiska_urzdnicze_w_kach/": true,
+    "https://bipmopr.um.bialystok.pl/naborpracownikow/": true,
+    "https://bip-wup.podlaskie.eu/praca_wup/": true,
+    "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": true,
+    "https://bip.wfosigw.bialystok.pl/wfb/praca": true,
+    "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": true,
+    "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": true,
+    "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": true,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": true,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/jednostki-organizacyjne/": true,
+    "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/ogloszenia-dotyczace-naboru/": true,
+    "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/": true,
+    "https://bip-ugdobrzyniewoduze.podlaskie.eu/Nab_kan/nab_kan.html": true,
+    "https://bip-uggrodek.podlaskie.eu/nabor-na-wolne-stanowiska-pracy/ogloszenie-naboru-na-wolne-stanowiska-w-jednostkach-organizacyjnych/": true,
+    "https://bip-umsokolka.podlaskie.eu/1d4c263c6346879/": true,
+    "https://bip-stsokolka.podlaskie.eu/postpowania/nabornawolnestanowiska/": true,
+    "https://bip-umkrynki.podlaskie.eu/system-zatrudniania-pracownikow/nabor-na-wolne-stanowiska--pracy/": true,
+    "https://bip-pzdb-stbialystok.podlaskie.eu/ofertapracy/": true,
+    "https://bip-tw.podlaskie.eu/ofertapracy/": true,
+    "https://bip-fb.podlaskie.eu/Praca/": true,
+    "https://bip-pik.podlaskie.eu/ofertapracy/": true,
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": true,
+    "https://bip-kp.podlaskie.eu/praca/": true,
+    "https://bip-xylopolis.podlaskie.eu/ofertapracy/oferty-pracy.html": true,
+    "https://bip-cenb.podlaskie.eu/ofertapracy/": true,
+    "https://btl.nowybip.pl/ogloszenia": true,
+    "https://bip-rdd-stbialystok.podlaskie.eu/nabory-na-wolne-stanowiska/": true,
+    "https://bip-dds-stbialystok.podlaskie.eu/nabory_na_wolne_stanowiska_urzdnicze/": true,
+    "https://bip-zswczb-stbialystok.podlaskie.eu/nabory-na-stanowiska-urzednicze/": true,
+    "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": true,
+    "https://pb.edu.pl/pracownicy/aktualnosci/": true,
+    "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": true,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": true
+  },
   "offers": {
     "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-gospodarki-komunalnej-i-ochrony-srodowiska-3.html": {
       "first_seen": 1796042746,
@@ -304,30 +378,60 @@
     },
     "https://bip.wfosigw.bialystok.pl/wfb/praca/19993,NABOR-NA-STANOWISKO-Referent-Referentka-w-Zespole-Operatorow-Liczba-wolnych-stan.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "NABÓR NA STANOWISKO Referent / Referentka w Zespole Operatorów - Liczba wolnych stanowisk – 1",
       "source": "WFOŚiGW w Białymstoku",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "is_low_tier_without_salary": 0.3755,
+        "is_accounting_role": 0.029,
+        "not_fulltime_permanent_uop": 0.0587,
+        "is_job_posting": 0.99,
+        "is_expired": 0.9856,
+        "is_salary_too_low": 0.1309,
+        "is_management_role": 0.01,
+        "disqualified_education_or_certs": 0.0975,
+        "disqualified_public_sector_exp": 0.039
+      }
     },
     "https://bip.wfosigw.bialystok.pl/wfb/praca/18952,NABOR-NA-STANOWISKO-Referent-w-Zespole-Funduszy-Liczba-wolnych-stanowisk-1.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "NABÓR NA STANOWISKO Referent w Zespole Funduszy - Liczba wolnych stanowisk – 1",
       "source": "WFOŚiGW w Białymstoku",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "is_accounting_role": 0.0139,
+        "is_salary_too_low": 0.0678,
+        "is_job_posting": 0.961,
+        "disqualified_education_or_certs": 0.0939,
+        "is_management_role": 0.0145,
+        "not_fulltime_permanent_uop": 0.0215,
+        "is_low_tier_without_salary": 0.9642,
+        "is_expired": 0.99,
+        "disqualified_public_sector_exp": 0.0305
+      }
     },
     "https://bip.wfosigw.bialystok.pl/wfb/praca/18548,NABOR-NA-STANOWISKO-Referent-w-Zespole-Operatorow-Liczba-wolnych-stanowisk-1.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "NABÓR NA STANOWISKO Referent w Zespole Operatorów - Liczba wolnych stanowisk – 1",
       "source": "WFOŚiGW w Białymstoku",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "is_salary_too_low": 0.0633,
+        "is_job_posting": 0.976,
+        "disqualified_education_or_certs": 0.169,
+        "not_fulltime_permanent_uop": 0.0292,
+        "is_expired": 0.9799,
+        "is_accounting_role": 0.0117,
+        "disqualified_public_sector_exp": 0.0335,
+        "is_management_role": 0.01,
+        "is_low_tier_without_salary": 0.949
+      }
     },
     "https://bip.wfosigw.bialystok.pl/wfb/praca/18161,NABOR-NA-STANOWISKO-Referent-w-Zespole-Operatorow-Liczba-wolnych-stanowisk-1.html": {
       "first_seen": 1796042746,
@@ -407,12 +511,22 @@
     },
     "https://bip.wfosigw.bialystok.pl/wfb/praca/15436,NABOR-NA-STANOWISKO-Referent-w-Zespole-Funduszy-Liczba-wolnych-stanowisk-2.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "NABÓR NA STANOWISKO Referent w Zespole Funduszy - Liczba wolnych stanowisk – 2",
       "source": "WFOŚiGW w Białymstoku",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "is_job_posting": 0.9579,
+        "is_salary_too_low": 0.0575,
+        "is_management_role": 0.01,
+        "disqualified_education_or_certs": 0.0506,
+        "is_low_tier_without_salary": 0.979,
+        "is_accounting_role": 0.0422,
+        "not_fulltime_permanent_uop": 0.0333,
+        "is_expired": 0.9823,
+        "disqualified_public_sector_exp": 0.0238
+      }
     },
     "https://bip.wfosigw.bialystok.pl/wfb/praca/13446,NABOR-NA-STANOWISKO-Referent-w-Zespole-Funduszy-Liczba-wolnych-stanowisk-3.html": {
       "first_seen": 1796042746,
@@ -2260,21 +2374,41 @@
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/29502,Uniwersytet-w-Bialymstoku-poszukuje-osoby-na-stanowisko-ksiegowej-do-pracy-na-za.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "Uniwersytet w Białymstoku poszukuje osoby na stanowisko księgowej do pracy na zastępstwo w Dziale Ewidencji, Inwentaryzacji i Likwidacji Majątku",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "not_fulltime_permanent_uop",
+      "scores": {
+        "is_job_posting": 0.9553,
+        "is_management_role": 0.0415,
+        "is_expired": 0.1069,
+        "is_accounting_role": 0.8883,
+        "disqualified_public_sector_exp": 0.413,
+        "is_salary_too_low": 0.0601,
+        "disqualified_education_or_certs": 0.4937,
+        "not_fulltime_permanent_uop": 0.9553,
+        "is_low_tier_without_salary": 0.503
+      }
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/29355,Oferta-pracy-na-stanowisko-referentareferentki-w-dziekanacie-Wydzialu-Biologii-U.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "Oferta pracy na stanowisko referenta/referentki w dziekanacie Wydziału Biologii UwB",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "is_salary_too_low": 0.0773,
+        "not_fulltime_permanent_uop": 0.3681,
+        "is_management_role": 0.0257,
+        "disqualified_education_or_certs": 0.3231,
+        "is_accounting_role": 0.0529,
+        "is_job_posting": 0.9584,
+        "is_low_tier_without_salary": 0.8956,
+        "is_expired": 0.805,
+        "disqualified_public_sector_exp": 0.3806
+      }
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/29159,Oferta-pracy-na-stanowisku-referentaki-w-dziekanacie-Wydzialu-Filozofii-i-Kognit.html": {
       "first_seen": 1796042746,
@@ -2297,21 +2431,41 @@
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/28852,Oferta-pracy-na-stanowisku-referenta-w-dziekanacie-Wydzialu-Nauk-o-Edukacji.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "Oferta pracy na stanowisku referenta w dziekanacie Wydziału Nauk o Edukacji",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "is_job_posting": 0.973,
+        "is_expired": 0.9716,
+        "is_salary_too_low": 0.0718,
+        "is_low_tier_without_salary": 0.9234,
+        "not_fulltime_permanent_uop": 0.2639,
+        "disqualified_education_or_certs": 0.3396,
+        "is_accounting_role": 0.0776,
+        "is_management_role": 0.0113,
+        "disqualified_public_sector_exp": 0.4396
+      }
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/28617,Uniwersytet-w-Bialymstoku-poszukuje-do-Dzialu-Cyberbezpieczenstwa-osoby-na-stano.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "Uniwersytet w Białymstoku poszukuje do Działu Cyberbezpieczeństwa osoby na stanowisko kierownika",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "disqualified_public_sector_exp": 0.4233,
+        "is_low_tier_without_salary": 0.0304,
+        "is_management_role": 0.9613,
+        "is_salary_too_low": 0.0661,
+        "not_fulltime_permanent_uop": 0.1945,
+        "is_accounting_role": 0.0117,
+        "disqualified_education_or_certs": 0.4986,
+        "is_expired": 0.9825,
+        "is_job_posting": 0.9627
+      }
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/28552,Uniwersytet-w-Bialymstoku-poszukuje-osoby-na-stanowisko-referenta-do-Dzialu-Zamo.html": {
       "first_seen": 1796042746,
@@ -2334,38 +2488,58 @@
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/28174,Wydzial-Matematyki-Uniwersytetu-w-Bialymstoku-poszukuje-kandydatakandydatki-do-p.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "Wydział Matematyki Uniwersytetu w Białymstoku poszukuje kandydata/kandydatki do pracy w sekretariacie wydziału na stanowisku starszego referenta/starszej referentki",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "ai_error",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "disqualified_public_sector_exp": 0.0204,
+        "disqualified_education_or_certs": 0.0515,
+        "is_management_role": 0.01,
+        "is_salary_too_low": 0.0627,
+        "is_expired": 0.988,
+        "not_fulltime_permanent_uop": 0.1535,
+        "is_low_tier_without_salary": 0.9597,
+        "is_job_posting": 0.9885,
+        "is_accounting_role": 0.01
+      }
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/27820,Oferta-pracy-w-Dziale-Aplikacji-Komputerowych.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046129,
+      "status": "rejected",
       "title": "Oferta pracy w Dziale Aplikacji Komputerowych",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "timeout",
-      "scores": {}
+      "reject_reason": "expired",
+      "scores": {
+        "disqualified_public_sector_exp": 0.0317,
+        "is_accounting_role": 0.0198,
+        "is_expired": 0.9893,
+        "is_salary_too_low": 0.0468,
+        "is_low_tier_without_salary": 0.0164,
+        "is_job_posting": 0.8766,
+        "is_management_role": 0.0187,
+        "disqualified_education_or_certs": 0.778,
+        "not_fulltime_permanent_uop": 0.066
+      }
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/27482,Oferta-pracy-w-dziekanacie-Wydzialu-Prawa.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
       "title": "Oferta pracy w dziekanacie Wydziału Prawa",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "timeout",
+      "reject_reason": "seed_archive_tail",
       "scores": {}
     },
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis/27446,Uniwersytet-w-Bialymstoku-poszukuje-do-Dzialu-Projektow-osoby-na-stanowisko-refe.html": {
       "first_seen": 1796042746,
-      "updated_at": 1796042746,
-      "status": "error",
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
       "title": "Uniwersytet w Białymstoku poszukuje do Działu Projektów osoby na stanowisko referenta",
       "source": "Uniwersytet w Białymstoku (UwB)",
-      "reject_reason": "fetch_error",
+      "reject_reason": "seed_archive_tail",
       "scores": {}
     },
     "https://bip-stbialystok.podlaskie.eu/nabornawolnestanowiskowstarostwiepowiatowymwbialymstokuok/nabory-w-2026-roku/26-02-2026-podinspektor--samodzielne-stanowisko-ds-obslugi-rady-i-zarzadu-powiatu-pelen-etat.html": {
@@ -3727,12 +3901,13 @@
     },
     "https://bipmopr.um.bialystok.pl/naborpracownikow/bottom-content": {
       "first_seen": 1796044138,
-      "updated_at": 1796044138,
+      "updated_at": 1796046129,
       "status": "error",
       "title": "Przejdź do stopki (dane kontaktowe)",
       "source": "MOPR Białystok",
       "reject_reason": "fetch_error",
-      "scores": {}
+      "scores": {},
+      "error_count": 1
     },
     "https://bipmopr.um.bialystok.pl/naborpracownikow/kierownik-zespolu-ds-pieczy-zastepczej.html": {
       "first_seen": 1796044138,
@@ -8308,6 +8483,247 @@
       "source": "",
       "reject_reason": null,
       "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/3._ogloszenie_konkurs_doktorant_stypendysta_nr_3_-_opus_30.docx": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Konkurs na stanowisko Doktorant-stypendysta nr 3 w projekcie „Wimentyna zewnątrzkomórkowa jako regulator stanu zapalnego, inwazji bakteryjnej i naprawy tkanek w zakażonych ranach oparzeniowych” w ramach konkursu OPUS (DEC-2025/59/B/NZ6/02632). Termin składania ofert: 03.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/2026/zaklad_fizjologii_i_patofizjologii_doswiadczalnej_-__stanowisko_techniczne.docx": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Zakład Fizjologii i Patofizjologii Doświadczalnej UMB poszukuje pracownika na stanowisko techniczne",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/2026/poprawione_ogloszenie_pacjent_symulowany.zip": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Dział ds. Innowacyjnej Edukacji Medycznej poszukuje kandydatów do pełnienia roli jako Pacjent Symulowany w trakcie zajęć dydaktycznych i egzaminów",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/pracownik_do_pokoi_goscinnych.docx": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Uniwersytet Medyczny poszukuje pracownika do Domu Studenta",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_%281%29.pdf": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Zawiadomienia o wyborze kandydata na stanowisko doktorant-stypendysta nr 2 w projekcie nr 2024/55/D/NZ7/02518, pn. „Opracowanie hybrydowych analogów pleurocydyny hamujących deacetylazę histonów i ich potencjał w leczeniu raka szyjki macicy wywołanego przez HPV” finansowanym ze środków NCN (konkurs SONATA 20).",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_konkurs_student_doktorant_stypendysta_nr_2-_sonata_20.docx": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Konkurs na stanowisko doktorant-stypendysta nr 2 w projekcie „Opracowanie hybrydowych analogów pleurocydyny hamujących deacetylazę histonów i ich potencjał w leczeniu raka szyjki macicy wywołanego przez HPV” w ramach konkursu SONATA 20 (DEC-2024/55/D/NZ7/02518). Termin składania ofert: 09.09.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_wyborze_na_strone_umb.pdf": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Rozstrzygnięcie konkursu na stypendium naukowe NCN na stanowisko stypendysta-doktorant do projektu finansowanego ze środków Narodowego Centrum Nauki, pn. „Kardiotoksyczność antracyklin - wpływ jonów metali na właściwości annamycyny i doksorubicyny”, w ramach konkursu OPUS 29 (2025/57/B/NZ7/02632).",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/2026/d_ogloszenie_o_konkursie_na_stanowisko_stypendysta-doktorant_opus_29_na_str._ncn.docx": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Konkurs na stypendium naukowe NCN na stanowisko stypendysta-doktorant do projektu finansowanego ze środków Narodowego Centrum Nauki, pn. „Kardiotoksyczność antracyklin - wpływ jonów metali na właściwości annamycyny i doksorubicyny”, w ramach konkursu OPUS 29 (2025/57/B/NZ7/02632). Termin składania ofert: 09.03.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/skmbt_c364e26012008470.pdf": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Zawiadomienia o wyborze pracownika na stanowisko typu post-doc w projekcie „Ujarzmić agregację z AmyloGraphem 2.0: baza danych i model predykcyjny modulatorów samoorganizacji amyloidowej” w ramach konkursu SONATA 19 (DEC-2023/51/D/NZ7/02847).",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawiadomienie_o_wyborze_post-doc.pdf": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Rozstrzygnięcie konkursu na stanowisko post-doc do projektu finansowanego ze środków Narodowego Centrum Nauki, pn. „Opracowanie nowych pochodnych 1,3-selenazol-2-onu inkorporowanych do samo-emulgujących systemów dostarczania leków jako innowacyjna strategia eksperymentalnej terapii przeciwnowotworowej”, w ramach konkursu OPUS 29 (2025/57/B/NZ7/02468).",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/zawidomienie_o_wyborze_stypendysty.pdf": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Rozstrzygnięcie konkursu na stanowisko stypendysta-doktorant do projektu finansowanego ze środków Narodowego Centrum Nauki, pn. „Opracowanie nowych pochodnych 1,3-selenazol-2-onu inkorporowanych do samo-emulgujących systemów dostarczania leków jako innowacyjna strategia eksperymentalnej terapii przeciwnowotworowej”, w ramach konkursu OPUS 29 (2025/57/B/NZ7/02468).",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_nr_4-o_konkursie_na_stanowisko_post-doc_2024_sonata_19_pln.docx": {
+      "first_seen": 1796046059,
+      "updated_at": 1796046059,
+      "status": "seeded_archive",
+      "title": "Konkurs nr 4 na stanowisko typu post-doc do projektu finansowanego ze środków Narodowego Centrum Nauki, pn. „Ujarzmić agregację z AmyloGraphem 2.0: baza danych i model predykcyjny modulatorów samoorganizacji amyloidowej”, w ramach konkursu SONATA 19 (2023/51/D/NZ7/02847). Termin składania ofert: 15.01.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "seed_archive_tail",
+      "scores": {}
+    },
+    "https://bip-xylopolis.podlaskie.eu/ofertapracy/specjalista--specjalistka-w-dziale-promocji-1.html": {
+      "first_seen": 1796046129,
+      "updated_at": 1796046129,
+      "status": "rejected",
+      "title": "SPECJALISTA / SPECJALISTKA W DZIALE PROMOCJI",
+      "source": "Xylopolis Centrum Sztuki i Nauki o Drewnie",
+      "reject_reason": "not_fulltime_permanent_uop",
+      "scores": {
+        "is_management_role": 0.0164,
+        "is_low_tier_without_salary": 0.0631,
+        "is_job_posting": 0.99,
+        "is_salary_too_low": 0.9386,
+        "is_accounting_role": 0.01,
+        "disqualified_education_or_certs": 0.0783,
+        "not_fulltime_permanent_uop": 0.9898,
+        "is_expired": 0.0183,
+        "disqualified_public_sector_exp": 0.043
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_o_konkursie_na_stanowisko_stypendysta-doktorant_opus_29.docx": {
+      "first_seen": 1796046129,
+      "updated_at": 1796046129,
+      "status": "rejected",
+      "title": "Konkurs na stanowisko stypendysta-doktorant (stypendium naukowe NCN) w projekcie finansowanym ze środków Narodowego Centrum Nauki, pn. „Nanopęcherzyki podobne do egzosomów z grzybów jako modulatory funkcji bariery jelitowej i odpowiedzi zapalnej: podejście integrujące biologię komórki i uczenie maszynowe” w ramach konkursu OPUS 29 (2025/57/B/NZ3/02451). Termin składania ofert: 14.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "is_low_tier_without_salary": 0.0254,
+        "disqualified_public_sector_exp": 0.0251,
+        "not_fulltime_permanent_uop": 0.5291,
+        "is_expired": 0.076,
+        "is_accounting_role": 0.01,
+        "is_job_posting": 0.9665,
+        "disqualified_education_or_certs": 0.9261,
+        "is_salary_too_low": 0.3104,
+        "is_management_role": 0.01
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/endokrynologia_-_oferta_pracy_19.11.2026.docx": {
+      "first_seen": 1796046129,
+      "updated_at": 1796046129,
+      "status": "seeded",
+      "title": "Uniwersytet Medyczny w Białymstoku poszukuje pracownika do Kliniki Endokrynologii, Diabetologii i Chorób Wewnętrznych na stanowisko techniczne",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": null,
+      "scores": {
+        "is_low_tier_without_salary": 0.59,
+        "disqualified_education_or_certs": 0.3181,
+        "is_accounting_role": 0.0283,
+        "is_expired": 0.5548,
+        "is_job_posting": 0.9479,
+        "disqualified_public_sector_exp": 0.2694,
+        "is_management_role": 0.0235,
+        "is_salary_too_low": 0.2506,
+        "not_fulltime_permanent_uop": 0.3945
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/dzial_spraw_pracowniczych/oferty_pracy-ola/dzial_planowania_i_rozliczania_obciazen_dydaktycznych_12.11.2026.docx": {
+      "first_seen": 1796046129,
+      "updated_at": 1796046129,
+      "status": "seeded",
+      "title": "Uniwersytet Medyczny w Białymstoku poszukuje pracownika na stanowisko adminstracyjne do Działu Planowania i Rozliczania Obciążeń Dydaktycznych",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": null,
+      "scores": {
+        "is_expired": 0.58,
+        "is_job_posting": 0.9639,
+        "disqualified_public_sector_exp": 0.326,
+        "disqualified_education_or_certs": 0.2953,
+        "is_salary_too_low": 0.214,
+        "is_low_tier_without_salary": 0.5264,
+        "not_fulltime_permanent_uop": 0.3514,
+        "is_management_role": 0.0257,
+        "is_accounting_role": 0.048
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/ogloszenie_konkurs_postdoc_human_tick_bite-map.docx": {
+      "first_seen": 1796046129,
+      "updated_at": 1796046129,
+      "status": "rejected",
+      "title": "Konkurs nr 1 na stanowisko typu post-doc do międzynarodowego projektu finansowanego ze środków Narodowego Centrum Nauki, pn. „HUMAN TICK BITE-MAP: molekularne, proteomiczne/lipidomiczne oraz trójwymiarowe mapowanie komórkowe zmian powodowanych przez patogeny przenoszone przez kleszcze w ludzkich bioptatach i płynach ustrojowych”, w ramach konkursu OPUS LAP (UMO-2025/59/I/NZ6/01529). Termin składania ofert: 15.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "is_accounting_role": 0.01,
+        "is_expired": 0.084,
+        "is_low_tier_without_salary": 0.0227,
+        "disqualified_public_sector_exp": 0.0557,
+        "not_fulltime_permanent_uop": 0.2967,
+        "is_management_role": 0.01,
+        "disqualified_education_or_certs": 0.8463,
+        "is_job_posting": 0.9386,
+        "is_salary_too_low": 0.2867
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/1._ogloszenie_konkurs_doktorant_stypendysta_nr_1_-_opus_30.docx": {
+      "first_seen": 1796046129,
+      "updated_at": 1796046129,
+      "status": "rejected",
+      "title": "Konkurs na stanowisko Doktorant-stypendysta nr 1 w projekcie „Wimentyna zewnątrzkomórkowa jako regulator stanu zapalnego, inwazji bakteryjnej i naprawy tkanek w zakażonych ranach oparzeniowych” w ramach konkursu OPUS (DEC-2025/59/B/NZ6/02632). Termin składania ofert: 03.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "is_job_posting": 0.9266,
+        "is_salary_too_low": 0.3637,
+        "is_expired": 0.0484,
+        "is_accounting_role": 0.01,
+        "disqualified_public_sector_exp": 0.0574,
+        "is_low_tier_without_salary": 0.0935,
+        "disqualified_education_or_certs": 0.8275,
+        "not_fulltime_permanent_uop": 0.3481,
+        "is_management_role": 0.01
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/2._ogloszenie_konkurs_doktorant_stypendysta_nr_2_-_opus_30.docx": {
+      "first_seen": 1796046129,
+      "updated_at": 1796046129,
+      "status": "rejected",
+      "title": "Konkurs na stanowisko Doktorant-stypendysta nr 2 w projekcie „Wimentyna zewnątrzkomórkowa jako regulator stanu zapalnego, inwazji bakteryjnej i naprawy tkanek w zakażonych ranach oparzeniowych” w ramach konkursu OPUS (DEC-2025/59/B/NZ6/02632). Termin składania ofert: 03.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "is_low_tier_without_salary": 0.0521,
+        "is_accounting_role": 0.01,
+        "disqualified_public_sector_exp": 0.0446,
+        "not_fulltime_permanent_uop": 0.504,
+        "is_job_posting": 0.911,
+        "disqualified_education_or_certs": 0.8171,
+        "is_expired": 0.0707,
+        "is_salary_too_low": 0.357,
+        "is_management_role": 0.01
+      }
     }
   }
 }
