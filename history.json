@@ -40,7 +40,7 @@
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 6,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 7,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
@@ -84,7 +84,8 @@
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
-    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
+    "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0
   },
   "source_seen_items": {
     "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze": true,
@@ -124,7 +125,8 @@
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": true,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": true,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": true,
-    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": true
+    "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": true,
+    "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": true
   },
   "offers": {
     "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-departamencie-gospodarki-komunalnej-i-ochrony-srodowiska-3.html": {
@@ -8870,6 +8872,106 @@
         "is_physical_or_academic_role": 0.0187,
         "disqualified_education_or_certs": 0.1064,
         "disqualified_public_sector_exp": 0.2466
+      }
+    },
+    "https://www.gov.pl/web/arimr/or10bor2726": {
+      "first_seen": 1796216528,
+      "updated_at": 1796216528,
+      "status": "rejected",
+      "title": "OR10/BOR/27/26",
+      "source": "ARiMR — Podlaski Oddział Regionalny (OR10)",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "is_job_posting": 0.9851,
+        "not_fulltime_permanent_uop": 0.0276,
+        "disqualified_education_or_certs": 0.99,
+        "is_accounting_role": 0.0147,
+        "is_expired": 0.0198,
+        "disqualified_public_sector_exp": 0.0119,
+        "is_physical_or_academic_role": 0.01,
+        "is_salary_too_low": 0.1645,
+        "is_management_role": 0.0207,
+        "is_low_tier_without_salary": 0.01
+      }
+    },
+    "https://pb.edu.pl/aktualnosci-pracownicze/nowy-system-parkingowy-w-politechnice-bialostockiej-cele-i-harmonogram-wdrozenia/": {
+      "first_seen": 1796216528,
+      "updated_at": 1796216528,
+      "status": "rejected",
+      "title": "Nowy system parkingowy w Politechnice Białostockiej – cele i harmonogram wdrożenia",
+      "source": "Politechnika Białostocka",
+      "reject_reason": "not_a_job_offer",
+      "scores": {
+        "is_job_posting": 0.0104,
+        "disqualified_education_or_certs": 0.0799,
+        "is_management_role": 0.0146,
+        "not_fulltime_permanent_uop": 0.0521,
+        "is_accounting_role": 0.01,
+        "is_low_tier_without_salary": 0.023,
+        "is_salary_too_low": 0.0272,
+        "disqualified_public_sector_exp": 0.0702,
+        "is_expired": 0.0711,
+        "is_physical_or_academic_role": 0.077
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/1._ogloszenie_konkurs_doktorant_stypendysta_nr_1_opus_30.docx": {
+      "first_seen": 1796216528,
+      "updated_at": 1796216528,
+      "status": "rejected",
+      "title": "Konkurs na stanowisko Doktorant-stypendysta nr 1 w projekcie „Wimentyna zewnątrzkomórkowa jako regulator stanu zapalnego, inwazji bakteryjnej i naprawy tkanek w zakażonych ranach oparzeniowych” w ramach konkursu OPUS (DEC-2025/59/B/NZ6/02632). Termin składania ofert: 03.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "not_fulltime_permanent_uop",
+      "scores": {
+        "is_job_posting": 0.99,
+        "disqualified_public_sector_exp": 0.01,
+        "is_salary_too_low": 0.923,
+        "is_management_role": 0.01,
+        "is_expired": 0.0246,
+        "is_accounting_role": 0.01,
+        "disqualified_education_or_certs": 0.99,
+        "is_physical_or_academic_role": 0.9759,
+        "not_fulltime_permanent_uop": 0.857,
+        "is_low_tier_without_salary": 0.1266
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/2._ogloszenie_konkurs_doktorant_stypendysta_nr_2_opus_30.docx": {
+      "first_seen": 1796216528,
+      "updated_at": 1796216528,
+      "status": "rejected",
+      "title": "Konkurs na stanowisko Doktorant-stypendysta nr 2 w projekcie „Wimentyna zewnątrzkomórkowa jako regulator stanu zapalnego, inwazji bakteryjnej i naprawy tkanek w zakażonych ranach oparzeniowych” w ramach konkursu OPUS (DEC-2025/59/B/NZ6/02632). Termin składania ofert: 03.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "not_fulltime_permanent_uop",
+      "scores": {
+        "is_accounting_role": 0.01,
+        "is_salary_too_low": 0.9433,
+        "is_low_tier_without_salary": 0.0937,
+        "is_physical_or_academic_role": 0.9802,
+        "disqualified_public_sector_exp": 0.0104,
+        "not_fulltime_permanent_uop": 0.9094,
+        "is_expired": 0.0248,
+        "is_job_posting": 0.9867,
+        "is_management_role": 0.01,
+        "disqualified_education_or_certs": 0.99
+      }
+    },
+    "https://www.umb.edu.pl/photo/pliki/administracja/oferty-pracy/projekty/3._ogloszenie_konkurs_doktorant_stypendysta_nr_3_opus_30.docx": {
+      "first_seen": 1796216528,
+      "updated_at": 1796216528,
+      "status": "rejected",
+      "title": "Konkurs na stanowisko Doktorant-stypendysta nr 3 w projekcie „Wimentyna zewnątrzkomórkowa jako regulator stanu zapalnego, inwazji bakteryjnej i naprawy tkanek w zakażonych ranach oparzeniowych” w ramach konkursu OPUS (DEC-2025/59/B/NZ6/02632). Termin składania ofert: 03.12.2026 r., godz. 15:00.",
+      "source": "Uniwersytet Medyczny w Białymstoku (UMB)",
+      "reject_reason": "not_fulltime_permanent_uop",
+      "scores": {
+        "is_accounting_role": 0.01,
+        "is_physical_or_academic_role": 0.99,
+        "is_management_role": 0.01,
+        "is_job_posting": 0.99,
+        "disqualified_education_or_certs": 0.984,
+        "is_expired": 0.0473,
+        "is_low_tier_without_salary": 0.1664,
+        "not_fulltime_permanent_uop": 0.9513,
+        "disqualified_public_sector_exp": 0.01,
+        "is_salary_too_low": 0.9222
       }
     }
   }
