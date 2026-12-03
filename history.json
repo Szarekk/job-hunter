@@ -40,7 +40,7 @@
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 7,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 8,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
@@ -82,7 +82,7 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 1,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0
@@ -8972,6 +8972,46 @@
         "not_fulltime_permanent_uop": 0.9513,
         "disqualified_public_sector_exp": 0.01,
         "is_salary_too_low": 0.9222
+      }
+    },
+    "https://bip.wfosigw.bialystok.pl/wfb/praca/23385,NABOR-NA-STANOWISKO-Specjalistki-Specjalisty-Pelnomocnika-ds-obronnych-i-ochrony.html": {
+      "first_seen": 1796317736,
+      "updated_at": 1796317736,
+      "status": "rejected",
+      "title": "NABÓR NA STANOWISKO Specjalistki / Specjalisty - Pełnomocnika ds. obronnych i ochrony informacji niejawnych",
+      "source": "WFOŚiGW w Białymstoku",
+      "reject_reason": "not_fulltime_permanent_uop",
+      "scores": {
+        "is_management_role": 0.2293,
+        "is_expired": 0.0281,
+        "is_low_tier_without_salary": 0.0219,
+        "is_accounting_role": 0.0132,
+        "is_physical_or_academic_role": 0.0154,
+        "disqualified_education_or_certs": 0.0841,
+        "not_fulltime_permanent_uop": 0.9846,
+        "is_job_posting": 0.9867,
+        "is_salary_too_low": 0.0731,
+        "disqualified_public_sector_exp": 0.029
+      }
+    },
+    "https://bip-ugdobrzyniewoduze.podlaskie.eu/Nab_kan/nabor-na-stanowisko-kierownikakierowniczki-referatu-finansowego/nabor-na-stanowisko-kierownikakierowniczki-referatu-finansowego-krf-2026.html": {
+      "first_seen": 1796317736,
+      "updated_at": 1796317736,
+      "status": "rejected",
+      "title": "URZĄD GMINY DOBRZYNIEWO DUŻE OGŁASZA NABÓR NA STANOWISKO - KIEROWNIKA/KIEROWNICZKĘ REFERATU FINANSOWEGO",
+      "source": "Urząd Gminy Dobrzyniewo Duże",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "is_physical_or_academic_role": 0.01,
+        "is_job_posting": 0.9888,
+        "is_salary_too_low": 0.1224,
+        "is_low_tier_without_salary": 0.0269,
+        "disqualified_public_sector_exp": 0.0798,
+        "disqualified_education_or_certs": 0.8779,
+        "not_fulltime_permanent_uop": 0.0251,
+        "is_accounting_role": 0.9787,
+        "is_expired": 0.0201,
+        "is_management_role": 0.9864
       }
     }
   }
