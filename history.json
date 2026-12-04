@@ -40,7 +40,7 @@
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 8,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 9,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
@@ -82,7 +82,7 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 1,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 2,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0
@@ -9012,6 +9012,66 @@
         "is_accounting_role": 0.9787,
         "is_expired": 0.0201,
         "is_management_role": 0.9864
+      }
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/podinspektor-w-biurze-cyberbezpieczenstwa-i-informatyzacji-1.html": {
+      "first_seen": 1796423205,
+      "updated_at": 1796423205,
+      "status": "rejected",
+      "title": "podinspektor w Biurze Cyberbezpieczeństwa i Informatyzacji",
+      "source": "Urząd Miejski w Białymstoku (stanowiska urzędnicze)",
+      "reject_reason": "low_tier_without_salary",
+      "scores": {
+        "not_fulltime_permanent_uop": 0.1352,
+        "is_low_tier_without_salary": 0.7602,
+        "disqualified_public_sector_exp": 0.308,
+        "is_expired": 0.0163,
+        "is_accounting_role": 0.01,
+        "is_physical_or_academic_role": 0.01,
+        "is_job_posting": 0.9867,
+        "is_management_role": 0.012,
+        "is_salary_too_low": 0.1143,
+        "disqualified_education_or_certs": 0.4873
+      }
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_na_stanowiska_urzednicze/glowny-specjalista-w-biurze-audytu-wewnetrznego.html": {
+      "first_seen": 1796423205,
+      "updated_at": 1796423205,
+      "status": "notified",
+      "title": "główny specjalista w Biurze Audytu Wewnętrznego",
+      "source": "Urząd Miejski w Białymstoku (stanowiska urzędnicze)",
+      "reject_reason": null,
+      "scores": {
+        "disqualified_public_sector_exp": 0.5073,
+        "is_management_role": 0.1054,
+        "is_job_posting": 0.989,
+        "is_expired": 0.0167,
+        "not_fulltime_permanent_uop": 0.0949,
+        "is_physical_or_academic_role": 0.01,
+        "disqualified_education_or_certs": 0.437,
+        "is_low_tier_without_salary": 0.0167,
+        "is_accounting_role": 0.1394,
+        "is_salary_too_low": 0.1157
+      }
+    },
+    "https://bip-fb.podlaskie.eu/Praca/ii-koncertmistrzii-koncertmistrzyni.html": {
+      "first_seen": 1796423205,
+      "updated_at": 1796423205,
+      "status": "notified",
+      "title": "II koncertmistrz/II koncertmistrzyni",
+      "source": "Opera i Filharmonia Podlaska",
+      "reject_reason": null,
+      "scores": {
+        "is_expired": 0.0176,
+        "is_management_role": 0.0297,
+        "disqualified_public_sector_exp": 0.0181,
+        "is_physical_or_academic_role": 0.0502,
+        "is_accounting_role": 0.01,
+        "is_low_tier_without_salary": 0.01,
+        "is_salary_too_low": 0.0417,
+        "is_job_posting": 0.99,
+        "not_fulltime_permanent_uop": 0.01,
+        "disqualified_education_or_certs": 0.6689
       }
     }
   }
