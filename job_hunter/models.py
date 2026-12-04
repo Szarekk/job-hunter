@@ -61,7 +61,7 @@ class OfferSummary:
     wymiar_etatu: str
     kluczowe_wymagania: list[str]
     dopasowanie_i_uwagi: str
-    pewnosc_dopasowania: str = "wysoka"  # "wysoka" | "do_weryfikacji"
+    pewnosc_dopasowania: str = "wysoka"  # "wysoka" | "do_weryfikacji" | "odrzuc"
 
 
 @dataclass

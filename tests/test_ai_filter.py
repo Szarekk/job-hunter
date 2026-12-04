@@ -125,3 +125,52 @@ def test_build_questions_contains_all_10_keys():
     assert "is_low_tier_without_salary" in qs
     assert "6000" in qs["is_salary_too_low"]["instructions"]
     assert "7200" in qs["is_salary_too_low"]["instructions"]
+    assert "koncertmistrz" in qs["is_physical_or_academic_role"]["instructions"]
+
+
+def test_summarize_offer_preserves_odrzuc_despite_warnings():
+    import asyncio
+    from job_hunter.ai_filter import GeminiFilter
+    from job_hunter.models import DecisionResult, OfferContent, OfferStub
+
+    ai = GeminiFilter(session=None, profile={}, api_key="dummy-key")
+
+    async def fake_post_json(url, payload, timeout=45):
+        return {
+            "candidates": [
+                {
+                    "content": {
+                        "parts": [
+                            {
+                                "text": json.dumps(
+                                    {
+                                        "stanowisko": "II koncertmistrz",
+                                        "instytucja": "Opera",
+                                        "termin": "2027-05-31",
+                                        "wynagrodzenie": "Nie podano",
+                                        "wymiar_etatu": "Pełny etat",
+                                        "kluczowe_wymagania": ["Gra na skrzypcach"],
+                                        "dopasowanie_i_uwagi": "Praca artystyczna — odrzucić.",
+                                        "pewnosc_dopasowania": "odrzuc",
+                                    }
+                                )
+                            }
+                        ]
+                    }
+                }
+            ]
+        }
+
+    ai._post_json = fake_post_json
+    stub = OfferStub(
+        id="https://example.pl/koncertmistrz",
+        title="II koncertmistrz",
+        link="https://example.pl/koncertmistrz",
+        place="Opera",
+        system="wrota",
+        source_name="Opera",
+    )
+    content = OfferContent(stub=stub, page_text="Przesłuchanie na skrzypce")
+    decision = DecisionResult(passed=True, warnings=["Sprawdź wykształcenie (p=0.67)"])
+    summary = asyncio.run(ai.summarize_offer(content, decision))
+    assert summary.pewnosc_dopasowania == "odrzuc"

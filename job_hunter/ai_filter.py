@@ -25,9 +25,10 @@ REASON_LABELS = {
     "public_sector_exp": "Wymagany staż pracy w administracji publicznej / samorządowej",
     "management_role": "Stanowisko kierownicze",
     "accounting_role": "Stanowisko księgowe / rachunkowe",
-    "physical_or_academic_role": "Praca fizyczna / obsługowa / laboratoryjna lub stanowisko naukowe / stypendialne",
+    "physical_or_academic_role": "Praca fizyczna / obsługowa / laboratoryjna / artystyczna / medyczna lub stanowisko naukowe",
     "salary_too_low": "Wynagrodzenie poniżej wymaganego progu z profilu kandydata",
     "low_tier_without_salary": "Stanowisko szeregowe za płacę minimalną / bez realnej szansy na wymagane wynagrodzenie",
+    "summary_veto": "Odrzucone przez AI w weryfikacji końcowej (niezgodne z profilem kandydata)",
 }
 
 WARNING_LABELS = {
@@ -91,8 +92,11 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
             "instructions": (
                 f"{edu_ctx} "
                 "Odpowiedz TAK, jeśli spełniony jest KTÓRYKOLWIEK z poniższych warunków: "
-                "(1) W WYMAGANIACH NIEZBĘDNYCH (koniecznych) wyraźnie wymagane są wykształcenie, tytuł magistra (II stopnia) "
-                "lub uprawnienia, których kandydat jednoznacznie NIE posiada; LUB "
+                "(1) W WYMAGANIACH NIEZBĘDNYCH (koniecznych) wyraźnie wymagane są wykształcenie, tytuł magistra (II stopnia), "
+                "uprawnienia, certyfikaty (np. certyfikat audytora wewnętrznego / CIA / CGAP / egzamin MF, prawo wykonywania zawodu, "
+                "uprawnienia budowlane/geodezyjne/SEP/BHP) albo specjalistyczne umiejętności/praktyka zawodowa spoza profilu kandydata "
+                "(np. gra na instrumencie / przesłuchanie muzyczne / doświadczenie w orkiestrze / balet / aktorstwo), "
+                "których kandydat jednoznacznie NIE posiada; LUB "
                 "(2) W WYMAGANIACH DODATKOWYCH / PREFEROWANYCH wskazano konkretne preferowane kierunki studiów "
                 "(np. 'preferowane budownictwo', 'preferowane kierunki techniczne/drogowe/inżynieria środowiska/geodezja/informatyka/prawo/pedagogika/finanse'), "
                 "a na tej liście NIE ma administracji (ani szerszej dziedziny obejmującej administrację, jak nauki społeczne, ani logistyki). "
@@ -131,14 +135,19 @@ def build_decision_questions(profile: dict[str, Any], today_str: str) -> dict[st
         "is_physical_or_academic_role": {
             "type": "noul",
             "instructions": (
-                "Kandydat szuka WYŁĄCZNIE pracy biurowej lub mobilnej/terenowej w samochodzie (kat. B). "
-                "Czy ta oferta dotyczy pracy fizycznej, gospodarczej, obsługowej lub laboratoryjnej "
-                "(np. sprzątaczka, woźny, portier, szatniarz, konserwator, robotnik gospodarczy, magazynier fizyczny, "
-                "pracownik pokoi gościnnych / domu studenta / stołówki / kuchni, opiekun w żłobku, technik laboratoryjny/medyczny, "
-                "pacjent symulowany, kierowca-dostawca ciężkiego sprzętu) "
-                "LUB stanowiska naukowego/akademickiego/stypendialnego/dydaktycznego "
-                "(doktorant, doktorant-stypendysta, stypendysta NCN/grantowy, post-doc, adiunkt, profesor, "
-                "asystent badawczy/dydaktyczny, wykładowca, lektor, nauczyciel)?"
+                "Kandydat szuka WYŁĄCZNIE pracy biurowej/administracyjnej/logistycznej lub mobilnej/terenowej w samochodzie (kat. B). "
+                "Czy ta oferta dotyczy pracy spoza tego obszaru — w szczególności: "
+                "(1) pracy fizycznej, gospodarczej, obsługowej, techniczno-warsztatowej lub laboratoryjnej "
+                "(np. sprzątaczka, woźny, portier, szatniarz, garderobiany, konserwator, robotnik gospodarczy, magazynier fizyczny, "
+                "pracownik pokoi gościnnych / domu studenta / stołówki / kuchni, technik laboratoryjny/medyczny, "
+                "pacjent symulowany, kierowca-dostawca ciężkiego sprzętu); LUB "
+                "(2) pracy artystycznej / scenicznej / muzycznej (np. muzyk orkiestrowy, koncertmistrz, skrzypek, wiolonczelista, "
+                "artysta chóru/baletu, aktor, dyrygent, inspicjent, akustyk/oświetleniowiec sceniczny); LUB "
+                "(3) pracy medycznej / opiekuńczej / psychologiczno-pedagogicznej (np. lekarz, pielęgniarka, ratownik, psycholog, "
+                "pedagog, logopeda, terapeuta, opiekun w żłobku/DPS, pracownik socjalny pracujący bezpośrednio z podopiecznymi — "
+                "NIE dotyczy zwykłych stanowisk biurowych/administracyjnych w MOPR); LUB "
+                "(4) stanowiska naukowego / akademickiego / stypendialnego / dydaktycznego "
+                "(doktorant, stypendysta NCN/grantowy, post-doc, adiunkt, profesor, asystent badawczy/dydaktyczny, wykładowca, lektor, nauczyciel)?"
             ),
         },
         "is_salary_too_low": {
@@ -380,7 +389,14 @@ class GeminiFilter:
             f"OSTRZEŻENIA Z FILTRA WSTĘPNEGO: {warnings_text}\n\n"
             "Na podstawie poniższego ogłoszenia (oraz ewentualnych załączonych skanów PDF) wypełnij zwięzły, konkretny JSON po polsku. "
             "Nie zmyślaj danych, których nie ma w ogłoszeniu — wpisz 'Nie podano'. "
-            "W polu 'dopasowanie_i_uwagi' napisz 1-2 konkretne zdania: dlaczego warto się przyjrzeć i na co dokładnie zwrócić uwagę w wymaganiach."
+            "W polu 'pewnosc_dopasowania' wybierz jedną z 3 wartości:\n"
+            "- 'odrzuc': jeśli ogłoszenie JEDNOZNACZNIE nie pasuje do profilu kandydata lub łamie jego twarde wymogi "
+            "(np. zupełnie inna profesja jak muzyk/artysta/lekarz/nauczyciel/opiekun/audytor wymagający certyfikatów MF lub CIA, "
+            "brak wymaganego wykształcenia lub uprawnień, wymagany staż w administracji publicznej, stanowisko kierownicze/księgowe/fizyczne/naukowe, "
+            "niepełny etat/zastępstwo/zlecenie, miniony termin, zbyt niskie wynagrodzenie albo dokument nie jest ofertą pracy);\n"
+            "- 'do_weryfikacji': jeśli oferta może pasować, ale wymaga sprawdzenia niejasnych lub granicznych wymogów;\n"
+            "- 'wysoka': jeśli oferta wyraźnie pasuje do profilu kandydata.\n"
+            "W polu 'dopasowanie_i_uwagi' napisz 1-2 konkretne zdania: dlaczego warto się przyjrzeć (lub dlaczego odrzucić) i na co zwrócić uwagę."
         )
 
         parts: list[dict[str, Any]] = [
@@ -415,7 +431,7 @@ class GeminiFilter:
                 "dopasowanie_i_uwagi": {"type": "STRING"},
                 "pewnosc_dopasowania": {
                     "type": "STRING",
-                    "enum": ["wysoka", "do_weryfikacji"],
+                    "enum": ["wysoka", "do_weryfikacji", "odrzuc"],
                 },
             },
             "required": [
@@ -445,6 +461,14 @@ class GeminiFilter:
                 data = await self._post_json(url, payload, timeout=45)
                 text = data["candidates"][0]["content"]["parts"][0]["text"]
                 parsed = json.loads(text)
+                raw_conf = parsed.get("pewnosc_dopasowania", "wysoka")
+                if raw_conf == "odrzuc":
+                    final_conf = "odrzuc"
+                elif decision.warnings:
+                    final_conf = "do_weryfikacji"
+                else:
+                    final_conf = raw_conf
+
                 return OfferSummary(
                     stanowisko=parsed.get("stanowisko") or content.stub.title,
                     instytucja=parsed.get("instytucja") or content.stub.place,
@@ -453,11 +477,7 @@ class GeminiFilter:
                     wymiar_etatu=parsed.get("wymiar_etatu") or "Nie podano",
                     kluczowe_wymagania=(parsed.get("kluczowe_wymagania") or [])[:5],
                     dopasowanie_i_uwagi=parsed.get("dopasowanie_i_uwagi") or "",
-                    pewnosc_dopasowania=(
-                        "do_weryfikacji"
-                        if decision.warnings
-                        else parsed.get("pewnosc_dopasowania", "wysoka")
-                    ),
+                    pewnosc_dopasowania=final_conf,
                 )
             except Exception as exc:
                 print(f"[AI Summary] Model {model_name} nie zadziałał: {exc}", flush=True)

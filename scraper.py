@@ -195,6 +195,15 @@ async def evaluate_single_offer(
         )
 
     summary = await ai.summarize_offer(content, decision)
+    if summary.pewnosc_dopasowania == "odrzuc":
+        decision.passed = False
+        decision.reject_reason = "summary_veto"
+        return ProcessedOffer(
+            content=content,
+            decision=decision,
+            summary=summary,
+            status="rejected",
+        )
     return ProcessedOffer(
         content=content,
         decision=decision,
@@ -338,6 +347,11 @@ async def run_pipeline(args: argparse.Namespace) -> int:
 
             for po in processed_offers:
                 stub = po.content.stub
+                veto_note = (
+                    po.summary.dopasowanie_i_uwagi
+                    if po.decision.reject_reason == "summary_veto" and po.summary
+                    else None
+                )
                 history.record_offer(
                     offer_id=stub.id,
                     status=po.status,
@@ -345,6 +359,7 @@ async def run_pipeline(args: argparse.Namespace) -> int:
                     source=stub.source_name,
                     reject_reason=po.decision.reject_reason,
                     scores=po.decision.scores,
+                    summary_note=veto_note,
                 )
                 if po.status in ("notified", "seeded"):
                     passed_offers.append(po)
@@ -399,6 +414,20 @@ async def run_pipeline(args: argparse.Namespace) -> int:
                 print("Powody odrzuceń:")
                 for reason, cnt in rejected_counts.most_common():
                     print(f"  - {reason}: {cnt} ({REASON_LABELS.get(reason, reason)})")
+
+            vetoed_offers = [
+                po for po in processed_offers
+                if po.status == "rejected" and po.decision.reject_reason == "summary_veto"
+            ]
+            if vetoed_offers:
+                print("\n=== ZAWETOWANE W STAGE 2 (summary_veto) ===")
+                for idx, po in enumerate(vetoed_offers, start=1):
+                    note = po.summary.dopasowanie_i_uwagi if po.summary else ""
+                    print(
+                        f"{idx}. {po.content.stub.title} | {po.content.stub.source_name}\n"
+                        f"   Powód AI: {note}\n"
+                        f"   Link: {po.content.stub.link}"
+                    )
 
             if passed_offers:
                 print("\n=== DOPASOWANE OFERTY ===")
@@ -455,6 +484,11 @@ async def run_pipeline(args: argparse.Namespace) -> int:
                             "source": po.content.stub.source_name,
                             "reject_reason": po.decision.reject_reason,
                             "scores": po.decision.scores,
+                            **(
+                                {"summary_note": po.summary.dopasowanie_i_uwagi}
+                                if po.decision.reject_reason == "summary_veto" and po.summary
+                                else {}
+                            ),
                         }
                         for po in processed_offers
                         if po.status == "rejected"

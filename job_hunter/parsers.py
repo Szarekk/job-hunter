@@ -44,6 +44,8 @@ NAV_GARBAGE_SUBSTRINGS = (
     "zasady_naboru",
     "regulamin-naboru",
     "regulamin_naboru",
+    "przejdź do ",
+    "bottom-content",
 )
 
 # Boilerplate attachments (blank forms / GDPR notices) to skip when picking job posting PDFs
@@ -174,12 +176,18 @@ def _parse_wrota(soup: BeautifulSoup, source: SourceConfig, base_url: str) -> li
         # 2. Fallback: child links strictly under the configured section path (handles MOPR, Starostwo, PIK, etc.)
         if base_path and len(base_path) > 3:
             prefix = base_path + "/"
-            links = [
-                a
-                for a in soup.select("a[href]")
-                if urlparse(urljoin(base_url, a["href"])).netloc == base_parsed.netloc
-                and urlparse(urljoin(base_url, a["href"])).path.startswith(prefix)
-            ]
+            links = []
+            for a in soup.select("a[href]"):
+                raw_href = a.get("href", "").strip()
+                if not raw_href or raw_href.startswith("#"):
+                    continue
+                parsed_href = urlparse(urljoin(base_url, raw_href))
+                if (
+                    parsed_href.netloc == base_parsed.netloc
+                    and parsed_href.path.startswith(prefix)
+                    and parsed_href.path.rstrip("/") != base_path
+                ):
+                    links.append(a)
         if not links:
             content_root = (
                 soup.select_one("#main")
@@ -196,15 +204,20 @@ def _parse_wrota(soup: BeautifulSoup, source: SourceConfig, base_url: str) -> li
 
     items: list[OfferStub] = []
     for a in links:
-        href = a.get("href")
-        if not href:
+        href = (a.get("href") or "").strip()
+        if not href or href.startswith("#"):
             continue
         link = urljoin(base_url, href)
+        parsed_link = urlparse(link)
         title = normalize_whitespace(a.get_text(" ", strip=True))
         if _is_nav_garbage(title, link):
             continue
-        # Skip self-links, CMS redirect links, and pagination links
-        if link.rstrip("/") == base_url.rstrip("/"):
+        # Skip self-links (including #fragment anchors), CMS redirect links, and pagination links
+        if link.rstrip("/") == base_url.rstrip("/") or (
+            parsed_link.netloc == base_parsed.netloc
+            and parsed_link.path.rstrip("/") == base_path
+            and parsed_link.query == base_parsed.query
+        ):
             continue
         if "/cms/page/link/" in link.lower() or "pagination" in link.lower() or "page=" in link.lower():
             continue
@@ -507,11 +520,17 @@ def extract_detail_text_and_attachments(html: str, page_url: str, max_text_chars
         or soup
     )
 
-    # Collect attachment links BEFORE stripping tags
+    # Collect attachment links BEFORE stripping tags.
+    # Include dedicated BIP attachment blocks (e.g. bip.bialystok.pl renders .component-attachment
+    # as a sibling outside .component-main-content).
     attachments: list[tuple[str, str]] = []
     seen_urls: set[str] = set()
+    candidate_anchors = list(main_area.select("a[href]"))
+    for extra_a in soup.select(".component-attachment a[href], .list-attachment a[href]"):
+        if not extra_a.find_parent(["nav", "header", "footer", "aside"]):
+            candidate_anchors.append(extra_a)
 
-    for a in main_area.select("a[href]"):
+    for a in candidate_anchors:
         href = a.get("href", "").strip()
         if not href or href.startswith(("#", "javascript:", "mailto:", "tel:")):
             continue
@@ -549,14 +568,25 @@ def extract_detail_text_and_attachments(html: str, page_url: str, max_text_chars
         seen_urls.add(full_url)
         attachments.append((full_url, label or lower_path.rsplit("/", 1)[-1]))
 
-    # Prioritize attachments whose filename/label sounds like the main announcement
-    def _priority(item: tuple[str, str]) -> int:
-        c = f"{item[0]} {item[1]}".lower()
-        if any(k in c for k in ("oglosz", "ogłosz", "nabor", "nabór", "oferta", "zarzadzen", "zarządzen", "konkurs")):
-            return 0
-        if item[0].lower().endswith(".pdf"):
-            return 1
-        return 2
+    # Prioritize attachments whose filename/label sounds like the main announcement,
+    # preferring readable DOCX ("do odczytu") over scanned PDFs ("skan").
+    def _priority(item: tuple[str, str]) -> tuple[int, int]:
+        u_low = item[0].lower()
+        c = f"{u_low} {item[1].lower()}"
+        main_rank = (
+            0
+            if any(k in c for k in ("oglosz", "ogłosz", "nabor", "nabór", "oferta", "zarzadzen", "zarządzen", "konkurs"))
+            else 1
+        )
+        if u_low.endswith(".docx") or "do odczytu" in c:
+            fmt_rank = 0
+        elif u_low.endswith(".pdf") and "skan" not in c:
+            fmt_rank = 1
+        elif u_low.endswith(".pdf"):
+            fmt_rank = 2
+        else:
+            fmt_rank = 3
+        return (main_rank, fmt_rank)
 
     attachments.sort(key=_priority)
 

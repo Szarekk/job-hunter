@@ -118,3 +118,46 @@ def test_zus_parses_offers_and_skips_pagination():
     items = parse_list_page(html, src, src.url)
     assert len(items) == 1
     assert "nieruchomościami" in items[0].title
+
+
+def test_extract_detail_finds_sibling_component_attachment_and_prefers_docx():
+    html = """
+    <html><body>
+      <div class="component component-accepted">
+        <div class="component component-pagedata component-main-content item">
+          <p>Stanowisko: główny specjalista</p>
+          <p>Termin składania dokumentów: 2026-12-15</p>
+        </div>
+      </div>
+      <div class="component component-accepted">
+        <div class="component-attachment item">
+          <ul class="list-attachment">
+            <li><a href="/resource/107474/Ogloszenie_Nr_45_26_(skan).pdf">Ogłoszenie o naborze Nr 45/26 (skan)</a></li>
+            <li><a href="/resource/107474/Ogloszenie_Nr_45_26_(do_odczytu).docx">Ogłoszenie o naborze Nr 45/26 (do odczytu)</a></li>
+          </ul>
+        </div>
+      </div>
+    </body></html>
+    """
+    text, atts = extract_detail_text_and_attachments(
+        html, "https://www.bip.bialystok.pl/postepowania/nabor/oferta.html"
+    )
+    assert "główny specjalista" in text
+    assert len(atts) == 2
+    assert atts[0][0].endswith(".docx")
+    assert atts[1][0].endswith(".pdf")
+
+
+def test_wrota_skips_fragment_skiplinks_and_bottom_content():
+    html = """
+    <html><body>
+      <a href="#main-content">Przejdź do głównej treści</a>
+      <a href="#menu">Przejdź do menu</a>
+      <a href="bottom-content">Przejdź do stopki</a>
+      <a href="/naborpracownikow/specjalista-ds-administracji.html">Specjalista ds. administracji</a>
+    </body></html>
+    """
+    src = SourceConfig(name="MOPR", url="https://bipmopr.um.bialystok.pl/naborpracownikow/", system="wrota")
+    items = parse_list_page(html, src, src.url)
+    assert len(items) == 1
+    assert items[0].title == "Specjalista ds. administracji"

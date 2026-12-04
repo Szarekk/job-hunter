@@ -94,6 +94,7 @@ class HistoryStore:
         source: str,
         reject_reason: Optional[str] = None,
         scores: Optional[dict[str, float]] = None,
+        summary_note: Optional[str] = None,
     ) -> None:
         existing = self.offers.get(offer_id, {})
         prev_errors = int(existing.get("error_count", 0))
@@ -107,6 +108,8 @@ class HistoryStore:
             "reject_reason": reject_reason,
             "scores": {k: round(float(v), 4) for k, v in (scores or {}).items()},
         }
+        if summary_note:
+            record["summary_note"] = summary_note
         if error_count:
             record["error_count"] = error_count
         self.offers[offer_id] = record
