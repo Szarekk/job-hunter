@@ -40,7 +40,7 @@
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 9,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 10,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
@@ -58,7 +58,7 @@
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": 0,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": 0,
     "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": 0,
-    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 0,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 1,
     "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/jednostki-organizacyjne/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/ogloszenia-dotyczace-naboru/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/": 0,
@@ -71,7 +71,7 @@
     "https://bip-tw.podlaskie.eu/ofertapracy/": 0,
     "https://bip-fb.podlaskie.eu/Praca/": 0,
     "https://bip-pik.podlaskie.eu/ofertapracy/": 0,
-    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 0,
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 1,
     "https://bip-kp.podlaskie.eu/praca/": 0,
     "https://bip-xylopolis.podlaskie.eu/ofertapracy/oferty-pracy.html": 0,
     "https://bip-cenb.podlaskie.eu/ofertapracy/": 0,
@@ -82,7 +82,7 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 2,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 3,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0
@@ -9072,6 +9072,66 @@
         "is_job_posting": 0.99,
         "not_fulltime_permanent_uop": 0.01,
         "disqualified_education_or_certs": 0.6689
+      }
+    },
+    "https://bipmopr.um.bialystok.pl/naborpracownikow/podinspektor-w-dziale-kadr-i-administracji-1.html": {
+      "first_seen": 1796508889,
+      "updated_at": 1796508889,
+      "status": "rejected",
+      "title": "Podinspektor w Dziale Kadr i Administracji",
+      "source": "MOPR Białystok",
+      "reject_reason": "expired",
+      "scores": {
+        "disqualified_public_sector_exp": 0.0421,
+        "is_physical_or_academic_role": 0.0464,
+        "is_expired": 0.9723,
+        "is_accounting_role": 0.047,
+        "is_job_posting": 0.7938,
+        "disqualified_education_or_certs": 0.0684,
+        "is_low_tier_without_salary": 0.8474,
+        "not_fulltime_permanent_uop": 0.095,
+        "is_salary_too_low": 0.9641,
+        "is_management_role": 0.013
+      }
+    },
+    "https://bipmopr.um.bialystok.pl/naborpracownikow/podinspektor-w-dziale-opieki-nad-dzieckiem.html": {
+      "first_seen": 1796508889,
+      "updated_at": 1796508889,
+      "status": "rejected",
+      "title": "Podinspektor w Dziale Opieki nad Dzieckiem",
+      "source": "MOPR Białystok",
+      "reject_reason": "not_a_job_offer",
+      "scores": {
+        "disqualified_education_or_certs": 0.3462,
+        "is_low_tier_without_salary": 0.9091,
+        "is_physical_or_academic_role": 0.1808,
+        "is_salary_too_low": 0.0609,
+        "is_expired": 0.9891,
+        "disqualified_public_sector_exp": 0.2952,
+        "is_management_role": 0.0184,
+        "is_job_posting": 0.0352,
+        "not_fulltime_permanent_uop": 0.0979,
+        "is_accounting_role": 0.0124
+      }
+    },
+    "https://bipmopr.um.bialystok.pl/naborpracownikow/informatyk-w-dziale-informatyki-1.html": {
+      "first_seen": 1796508889,
+      "updated_at": 1796508889,
+      "status": "rejected",
+      "title": "Informatyk w Dziale Informatyki",
+      "source": "MOPR Białystok",
+      "reject_reason": "expired",
+      "scores": {
+        "disqualified_public_sector_exp": 0.0243,
+        "not_fulltime_permanent_uop": 0.0928,
+        "is_salary_too_low": 0.0862,
+        "is_physical_or_academic_role": 0.0619,
+        "disqualified_education_or_certs": 0.9446,
+        "is_low_tier_without_salary": 0.1026,
+        "is_job_posting": 0.8014,
+        "is_management_role": 0.01,
+        "is_accounting_role": 0.01,
+        "is_expired": 0.99
       }
     }
   }
