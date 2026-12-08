@@ -40,7 +40,7 @@
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 11,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 12,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
@@ -58,7 +58,7 @@
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": 0,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": 0,
     "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": 0,
-    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 2,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 3,
     "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/jednostki-organizacyjne/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/ogloszenia-dotyczace-naboru/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/": 0,
@@ -71,7 +71,7 @@
     "https://bip-tw.podlaskie.eu/ofertapracy/": 0,
     "https://bip-fb.podlaskie.eu/Praca/": 0,
     "https://bip-pik.podlaskie.eu/ofertapracy/": 0,
-    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 2,
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 3,
     "https://bip-kp.podlaskie.eu/praca/": 0,
     "https://bip-xylopolis.podlaskie.eu/ofertapracy/oferty-pracy.html": 0,
     "https://bip-cenb.podlaskie.eu/ofertapracy/": 0,
@@ -82,7 +82,7 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 4,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 5,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0
@@ -9132,6 +9132,86 @@
         "is_management_role": 0.01,
         "is_accounting_role": 0.01,
         "is_expired": 0.99
+      }
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_do_jednostek_organizacyjny/glowna-ksiegowaglowny-ksiegowy-xiv-liceum-ogolnoksztalcace-im-ryszarda-kaczorowskiego-w-bialymstoku-ul-upalna-26-27.html": {
+      "first_seen": 1796703100,
+      "updated_at": 1796703100,
+      "status": "rejected",
+      "title": "główna księgowa/główny księgowy - XIV Liceum Ogólnokształcące im. Ryszarda Kaczorowskiego w Białymstoku, ul. Upalna 26",
+      "source": "Urząd Miejski w Białymstoku (jednostki organizacyjne)",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "is_accounting_role": 0.9859,
+        "is_salary_too_low": 0.0498,
+        "is_job_posting": 0.9846,
+        "is_management_role": 0.9855,
+        "is_low_tier_without_salary": 0.0355,
+        "is_physical_or_academic_role": 0.0179,
+        "is_expired": 0.0224,
+        "disqualified_education_or_certs": 0.7695,
+        "not_fulltime_permanent_uop": 0.0309,
+        "disqualified_public_sector_exp": 0.0532
+      }
+    },
+    "https://bip-stsokolka.podlaskie.eu/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze-na-wolne-stanowisko-urzednicze-podinspektora-w-w-kancelarii-i-referacie-administracyjnym-w-wydziale-organizacyjnym-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-17-grudnia-202.html": {
+      "first_seen": 1796703100,
+      "updated_at": 1796703100,
+      "status": "rejected",
+      "title": "Ogłoszenie Starosty Sokólskiego o naborze na wolne stanowisko urzędnicze podinspektora w w Kancelarii i Referacie Administracyjnym w Wydziale Organizacyjnym w Starostwie Powiatowym w Sokółce.",
+      "source": "Starostwo Powiatowe w Sokółce",
+      "reject_reason": "low_tier_without_salary",
+      "scores": {
+        "disqualified_public_sector_exp": 0.346,
+        "is_job_posting": 0.9824,
+        "is_expired": 0.0382,
+        "not_fulltime_permanent_uop": 0.2176,
+        "is_management_role": 0.0137,
+        "is_accounting_role": 0.0241,
+        "is_physical_or_academic_role": 0.0159,
+        "is_salary_too_low": 0.1945,
+        "disqualified_education_or_certs": 0.326,
+        "is_low_tier_without_salary": 0.9401
+      }
+    },
+    "https://bip-stsokolka.podlaskie.eu/postpowania/nabornawolnestanowiska/ogloszenie-starosty-sokolskiego-o-naborze-na-wolne-stanowisko-urzednicze-podinspektora-w-referacie-rady-i-zarzadu-w-wydziale-organizacyjnym-w-starostwie-powiatowym-w-sokolce-termin-skladania-dokumentow-uplywa-17-grudnia-2026-r-o-godz-1530.html": {
+      "first_seen": 1796703100,
+      "updated_at": 1796703100,
+      "status": "rejected",
+      "title": "Ogłoszenie Starosty Sokólskiego o naborze na wolne stanowisko urzędnicze podinspektora w Referacie Rady i Zarządu w Wydziale Organizacyjnym w Starostwie Powiatowym w Sokółce.",
+      "source": "Starostwo Powiatowe w Sokółce",
+      "reject_reason": "low_tier_without_salary",
+      "scores": {
+        "disqualified_education_or_certs": 0.3417,
+        "disqualified_public_sector_exp": 0.3018,
+        "not_fulltime_permanent_uop": 0.177,
+        "is_management_role": 0.0202,
+        "is_salary_too_low": 0.1852,
+        "is_accounting_role": 0.0161,
+        "is_physical_or_academic_role": 0.01,
+        "is_job_posting": 0.9888,
+        "is_expired": 0.0361,
+        "is_low_tier_without_salary": 0.9156
+      }
+    },
+    "https://bip-pik.podlaskie.eu/ofertapracy/nabor-na-stanowisko-specjalistaspecjalistka-ds-sztuki-w-dziale-sztuki-zastepstwo-aktualny.html": {
+      "first_seen": 1796703100,
+      "updated_at": 1796703100,
+      "status": "rejected",
+      "title": "Nabór na stanowisko: specjalista/specjalistka ds. sztuki w Dziale Sztuki (umowa na zastępstwo) – aktualny",
+      "source": "Podlaski Instytut Kultury (PIK)",
+      "reject_reason": "not_fulltime_permanent_uop",
+      "scores": {
+        "not_fulltime_permanent_uop": 0.979,
+        "is_expired": 0.023,
+        "is_salary_too_low": 0.4686,
+        "is_physical_or_academic_role": 0.1828,
+        "is_job_posting": 0.9796,
+        "is_management_role": 0.0267,
+        "is_accounting_role": 0.0194,
+        "is_low_tier_without_salary": 0.0526,
+        "disqualified_education_or_certs": 0.2444,
+        "disqualified_public_sector_exp": 0.0452
       }
     }
   }
