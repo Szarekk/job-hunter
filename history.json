@@ -40,7 +40,7 @@
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 12,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 13,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
@@ -58,7 +58,7 @@
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": 0,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": 0,
     "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": 0,
-    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 3,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 4,
     "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/jednostki-organizacyjne/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/ogloszenia-dotyczace-naboru/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/": 0,
@@ -71,7 +71,7 @@
     "https://bip-tw.podlaskie.eu/ofertapracy/": 0,
     "https://bip-fb.podlaskie.eu/Praca/": 0,
     "https://bip-pik.podlaskie.eu/ofertapracy/": 0,
-    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 3,
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 4,
     "https://bip-kp.podlaskie.eu/praca/": 0,
     "https://bip-xylopolis.podlaskie.eu/ofertapracy/oferty-pracy.html": 0,
     "https://bip-cenb.podlaskie.eu/ofertapracy/": 0,
@@ -82,7 +82,7 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 5,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 6,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0
@@ -9212,6 +9212,26 @@
         "is_low_tier_without_salary": 0.0526,
         "disqualified_education_or_certs": 0.2444,
         "disqualified_public_sector_exp": 0.0452
+      }
+    },
+    "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/ogloszenie-nr-32026---starszy-referent---wydzial-zamowien-publicznych.html": {
+      "first_seen": 1796778868,
+      "updated_at": 1796778868,
+      "status": "rejected",
+      "title": "Ogłoszenie Nr 3/2026 - Starszy referent - Wydział Zamówień Publicznych",
+      "source": "Podlaski Zarząd Dróg Wojewódzkich (PZDW)",
+      "reject_reason": "public_sector_exp",
+      "scores": {
+        "is_salary_too_low": 0.2437,
+        "is_expired": 0.0347,
+        "is_job_posting": 0.98,
+        "is_physical_or_academic_role": 0.01,
+        "disqualified_public_sector_exp": 0.9889,
+        "disqualified_education_or_certs": 0.0518,
+        "is_low_tier_without_salary": 0.2609,
+        "not_fulltime_permanent_uop": 0.0166,
+        "is_accounting_role": 0.0186,
+        "is_management_role": 0.0152
       }
     }
   }
