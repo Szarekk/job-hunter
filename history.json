@@ -40,7 +40,7 @@
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
     "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 0,
-    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 20,
+    "https://bip-ops-sokolka.bip.gov.pl/joboffers/index": 21,
     "https://bip-pzdw.podlaskie.eu/5337f7ada1a/aktualne_oferty_pracy/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0,
@@ -58,7 +58,7 @@
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskaurzednicze/": 0,
     "https://bip-umsuprasl.podlaskie.eu/wolne-stanowiska-pracy/nabornastanowiskawjednostkachorganizacyjnych/": 0,
     "https://bip.wasilkow.pl/nabor_na_stanowiska/aktualne_ogoszenia_o_naborach/": 0,
-    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 11,
+    "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/urzad-gminy-grabowka/": 12,
     "https://bip.gminagrabowka.pl/nabor-na-wolne-stanowiska/jednostki-organizacyjne/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/ogloszenia-dotyczace-naboru/": 0,
     "https://bip-umczarnabialostocka.podlaskie.eu/nabor-pracownikow/oferty-pracy-w-jedn--organizacyjnych/": 0,
@@ -71,7 +71,7 @@
     "https://bip-tw.podlaskie.eu/ofertapracy/": 0,
     "https://bip-fb.podlaskie.eu/Praca/": 0,
     "https://bip-pik.podlaskie.eu/ofertapracy/": 0,
-    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 11,
+    "https://bip-mpb.podlaskie.eu/ofertapracy/oferty_pracy_w_muzeum_podlaskim/oferta_pracy/": 12,
     "https://bip-kp.podlaskie.eu/praca/": 0,
     "https://bip-xylopolis.podlaskie.eu/ofertapracy/oferty-pracy.html": 0,
     "https://bip-cenb.podlaskie.eu/ofertapracy/": 0,
@@ -82,7 +82,7 @@
     "http://www.sokolka.naszabiblioteka.com/bip/rekrutacja": 0,
     "https://pb.edu.pl/pracownicy/aktualnosci/": 0,
     "https://bip.uwb.edu.pl/uwb/oferty-pracy/nabor-na-wolne-stanowis": 0,
-    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 13,
+    "https://www.umb.edu.pl/konkursy_na_stanowiska/oferty_pracy": 14,
     "https://bip.podlaskie.eu/wojewodztwo/urzad_mar/oferty_pracy/praca_od_2009/": 0,
     "https://www.zus.pl/o-zus/praca-w-zus/aktualne-ogloszenia-o-prace": 0,
     "https://www.gov.pl/web/arimr/ogloszenia-aktualne---or10-podlaski": 0
@@ -9352,6 +9352,26 @@
         "disqualified_public_sector_exp": 0.0153,
         "is_job_posting": 0.99,
         "not_fulltime_permanent_uop": 0.974
+      }
+    },
+    "https://www.bip.bialystok.pl/postepowania/nabor_do_jednostek_organizacyjny/2-stanowiska-starszy-inspektor-w-zespole-ds-ochrony-danych-osobowych-w-centrum-uslug-informatycznych-w-bialymstoku-2.html": {
+      "first_seen": 1797460460,
+      "updated_at": 1797460460,
+      "status": "rejected",
+      "title": "2 stanowiska: starszy inspektor w Zespole ds. Ochrony Danych Osobowych w Centrum Usług Informatycznych w Białymstoku",
+      "source": "Urząd Miejski w Białymstoku (jednostki organizacyjne)",
+      "reject_reason": "education_or_certs",
+      "scores": {
+        "disqualified_education_or_certs": 0.99,
+        "is_accounting_role": 0.0249,
+        "not_fulltime_permanent_uop": 0.0186,
+        "is_job_posting": 0.99,
+        "is_expired": 0.0215,
+        "is_management_role": 0.0182,
+        "is_physical_or_academic_role": 0.0265,
+        "disqualified_public_sector_exp": 0.9894,
+        "is_salary_too_low": 0.098,
+        "is_low_tier_without_salary": 0.0569
       }
     }
   }
